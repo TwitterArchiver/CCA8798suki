@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2102587714361340035",
+    "created_at": "2026-09-23T02:39:56.000Z",
+    "display_text_range": [
+      12,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-23T03:39:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2102588746545897665"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2019787701432532992",
+          "start": 0,
+          "username": "cx330_xyn2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2102588746545897665",
+    "in_reply_to_user_id": "2019787701432532992",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2102587714361340035",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cx330_xyn2 再敢做我就再报晶"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2102587714361340035",
+        "created_at": "2026-09-23T02:39:56.000Z",
+        "display_text_range": [
+          12,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-23T03:39:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2102588746545897665"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2019787701432532992",
+              "start": 0,
+              "username": "cx330_xyn2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102588746545897665",
+        "in_reply_to_user_id": "2019787701432532992",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2102587714361340035",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cx330_xyn2 再敢做我就再报晶"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2019787701432532992",
+        "conversation_id": "2102587714361340035",
+        "created_at": "2026-09-23T02:35:49.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-23T03:35:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2102587714361340035"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2102587714361340035",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "感谢各位关心，没有事情了，以后我可能不会再冲动做出可能会后悔的事情了\n🙏🙏🙏"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 167cm/45kg | 佛山 |  偏内向 玻璃心 双相中焦 ED GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 151,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2102588746545897665",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1681,
+          "following_count": 1668,
+          "like_count": 13242,
+          "listed_count": 5,
+          "media_count": 179,
+          "tweet_count": 1663
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-06T14:58:22.000Z",
+        "description": "mtf | 跨性别女同 | 闲聊推 | 生产日期2012.8.10 | 168cm70kg东北小药娘 | 现居北京 | 重度抑郁 | 无证含糖 | hrt开始时间2025.6.25 | 炸柜转家长党 | kiger | 同类互fo",
+        "id": "2019787701432532992",
+        "is_identity_verified": false,
+        "location": "北京",
+        "most_recent_tweet_id": "2102587714361340035",
+        "name": "cx330🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2038348080182186181",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2019787701432532992/1773308331",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032028385405530113/r9jQ0gP5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 423,
+          "following_count": 305,
+          "like_count": 130,
+          "listed_count": 2,
+          "media_count": 43,
+          "tweet_count": 159
+        },
+        "url": "",
+        "username": "cx330_xyn2",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

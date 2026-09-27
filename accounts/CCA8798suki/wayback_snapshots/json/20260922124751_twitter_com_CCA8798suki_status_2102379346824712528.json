@@ -1,0 +1,237 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2102379346824712528",
+    "created_at": "2026-09-22T12:47:51.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-22T13:47:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2102379346824712528"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Reverix0x/stat…",
+          "end": 80,
+          "expanded_url": "https://twitter.com/Reverix0x/status/2102168730721800284",
+          "start": 57,
+          "url": "https://t.co/cBJc0YqKcr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2102379346824712528",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2102168730721800284",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "从历史来看，直接出柜失败的代价是致命的\n不如先和家长聊聊或者开开玩笑，确定了家长对LGBT群体的包容度再来做选择 https://t.co/cBJc0YqKcr"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2102379346824712528",
+        "created_at": "2026-09-22T12:47:51.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-22T13:47:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2102379346824712528"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Reverix0x/stat…",
+              "end": 80,
+              "expanded_url": "https://twitter.com/Reverix0x/status/2102168730721800284",
+              "start": 57,
+              "url": "https://t.co/cBJc0YqKcr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102379346824712528",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2102168730721800284",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "从历史来看，直接出柜失败的代价是致命的\n不如先和家长聊聊或者开开玩笑，确定了家长对LGBT群体的包容度再来做选择 https://t.co/cBJc0YqKcr"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2090775236090413056",
+        "conversation_id": "2102168730721800284",
+        "created_at": "2026-09-21T22:50:56.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-21T23:50:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2102168730721800284"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2102168730721800284",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 142,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "要不要孤注一掷出柜试试\n失败就紫砂？\n等cspj出线太煎熬了 我总是想到没有过"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 167cm/45kg | 佛山 |  偏内向 玻璃心 双相中焦 ED GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 151,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2102379346824712528",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1658,
+          "following_count": 1646,
+          "like_count": 13093,
+          "listed_count": 5,
+          "media_count": 177,
+          "tweet_count": 1622
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-21T12:17:15.000Z",
+        "description": "苦逼山东女初三生\n最爱的姐姐 @bpmiea\nMtF🏳️‍⚧️|GAHT 2026.8.12土色+泰补+十倍凝胶|无证含糖🍥\n出柜2026/9/2 家人未表态\ncpp/kotlin | OIer\n生日2012.1.5|体重55kg|身高169cm\n求同类互fo|爱喝魔爪的小女孩|ENTP-T\n济南市|可贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 15,
+                "username": "bpmiea"
+              }
+            ]
+          }
+        },
+        "id": "2090775236090413056",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2102368654663008325",
+        "name": "Reverix0x🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2096993075533111624",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090775236090413056/1788453307",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090775297293705216/1Q1yp1Ep_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 350,
+          "following_count": 119,
+          "like_count": 493,
+          "listed_count": 2,
+          "media_count": 23,
+          "tweet_count": 255
+        },
+        "url": "",
+        "username": "Reverix0x",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

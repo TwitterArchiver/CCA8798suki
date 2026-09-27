@@ -1,0 +1,307 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2098020342564589900",
+    "created_at": "2026-09-11T11:16:54.000Z",
+    "display_text_range": [
+      13,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-11T12:16:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2098370195064844515"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1806972371607474176",
+          "start": 0,
+          "username": "QiongliBAKA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2098370195064844515",
+    "in_reply_to_user_id": "1806972371607474176",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2098020342564589900",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@QiongliBAKA 你这灯光怎么和中子星似的"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 6733,
+        "height": 1920,
+        "media_key": "13_2098020245919379456",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2098020245919379456/img/tTwBE1qcm1k6--T1.jpg",
+        "public_metrics": {
+          "view_count": 47
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2098020245919379456/pl/phT1ZSj09m8TDi_n.m3u8"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2098020245919379456/vid/avc1/320x568/ZGuBkH_eeB_Bw1HU.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2098020245919379456/vid/avc1/480x852/JLWIssKURljLvJeL.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2098020245919379456/vid/avc1/720x1280/AtVxws_lw23LaqOJ.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2098020245919379456/vid/avc1/1080x1920/ipRB_e-4JASw4-1i.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2098020342564589900",
+        "created_at": "2026-09-11T11:16:54.000Z",
+        "display_text_range": [
+          13,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-11T12:16:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2098370195064844515"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1806972371607474176",
+              "start": 0,
+              "username": "QiongliBAKA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2098370195064844515",
+        "in_reply_to_user_id": "1806972371607474176",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2098020342564589900",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@QiongliBAKA 你这灯光怎么和中子星似的"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2098020245919379456"
+          ]
+        },
+        "author_id": "1806972371607474176",
+        "conversation_id": "2098020342564589900",
+        "created_at": "2026-09-10T12:06:43.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-10T13:06:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2098020342564589900"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HEL1HfpYuh",
+              "end": 39,
+              "expanded_url": "https://x.com/QiongliBAKA/status/2098020342564589900/video/1",
+              "media_key": "13_2098020245919379456",
+              "start": 16,
+              "url": "https://t.co/HEL1HfpYuh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2098020342564589900",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2098020245919379456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 175,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "下晚自习\n正在奔赴超市买拌面吃 https://t.co/HEL1HfpYuh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 167cm/45kg | 佛山 |  偏内向 玻璃心 双相中焦 ED GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 151,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2098370195064844515",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1566,
+          "following_count": 1578,
+          "like_count": 12187,
+          "listed_count": 5,
+          "media_count": 157,
+          "tweet_count": 1457
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-29T08:46:10.000Z",
+        "description": "在网络的海洋里游啊｜辽宁人｜小号「逃生舱」@Qiongli_BAKA‖物理意义上的高人因为身高≈180cm\n平时发布日常\n现实中见不得人。。。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 21,
+                "username": "Qiongli_BAKA"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "b23.tv/WiBZ0sh",
+                "end": 23,
+                "expanded_url": "https://b23.tv/WiBZ0sh",
+                "start": 0,
+                "url": "https://t.co/alRvzxVnuF"
+              }
+            ]
+          }
+        },
+        "id": "1806972371607474176",
+        "is_identity_verified": false,
+        "location": "happiness",
+        "most_recent_tweet_id": "2098020342564589900",
+        "name": "是穹璃捏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1806972371607474176/1788532303",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095882455345696768/hKPxXwqP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1111,
+          "following_count": 1235,
+          "like_count": 8864,
+          "listed_count": 3,
+          "media_count": 279,
+          "tweet_count": 2636
+        },
+        "url": "https://t.co/alRvzxVnuF",
+        "username": "QiongliBAKA",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

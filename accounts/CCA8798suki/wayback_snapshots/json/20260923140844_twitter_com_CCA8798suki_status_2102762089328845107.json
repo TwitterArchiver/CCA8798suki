@@ -1,0 +1,242 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2102379346824712528",
+    "created_at": "2026-09-23T14:08:44.000Z",
+    "display_text_range": [
+      13,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-23T15:08:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2102762089328845107"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1927836358464122880",
+          "start": 0,
+          "username": "Tracey_hosu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2102762089328845107",
+    "in_reply_to_user_id": "1927836358464122880",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2102759444203687972",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Tracey_hosu 抱抱你，要加油哦"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2102379346824712528",
+        "created_at": "2026-09-23T14:08:44.000Z",
+        "display_text_range": [
+          13,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-23T15:08:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2102762089328845107"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1927836358464122880",
+              "start": 0,
+              "username": "Tracey_hosu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102762089328845107",
+        "in_reply_to_user_id": "1927836358464122880",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2102759444203687972",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Tracey_hosu 抱抱你，要加油哦"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1927836358464122880",
+        "conversation_id": "2102379346824712528",
+        "created_at": "2026-09-23T13:58:13.000Z",
+        "display_text_range": [
+          13,
+          159
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-23T14:58:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2102759444203687972"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2048693394226974720",
+              "start": 0,
+              "username": "CCA8798suki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102759444203687972",
+        "in_reply_to_user_id": "2048693394226974720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2102379346824712528",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CCA8798suki 出柜了 没说吃药的事 因为性别焦虑在学校一直哭学不好习带我去看心理医生了检查出来抑郁症和躯体化 易性症倒没说\n我妈变温柔了 说中秋带我出去玩吃好吃的晚自习也可以不上...如果一直都有病就好了 我不希望这样的幸福转瞬即逝\n但家里依然不接受我跨尤其是我爹 自从昨天中午说了就没正眼看我语气要杀人."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2102762089328845107",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1705,
+          "following_count": 1675,
+          "like_count": 13285,
+          "listed_count": 5,
+          "media_count": 182,
+          "tweet_count": 1677
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-28T21:16:22.000Z",
+        "description": "出生日期：2011.8.27    hrt：2026.8.1  深柜",
+        "id": "1927836358464122880",
+        "is_identity_verified": false,
+        "location": "Florida Green Dolphin Prison",
+        "most_recent_tweet_id": "2102759444203687972",
+        "name": "pucci🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1927836358464122880/1789825848",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080955408244772864/OQvNZL2D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 70,
+          "following_count": 109,
+          "like_count": 1425,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 229
+        },
+        "url": "",
+        "username": "Tracey_hosu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

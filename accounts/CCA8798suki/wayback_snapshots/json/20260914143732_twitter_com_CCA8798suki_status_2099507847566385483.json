@@ -1,0 +1,253 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2099507831863144450"
+      ]
+    },
+    "author_id": "2048693394226974720",
+    "conversation_id": "2099507847566385483",
+    "created_at": "2026-09-14T14:37:32.000Z",
+    "display_text_range": [
+      0,
+      150
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-14T15:22:54.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2099504164573507929",
+      "2099507847566385483"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/fEiXGLB6y2",
+          "end": 174,
+          "expanded_url": "https://x.com/CCA8798suki/status/2099507847566385483/photo/1",
+          "media_key": "3_2099507831863144450",
+          "start": 151,
+          "url": "https://t.co/fEiXGLB6y2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2099507847566385483",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2099507831863144450"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "广州市番禺区大学城核心区域及周边(GOGO新天地及附近区域)发生恶性伤人事件，总结多方可靠及存疑消息得出：\n\n1. 疑似系5人及以上团体作案，其中数人正逃窜中(此条存疑，待证实)；\n2. 广州中医药大学内疑似响枪(此条存疑，待证实)；\n3. 广东工业大学食堂疑似无差别捅人(此条存疑，待证实)；\n4. 目前已证实抓获1人(警情通报) 疑似抓获4人(4人的说法存疑，待证实)；\n5. 受害者疑似已达九人及以上(此条存疑，待证实)\n6. 疑似有人在小红书直播捅人(此条存疑，待证实)\n7. 疑似是邪教组织，只捅眼睛，捅完就跑(此条存疑，待证实)\n\n最后提醒，\n在大学城附近的宝子们一定注意安全！"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "广州市番禺区大学城核心区域及周边(GOGO新天地及附近区域)发生恶性伤人事件，总结多方可靠及存疑消息得出：\n\n1. 疑似系5人及以上团体作案，其中数人正逃窜中(此条存疑，待证实)；\n2. 广州中医药大学内疑似响枪(此条存疑，待证实)；\n3. 广东工业大学食堂疑似无差别捅人(此条存疑，待证实)；\n4. https://t.co/fEiXGLB6y2"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1227,
+        "media_key": "3_2099504147007754240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSLv5ebbUAAyvWD.jpg",
+        "width": 690
+      },
+      {
+        "height": 1227,
+        "media_key": "3_2099507831863144450",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSLzP9lacAIuKEW.jpg",
+        "width": 690
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2099504147007754240"
+          ]
+        },
+        "author_id": "2048693394226974720",
+        "conversation_id": "2099504164573507929",
+        "created_at": "2026-09-14T14:22:54.000Z",
+        "display_text_range": [
+          0,
+          150
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-14T15:22:54.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2099504164573507929",
+          "2099507847566385483"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2UfXO4CjUa",
+              "end": 174,
+              "expanded_url": "https://x.com/CCA8798suki/status/2099504164573507929/photo/1",
+              "media_key": "3_2099504147007754240",
+              "start": 151,
+              "url": "https://t.co/2UfXO4CjUa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2099504164573507929",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2099504147007754240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "广州市番禺区大学城核心区域及周边(GOGO新天地及附近区域)发生恶性伤人事件，总结多方可靠及存疑消息得出：\n\n1. 疑似系5人及以上团体作案，其中数人正逃窜中(此条存疑，待证实)；\n2. 广州中医药大学内疑似响枪(此条存疑，待证实)；\n3. 广东工业大学食堂疑似无差别捅人(此条存疑，待证实)；\n4. 目前已证实抓获1人(警情通报)；\n5. 受害者疑似已达九人及以上(此条存疑，待证实)\n6. 疑似有人在小红书直播捅人(此条存疑，待证实)\n7. 疑似是邪教组织，只捅眼睛，捅完就跑(此条存疑，待证实)\n\n最后提醒，\n在大学城附近的宝子们一定注意安全！"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 441,
+          "like_count": 6,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "广州市番禺区大学城核心区域及周边(GOGO新天地及附近区域)发生恶性伤人事件，总结多方可靠及存疑消息得出：\n\n1. 疑似系5人及以上团体作案，其中数人正逃窜中(此条存疑，待证实)；\n2. 广州中医药大学内疑似响枪(此条存疑，待证实)；\n3. 广东工业大学食堂疑似无差别捅人(此条存疑，待证实)；\n4. https://t.co/2UfXO4CjUa"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2099507831863144450"
+          ]
+        },
+        "author_id": "2048693394226974720",
+        "conversation_id": "2099507847566385483",
+        "created_at": "2026-09-14T14:37:32.000Z",
+        "display_text_range": [
+          0,
+          150
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-14T15:22:54.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2099504164573507929",
+          "2099507847566385483"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fEiXGLB6y2",
+              "end": 174,
+              "expanded_url": "https://x.com/CCA8798suki/status/2099507847566385483/photo/1",
+              "media_key": "3_2099507831863144450",
+              "start": 151,
+              "url": "https://t.co/fEiXGLB6y2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2099507847566385483",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2099507831863144450"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "广州市番禺区大学城核心区域及周边(GOGO新天地及附近区域)发生恶性伤人事件，总结多方可靠及存疑消息得出：\n\n1. 疑似系5人及以上团体作案，其中数人正逃窜中(此条存疑，待证实)；\n2. 广州中医药大学内疑似响枪(此条存疑，待证实)；\n3. 广东工业大学食堂疑似无差别捅人(此条存疑，待证实)；\n4. 目前已证实抓获1人(警情通报) 疑似抓获4人(4人的说法存疑，待证实)；\n5. 受害者疑似已达九人及以上(此条存疑，待证实)\n6. 疑似有人在小红书直播捅人(此条存疑，待证实)\n7. 疑似是邪教组织，只捅眼睛，捅完就跑(此条存疑，待证实)\n\n最后提醒，\n在大学城附近的宝子们一定注意安全！"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "广州市番禺区大学城核心区域及周边(GOGO新天地及附近区域)发生恶性伤人事件，总结多方可靠及存疑消息得出：\n\n1. 疑似系5人及以上团体作案，其中数人正逃窜中(此条存疑，待证实)；\n2. 广州中医药大学内疑似响枪(此条存疑，待证实)；\n3. 广东工业大学食堂疑似无差别捅人(此条存疑，待证实)；\n4. https://t.co/fEiXGLB6y2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 167cm/45kg | 佛山 |  偏内向 玻璃心 双相中焦 ED GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 151,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2099507847566385483",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1586,
+          "following_count": 1579,
+          "like_count": 12318,
+          "listed_count": 5,
+          "media_count": 163,
+          "tweet_count": 1489
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2095110045851955665",
+    "created_at": "2026-09-03T07:37:46.000Z",
+    "display_text_range": [
+      8,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-03T08:37:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2095415942486643138"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1921385738597490688",
+          "start": 0,
+          "username": "wu9868"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2095415942486643138",
+    "in_reply_to_user_id": "1921385738597490688",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2095110045851955665",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wu9868 生日快乐！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1159,
+        "media_key": "3_2095110037693988864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HRNTepobAAAQCTv.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2095110045851955665",
+        "created_at": "2026-09-03T07:37:46.000Z",
+        "display_text_range": [
+          8,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-03T08:37:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2095415942486643138"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1921385738597490688",
+              "start": 0,
+              "username": "wu9868"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2095415942486643138",
+        "in_reply_to_user_id": "1921385738597490688",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2095110045851955665",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wu9868 生日快乐！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2095110037693988864"
+          ]
+        },
+        "author_id": "1921385738597490688",
+        "conversation_id": "2095110045851955665",
+        "created_at": "2026-09-02T11:22:14.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-02T12:22:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2095110045851955665"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/F8xQisTZ92",
+              "end": 35,
+              "expanded_url": "https://x.com/wu9868/status/2095110045851955665/photo/1",
+              "media_key": "3_2095110037693988864",
+              "start": 12,
+              "url": "https://t.co/F8xQisTZ92"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2095110045851955665",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2095110037693988864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 3052,
+          "like_count": 102,
+          "quote_count": 0,
+          "reply_count": 40,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "祝我自己生日快乐！！！ https://t.co/F8xQisTZ92"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 167cm/45kg | 佛山 |  偏内向 玻璃心 双相中焦 ED GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 151,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2095415942486643138",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1505,
+          "following_count": 1538,
+          "like_count": 11575,
+          "listed_count": 5,
+          "media_count": 150,
+          "tweet_count": 1361
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-11T02:05:34.000Z",
+        "description": "🇨🇳/年龄已20↑/新晋rab保护者🦐/箱推前提下推🐬🐭🍊/玩明日方舟/不会外语所以会使用翻译器/对话有语句不通顺处请谅解/会默默刷帖点赞和关注提前致歉/应该也没人看所以就随便写简介了/请多多关照",
+        "id": "1921385738597490688",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2095155143251755028",
+        "name": "晨赤赤",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1921385738597490688/1747744220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1977768241104859136/m4j6I3OM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 141,
+          "like_count": 12386,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 675
+        },
+        "url": "",
+        "username": "wu9868",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

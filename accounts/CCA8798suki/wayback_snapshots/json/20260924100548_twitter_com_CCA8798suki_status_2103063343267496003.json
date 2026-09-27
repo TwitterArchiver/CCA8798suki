@@ -1,0 +1,179 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2103063343267496003",
+    "created_at": "2026-09-24T10:05:48.000Z",
+    "display_text_range": [
+      0,
+      121
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-24T11:05:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2103063343267496003"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "mtf.wiki",
+          "end": 62,
+          "expanded_url": "https://mtf.wiki",
+          "start": 39,
+          "status": 200,
+          "title": "MtF.wiki",
+          "unwound_url": "https://mtf.wiki",
+          "url": "https://t.co/XJd3Ej9Yfv"
+        },
+        {
+          "description": "变更内容 更新广州｜贾艳滨医生页面，补充住院流程与相关材料样式。 出诊与就诊信息 出诊时刻更正：星期三由「全天 · 特诊号 300 元」更正为「上午 · 特诊号 300 元」+「下午 · 正教授号 50 元」。注意事项补充两条：国庆等节假日期间可能暂停出诊；有报告称贾主任亲述自 2026/10/7 后每 2 周只出诊 1 周。 复诊细节更正：个人心理治疗地点由「精神医学科门诊」更正为「3 ...",
+          "display_url": "github.com/project-trans/…",
+          "end": 121,
+          "expanded_url": "https://github.com/project-trans/MtF-wiki/pull/1843",
+          "start": 98,
+          "status": 200,
+          "title": "docs(psyco/jia-yanbin): 补充贾艳滨处住院流程与材料样式，并更新出诊信息 by CCA8798 · Pull Request #1843 · project-trans/MtF-wiki",
+          "unwound_url": "https://github.com/project-trans/MtF-wiki/pull/1843",
+          "url": "https://t.co/iweprPaKC3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103063343267496003",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "深思熟虑下，还是决定把我blog上贾艳滨处就诊的相关信息(包括住院信息)补充到https://t.co/XJd3Ej9Yfv上，希望大家能帮忙review一下本次提交的PR，有问题我可以及时修改\nhttps://t.co/iweprPaKC3"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2103063343267496003",
+        "created_at": "2026-09-24T10:05:48.000Z",
+        "display_text_range": [
+          0,
+          121
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-24T11:05:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103063343267496003"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "mtf.wiki",
+              "end": 62,
+              "expanded_url": "https://mtf.wiki",
+              "start": 39,
+              "status": 200,
+              "title": "MtF.wiki",
+              "unwound_url": "https://mtf.wiki",
+              "url": "https://t.co/XJd3Ej9Yfv"
+            },
+            {
+              "description": "变更内容 更新广州｜贾艳滨医生页面，补充住院流程与相关材料样式。 出诊与就诊信息 出诊时刻更正：星期三由「全天 · 特诊号 300 元」更正为「上午 · 特诊号 300 元」+「下午 · 正教授号 50 元」。注意事项补充两条：国庆等节假日期间可能暂停出诊；有报告称贾主任亲述自 2026/10/7 后每 2 周只出诊 1 周。 复诊细节更正：个人心理治疗地点由「精神医学科门诊」更正为「3 ...",
+              "display_url": "github.com/project-trans/…",
+              "end": 121,
+              "expanded_url": "https://github.com/project-trans/MtF-wiki/pull/1843",
+              "start": 98,
+              "status": 200,
+              "title": "docs(psyco/jia-yanbin): 补充贾艳滨处住院流程与材料样式，并更新出诊信息 by CCA8798 · Pull Request #1843 · project-trans/MtF-wiki",
+              "unwound_url": "https://github.com/project-trans/MtF-wiki/pull/1843",
+              "url": "https://t.co/iweprPaKC3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103063343267496003",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "深思熟虑下，还是决定把我blog上贾艳滨处就诊的相关信息(包括住院信息)补充到https://t.co/XJd3Ej9Yfv上，希望大家能帮忙review一下本次提交的PR，有问题我可以及时修改\nhttps://t.co/iweprPaKC3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2103063343267496003",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1709,
+          "following_count": 1675,
+          "like_count": 13345,
+          "listed_count": 5,
+          "media_count": 182,
+          "tweet_count": 1688
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

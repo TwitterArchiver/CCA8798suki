@@ -1,0 +1,294 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2102781648807113030",
+    "created_at": "2026-09-23T16:50:49.000Z",
+    "display_text_range": [
+      15,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-23T17:50:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2102802878478094407"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "340812072",
+          "start": 0,
+          "username": "BlackY_bemani"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2102802878478094407",
+    "in_reply_to_user_id": "340812072",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2102781648807113030",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@BlackY_bemani 生日快乐!(^O^)y"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 991,
+        "media_key": "3_2102780332806479873",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HS6TklmboAE5mX5.jpg",
+        "width": 898
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2102781648807113030",
+        "created_at": "2026-09-23T16:50:49.000Z",
+        "display_text_range": [
+          15,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-23T17:50:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2102802878478094407"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "340812072",
+              "start": 0,
+              "username": "BlackY_bemani"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102802878478094407",
+        "in_reply_to_user_id": "340812072",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2102781648807113030",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BlackY_bemani 生日快乐!(^O^)y"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2102780332806479873"
+          ]
+        },
+        "author_id": "340812072",
+        "conversation_id": "2102781648807113030",
+        "created_at": "2026-09-23T15:26:27.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-23T16:26:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2102781648807113030"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3fcyBJfLZk",
+              "end": 55,
+              "expanded_url": "https://x.com/BlackY_bemani/status/2102781648807113030/photo/1",
+              "media_key": "3_2102780332806479873",
+              "start": 32,
+              "url": "https://t.co/3fcyBJfLZk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102781648807113030",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2102780332806479873"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 8180,
+          "like_count": 802,
+          "quote_count": 2,
+          "reply_count": 75,
+          "retweet_count": 90
+        },
+        "reply_settings": "everyone",
+        "text": "生まれました！🎈🎈🎈\nこれからも変わらず強い曲作り続けます！🥰 https://t.co/3fcyBJfLZk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2102802878478094407",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1709,
+          "following_count": 1681,
+          "like_count": 13323,
+          "listed_count": 5,
+          "media_count": 182,
+          "tweet_count": 1682
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-07-23T09:16:19.000Z",
+        "description": "Otoge- Composer\nYouTube▶️https://t.co/RpipwNvc9y\nStreaming/DL🎧https://t.co/7vQcsGDlg6\nsub:@BlackYsubb",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 101,
+                "start": 90,
+                "username": "BlackYsubb"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "youtube.com/c/BlackY_offic…",
+                "end": 48,
+                "expanded_url": "http://youtube.com/c/BlackY_official",
+                "start": 25,
+                "url": "https://t.co/RpipwNvc9y"
+              },
+              {
+                "display_url": "tunecore.co.jp/artists?id=223…",
+                "end": 85,
+                "expanded_url": "http://tunecore.co.jp/artists?id=223577",
+                "start": 62,
+                "url": "https://t.co/7vQcsGDlg6"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/BlackY",
+                "end": 23,
+                "expanded_url": "https://lit.link/BlackY",
+                "start": 0,
+                "url": "https://t.co/OLG8bFBvaR"
+              }
+            ]
+          }
+        },
+        "id": "340812072",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2102781648807113030",
+        "name": "BlackY",
+        "pinned_tweet_id": "2045094933699482080",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/340812072/1459448041",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1377283098342121474/YkfEvD9Y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 59769,
+          "following_count": 958,
+          "like_count": 32856,
+          "listed_count": 564,
+          "media_count": 3726,
+          "tweet_count": 52874
+        },
+        "url": "https://t.co/OLG8bFBvaR",
+        "username": "BlackY_bemani",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

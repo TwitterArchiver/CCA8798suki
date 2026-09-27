@@ -1,0 +1,361 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2098864799874707798",
+    "created_at": "2026-09-12T20:02:17.000Z",
+    "display_text_range": [
+      0,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-12T21:02:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2098864799874707798"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2801561021",
+          "start": 0,
+          "username": "QimoHK300311"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/4x_n2ym3/statu…",
+          "end": 44,
+          "expanded_url": "https://twitter.com/4x_n2ym3/status/2098844954454106312",
+          "start": 21,
+          "url": "https://t.co/P384z3gzNb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2098864799874707798",
+    "in_reply_to_user_id": "2801561021",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2098844954454106312",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@QimoHK300311  积积大大德 https://t.co/P384z3gzNb"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2670,
+        "media_key": "3_2098844945654439936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSCYW6BbYAArwWr.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2098864799874707798",
+        "created_at": "2026-09-12T20:02:17.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-12T21:02:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2098864799874707798"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2801561021",
+              "start": 0,
+              "username": "QimoHK300311"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/4x_n2ym3/statu…",
+              "end": 44,
+              "expanded_url": "https://twitter.com/4x_n2ym3/status/2098844954454106312",
+              "start": 21,
+              "url": "https://t.co/P384z3gzNb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2098864799874707798",
+        "in_reply_to_user_id": "2801561021",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2098844954454106312",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@QimoHK300311  积积大大德 https://t.co/P384z3gzNb"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2098844945654439936"
+          ]
+        },
+        "author_id": "1543753719451242496",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2098844954454106312",
+        "created_at": "2026-09-12T18:43:26.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-12T19:43:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2098844954454106312"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uGuGbjfqJd",
+              "end": 64,
+              "expanded_url": "https://x.com/4x_n2ym3/status/2098844954454106312/photo/1",
+              "media_key": "3_2098844945654439936",
+              "start": 41,
+              "url": "https://t.co/uGuGbjfqJd"
+            },
+            {
+              "display_url": "x.com/4x_n2ym3/statu…",
+              "end": 88,
+              "expanded_url": "https://twitter.com/4x_n2ym3/status/2098836082079228231",
+              "start": 65,
+              "url": "https://t.co/zmdeniInwI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2098844954454106312",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2098844945654439936"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 60,
+          "like_count": 4,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2098836082079228231",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "速报：\nN552AA已到达急诊室 从吃盐算起 用时仅58分钟 真的是非常之迅速啊 https://t.co/uGuGbjfqJd https://t.co/zmdeniInwI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 167cm/45kg | 佛山 |  偏内向 玻璃心 双相中焦 ED GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 151,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2098864799874707798",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1573,
+          "following_count": 1581,
+          "like_count": 12275,
+          "listed_count": 5,
+          "media_count": 157,
+          "tweet_count": 1470
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-10-03T07:53:19.000Z",
+        "description": "好多人都是我一生中永远最爱的人......\n生产年月2011.05/可以叫我齐墨/常驻广东佛山(广州随机出没)/已出柜+半家长党(？,小证含🍥)/hrt:2025.05.09/高一住校/业余无线电爱好者(BG7MUW)/状态焦虑抑郁/一代目@HKQimo300311\n生来夏花，死时秋叶 --《飞鸟集》",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 133,
+                "start": 120,
+                "username": "HKQimo300311"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "BG7MUW-Not-Website.com",
+                "end": 23,
+                "expanded_url": "http://BG7MUW-Not-Website.com",
+                "start": 0,
+                "url": "https://t.co/LBSe4QLkeW"
+              }
+            ]
+          }
+        },
+        "id": "2801561021",
+        "is_identity_verified": false,
+        "location": "跨性别小药娘大学舞萌专业",
+        "most_recent_tweet_id": "2098780556460704206",
+        "name": "HK_本人qimo丶🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2094078281301520788",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2801561021/1789235243",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086507922842886144/E22iiww__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 424,
+          "following_count": 209,
+          "like_count": 682,
+          "listed_count": 1,
+          "media_count": 62,
+          "tweet_count": 169
+        },
+        "url": "https://t.co/LBSe4QLkeW",
+        "username": "QimoHK300311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-04T00:29:15.000Z",
+        "description": "赛博社恐/08 沪/性别不明/含糖25.08/目前使用gnrha/明日方舟摆烂玩家/arcaea7.0享受中/maimai有点菜/chunithm没瓶颈/间歇性潜水/99.99%回fo/备用@X_ouso",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 102,
+                "start": 95,
+                "username": "X_ouso"
+              }
+            ]
+          }
+        },
+        "id": "1543753719451242496",
+        "is_identity_verified": false,
+        "location": "上海",
+        "most_recent_tweet_id": "2098861549243060261",
+        "name": "4x.n2ym3_酵素",
+        "pinned_tweet_id": "2087979862351118414",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1543753719451242496/1765199277",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043037861243686913/qa5aPDZC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 959,
+          "following_count": 3472,
+          "like_count": 3071,
+          "listed_count": 0,
+          "media_count": 34,
+          "tweet_count": 824
+        },
+        "url": "",
+        "username": "4x_n2ym3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

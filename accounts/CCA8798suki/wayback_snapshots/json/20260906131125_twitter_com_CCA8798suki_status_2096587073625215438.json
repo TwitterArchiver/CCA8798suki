@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2096587073625215438",
+    "created_at": "2026-09-06T13:11:25.000Z",
+    "display_text_range": [
+      0,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-06T14:11:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2096587073625215438"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Reverix0x/stat…",
+          "end": 60,
+          "expanded_url": "https://twitter.com/Reverix0x/status/2096487979498061853",
+          "start": 37,
+          "url": "https://t.co/lcq3Istkte"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2096587073625215438",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2096487979498061853",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "+1，同时报了J和S，上一年S组成绩比J组高((((\n希望这次能进复赛吧 https://t.co/lcq3Istkte"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2096587073625215438",
+        "created_at": "2026-09-06T13:11:25.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-06T14:11:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2096587073625215438"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Reverix0x/stat…",
+              "end": 60,
+              "expanded_url": "https://twitter.com/Reverix0x/status/2096487979498061853",
+              "start": 37,
+              "url": "https://t.co/lcq3Istkte"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2096587073625215438",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2096487979498061853",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "+1，同时报了J和S，上一年S组成绩比J组高((((\n希望这次能进复赛吧 https://t.co/lcq3Istkte"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2090775236090413056",
+        "conversation_id": "2096487979498061853",
+        "created_at": "2026-09-06T06:37:39.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-06T07:37:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2096487979498061853"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2096487979498061853",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 103,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "又攒了100 要不要把今年S组也报上 但是我大概率过不了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 167cm/45kg | 佛山 |  偏内向 玻璃心 双相中焦 ED GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 151,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2096587073625215438",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1515,
+          "following_count": 1547,
+          "like_count": 11727,
+          "listed_count": 5,
+          "media_count": 153,
+          "tweet_count": 1384
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-21T12:17:15.000Z",
+        "description": "MtF🏳️‍⚧️|HRT 2026.8.12土色+泰补+十倍凝胶|无证含糖🍥\n出柜2026/9/2 家人未表态\ncpp/kotlin/py | vibe coding | OIer\n生日2012.1.5|体重55kg|身高169cm\n求同类互fo|爱喝魔爪的小女孩|ENTP-T\n济南市市中区|可贴贴|欢迎找我玩",
+        "id": "2090775236090413056",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2096524790131798129",
+        "name": "Reverix0x🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2095149146537627764",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090775236090413056/1788453307",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090775297293705216/1Q1yp1Ep_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 152,
+          "following_count": 109,
+          "like_count": 256,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 120
+        },
+        "url": "",
+        "username": "Reverix0x",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

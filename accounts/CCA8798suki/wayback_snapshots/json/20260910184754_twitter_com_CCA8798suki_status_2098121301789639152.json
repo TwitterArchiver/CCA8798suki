@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2097906454510674263",
+    "created_at": "2026-09-10T18:47:54.000Z",
+    "display_text_range": [
+      14,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-10T19:47:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2098121301789639152"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1522138643145494528",
+          "start": 0,
+          "username": "Jack37769772"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2098121301789639152",
+    "in_reply_to_user_id": "1522138643145494528",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2098032025647374618",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Jack37769772 收到，感谢科普，已经在积极治疗了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2097906454510674263",
+        "created_at": "2026-09-10T18:47:54.000Z",
+        "display_text_range": [
+          14,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-10T19:47:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2098121301789639152"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1522138643145494528",
+              "start": 0,
+              "username": "Jack37769772"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2098121301789639152",
+        "in_reply_to_user_id": "1522138643145494528",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2098032025647374618",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Jack37769772 收到，感谢科普，已经在积极治疗了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1522138643145494528",
+        "conversation_id": "2097906454510674263",
+        "created_at": "2026-09-10T12:53:09.000Z",
+        "display_text_range": [
+          13,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-10T13:53:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2098032025647374618"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2048693394226974720",
+              "start": 0,
+              "username": "CCA8798suki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2098032025647374618",
+        "in_reply_to_user_id": "2048693394226974720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 16,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2097906454510674263",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CCA8798suki 灰指甲一般分两种情况传播，直接接触和间接接触，直接接触就是你和有疾病的人接触，间接接触就是拖鞋啊，脚盆，毛巾这些被人传染的物品。这类疾病特别容易传染，所以平时要注意卫生。另外嘴不会传染这类病大可放心。治疗起来挺慢的，差不多半年到一年时间吧"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 167cm/45kg | 佛山 |  偏内向 玻璃心 双相中焦 ED GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 151,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2098121301789639152",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1558,
+          "following_count": 1569,
+          "like_count": 12139,
+          "listed_count": 5,
+          "media_count": 156,
+          "tweet_count": 1441
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-05T08:58:44.000Z",
+        "description": ".",
+        "id": "1522138643145494528",
+        "is_identity_verified": false,
+        "location": "China",
+        "most_recent_tweet_id": "2098100028992815295",
+        "name": "𐂂Simple Jack",
+        "pinned_tweet_id": "1764440545806483490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1522138643145494528/1764914802",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011656984991580162/9pBAGWS8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1338,
+          "following_count": 685,
+          "like_count": 20443,
+          "listed_count": 4,
+          "media_count": 2749,
+          "tweet_count": 19698
+        },
+        "url": "",
+        "username": "Jack37769772",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

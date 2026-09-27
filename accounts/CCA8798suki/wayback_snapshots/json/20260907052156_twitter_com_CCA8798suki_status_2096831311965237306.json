@@ -1,0 +1,284 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2096831311965237306",
+    "created_at": "2026-09-07T05:21:56.000Z",
+    "display_text_range": [
+      0,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-07T06:21:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2096831311965237306"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/iamThuja/statu…",
+          "end": 85,
+          "expanded_url": "https://twitter.com/iamThuja/status/2096733948391178605",
+          "start": 62,
+          "url": "https://t.co/eWuEIhgc35"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2096831311965237306",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2096733948391178605",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "但这和我说的事情间亦有差距，我始终相信国家应该出台相关政策缓解青少年压力，而不是让青少年误打误撞的变成毒狗，这才是我的本意 https://t.co/eWuEIhgc35"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2096831311965237306",
+        "created_at": "2026-09-07T05:21:56.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-07T06:21:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2096831311965237306"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/iamThuja/statu…",
+              "end": 85,
+              "expanded_url": "https://twitter.com/iamThuja/status/2096733948391178605",
+              "start": 62,
+              "url": "https://t.co/eWuEIhgc35"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2096831311965237306",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2096733948391178605",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "但这和我说的事情间亦有差距，我始终相信国家应该出台相关政策缓解青少年压力，而不是让青少年误打误撞的变成毒狗，这才是我的本意 https://t.co/eWuEIhgc35"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1884546510919979008",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to education such as colleges, school material, schools",
+              "id": "1552291412820893697",
+              "name": "Education Business"
+            }
+          }
+        ],
+        "conversation_id": "2096733948391178605",
+        "created_at": "2026-09-06T22:55:03.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-06T23:55:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2096733948391178605"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/CCA8798suki/st…",
+              "end": 115,
+              "expanded_url": "https://twitter.com/CCA8798suki/status/2096611951774453902",
+              "start": 92,
+              "url": "https://t.co/VkYWeoPmUq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2096733948391178605",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 379,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2096611951774453902",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "国家没有把毒狗零容忍抓起来，反而竭力宣传毒狗都是误入歧途的青少年，我很失望\n\n无论毒品还是药物滥用，一次直接行拘，勒令教育，才叫对得起任何人。快闪店持刀伤人充分说明了毒狗普遍的丑恶性 https://t.co/VkYWeoPmUq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 167cm/45kg | 佛山 |  偏内向 玻璃心 双相中焦 ED GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 151,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2096831311965237306",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1519,
+          "following_count": 1552,
+          "like_count": 11785,
+          "listed_count": 5,
+          "media_count": 153,
+          "tweet_count": 1388
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-29T10:18:10.000Z",
+        "description": "@theRealThuja唯一小号，@notThujaS原老号。默认一切到处瞎鉴证追着叫的嗣爹嗣妈/我线下真不是大老粗，喝高了会泄露隐私⛔️先去问AI查我成分立场再开火好不，各位\\\\欢迎勇士把我搬回墙里，感激不尽（我是直男。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 0,
+                "username": "theRealThuja"
+              },
+              {
+                "end": 28,
+                "start": 18,
+                "username": "notThujaS"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "xuexi.cn",
+                "end": 23,
+                "expanded_url": "http://xuexi.cn",
+                "start": 0,
+                "url": "https://t.co/Wwc59b2vAo"
+              }
+            ]
+          }
+        },
+        "id": "1884546510919979008",
+        "is_identity_verified": false,
+        "location": "总裁走廊集结老黑液氮制裁猛攻区",
+        "most_recent_tweet_id": "2096805614672650309",
+        "name": "岑柏今天堵桥了吗（扫狐狸没有在千恋万花打折时为了丛雨忍痛买正版不快进打完从雨线结果发现从雨一点也不平",
+        "pinned_tweet_id": "2091798873790632058",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1884546510919979008/1785280718",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095477013247348736/45QoLpbE_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1583,
+          "following_count": 1031,
+          "like_count": 10212,
+          "listed_count": 6,
+          "media_count": 409,
+          "tweet_count": 4518
+        },
+        "url": "https://t.co/Wwc59b2vAo",
+        "username": "iamThuja",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2099897161391747584",
+    "created_at": "2026-09-15T16:45:22.000Z",
+    "display_text_range": [
+      10,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-15T17:45:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2099902406087880954"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2013553953041235968",
+          "start": 0,
+          "username": "lxgy1024"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2099902406087880954",
+    "in_reply_to_user_id": "2013553953041235968",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2099897161391747584",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lxgy1024 拼尽全力无法绷住"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 758,
+        "media_key": "3_2099897105649446916",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSRVSrcbMAQ0zWO.png",
+        "width": 505
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2099897161391747584",
+        "created_at": "2026-09-15T16:45:22.000Z",
+        "display_text_range": [
+          10,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-15T17:45:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2099902406087880954"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2013553953041235968",
+              "start": 0,
+              "username": "lxgy1024"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2099902406087880954",
+        "in_reply_to_user_id": "2013553953041235968",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2099897161391747584",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lxgy1024 拼尽全力无法绷住"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2099897105649446916"
+          ]
+        },
+        "author_id": "2013553953041235968",
+        "conversation_id": "2099897161391747584",
+        "created_at": "2026-09-15T16:24:32.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-15T17:24:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2099897161391747584"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jwgPbLZcV4",
+              "end": 45,
+              "expanded_url": "https://x.com/lxgy1024/status/2099897161391747584/photo/1",
+              "media_key": "3_2099897105649446916",
+              "start": 22,
+              "url": "https://t.co/jwgPbLZcV4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2099897161391747584",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2099897105649446916"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "Amber 什么时候当腾讯客服了？？！\n🤔 https://t.co/jwgPbLZcV4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 167cm/45kg | 佛山 |  偏内向 玻璃心 双相中焦 ED GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 151,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2099902406087880954",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1616,
+          "following_count": 1592,
+          "like_count": 12522,
+          "listed_count": 5,
+          "media_count": 166,
+          "tweet_count": 1510
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-20T10:07:46.000Z",
+        "description": "より良い物語、私たちの最高のもの、全世界が出会うのを待っています。\n最喜欢的妹妹@sheepahead\nMTF ( maybe )，持证含糖，欢迎互fo \nOIer ( was )，坐标杭州，欢迎来面",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 51,
+                "start": 40,
+                "username": "sheepahead"
+              }
+            ]
+          }
+        },
+        "id": "2013553953041235968",
+        "is_identity_verified": false,
+        "location": "Shinjuku-ku, Tokyo",
+        "most_recent_tweet_id": "2099897161391747584",
+        "name": "赶月めいり🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2013553953041235968/1768961165",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077384843563012096/I_j8ylkn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 268,
+          "following_count": 250,
+          "like_count": 1271,
+          "listed_count": 2,
+          "media_count": 34,
+          "tweet_count": 348
+        },
+        "url": "",
+        "username": "lxgy1024",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

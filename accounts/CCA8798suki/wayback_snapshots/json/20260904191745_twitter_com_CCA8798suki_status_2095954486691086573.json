@@ -1,0 +1,225 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2095954486691086573",
+    "created_at": "2026-09-04T19:17:45.000Z",
+    "display_text_range": [
+      0,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-04T20:17:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2095954486691086573"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ccshuile/statu…",
+          "end": 47,
+          "expanded_url": "https://twitter.com/ccshuile/status/2095746337690227010",
+          "start": 24,
+          "url": "https://t.co/woByRxzxVT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2095954486691086573",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2095746337690227010",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这和觉得Furry兽聚就是开impart没区别 https://t.co/woByRxzxVT"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2095954486691086573",
+        "created_at": "2026-09-04T19:17:45.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-04T20:17:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2095954486691086573"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ccshuile/statu…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/ccshuile/status/2095746337690227010",
+              "start": 24,
+              "url": "https://t.co/woByRxzxVT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2095954486691086573",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2095746337690227010",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这和觉得Furry兽聚就是开impart没区别 https://t.co/woByRxzxVT"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041687695424950273",
+        "conversation_id": "2095746337690227010",
+        "created_at": "2026-09-04T05:30:38.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-04T06:30:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2095746337690227010"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2095746337690227010",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 32,
+          "impression_count": 61560,
+          "like_count": 391,
+          "quote_count": 10,
+          "reply_count": 232,
+          "retweet_count": 11
+        },
+        "reply_settings": "everyone",
+        "text": "原来xyn线下贴贴是线下做爱的意思吗…\n我一直以为只是线下面基的意思…"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 167cm/45kg | 佛山 |  偏内向 玻璃心 双相中焦 ED GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 151,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2095954486691086573",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1513,
+          "following_count": 1544,
+          "like_count": 11623,
+          "listed_count": 5,
+          "media_count": 153,
+          "tweet_count": 1377
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-08T01:21:03.000Z",
+        "description": "我不要再喜欢任何人了",
+        "id": "2041687695424950273",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2095811604512407664",
+        "name": "cc🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041687695424950273/1776058992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041688275296120832/e5yGXjI3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1638,
+          "following_count": 34,
+          "like_count": 2482,
+          "listed_count": 7,
+          "media_count": 71,
+          "tweet_count": 487
+        },
+        "url": "",
+        "username": "ccshuile",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

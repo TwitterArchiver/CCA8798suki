@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2095571079192543232"
+      ]
+    },
+    "author_id": "2048693394226974720",
+    "conversation_id": "2095419730706461172",
+    "created_at": "2026-09-03T17:54:17.000Z",
+    "display_text_range": [
+      12,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-03T18:54:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2095571094623474124"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1873613909384740864",
+          "start": 0,
+          "username": "wei1716082"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/UoZrLsr9eM",
+          "end": 51,
+          "expanded_url": "https://x.com/CCA8798suki/status/2095571094623474124/photo/1",
+          "media_key": "3_2095571079192543232",
+          "start": 28,
+          "url": "https://t.co/UoZrLsr9eM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2095571094623474124",
+    "in_reply_to_user_id": "1873613909384740864",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2095571079192543232"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2095519205156343928",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wei1716082 长效3-6个月，2500元一针 https://t.co/UoZrLsr9eM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1600,
+        "media_key": "3_2095571079192543232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HRT2yzDagAAxkje.jpg",
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2095571079192543232"
+          ]
+        },
+        "author_id": "2048693394226974720",
+        "conversation_id": "2095419730706461172",
+        "created_at": "2026-09-03T17:54:17.000Z",
+        "display_text_range": [
+          12,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-03T18:54:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2095571094623474124"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1873613909384740864",
+              "start": 0,
+              "username": "wei1716082"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UoZrLsr9eM",
+              "end": 51,
+              "expanded_url": "https://x.com/CCA8798suki/status/2095571094623474124/photo/1",
+              "media_key": "3_2095571079192543232",
+              "start": 28,
+              "url": "https://t.co/UoZrLsr9eM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2095571094623474124",
+        "in_reply_to_user_id": "1873613909384740864",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2095571079192543232"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2095519205156343928",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wei1716082 长效3-6个月，2500元一针 https://t.co/UoZrLsr9eM"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1873613909384740864",
+        "conversation_id": "2095419730706461172",
+        "created_at": "2026-09-03T14:28:06.000Z",
+        "display_text_range": [
+          13,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-03T15:28:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2095519205156343928"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2048693394226974720",
+              "start": 0,
+              "username": "CCA8798suki"
+            }
+          ]
+        },
+        "geo": {
+          "place_id": "d029ddcdc4fc44b6"
+        },
+        "id": "2095519205156343928",
+        "in_reply_to_user_id": "2048693394226974720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 27,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2095419730706461172",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CCA8798suki 想问问抗雄一针疗期多久多少钱呀，前天刚去找高医生，打了一个月疗期诺雷得，感觉好贵……"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 167cm/45kg | 佛山 |  偏内向 玻璃心 双相中焦 ED GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 151,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2095571094623474124",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1504,
+          "following_count": 1538,
+          "like_count": 11577,
+          "listed_count": 5,
+          "media_count": 152,
+          "tweet_count": 1363
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-30T06:15:57.000Z",
+        "description": "香香软软一碰就哭的🐄酱🏳️‍⚧️🍥｜06年｜170cm体重67.5kg正在努力减肥中｜在校视传生｜坐标广西｜随时抽像｜互fo｜感谢关注｜无证含糖开始时间2026.4.28｜电子fps爱好者｜小证2026.8.20号开出｜半个家长党｜",
+        "id": "1873613909384740864",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2095519205156343928",
+        "name": "奶牛🐄🍥（互fo）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1873613909384740864/1781790373",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2074156365040537600/BJfHQxhC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 86,
+          "following_count": 385,
+          "like_count": 1640,
+          "listed_count": 0,
+          "media_count": 49,
+          "tweet_count": 142
+        },
+        "url": "",
+        "username": "wei1716082",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

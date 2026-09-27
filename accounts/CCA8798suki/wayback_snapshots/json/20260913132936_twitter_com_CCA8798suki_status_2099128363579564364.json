@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2099128363579564364",
+    "created_at": "2026-09-13T13:29:36.000Z",
+    "display_text_range": [
+      0,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-13T14:29:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2099128363579564364"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/GlowingTree880…",
+          "end": 45,
+          "expanded_url": "https://twitter.com/GlowingTree880/status/2099126393837854806",
+          "start": 22,
+          "url": "https://t.co/pVo7eVMVqK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2099128363579564364",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2099126393837854806",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "你在广州还是佛山\n我们佛山这现在雨势也挺大 https://t.co/pVo7eVMVqK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 150,
+        "media_key": "3_2099126385348599808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSGYU2laYAAvNKT.png",
+        "width": 156
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2099128363579564364",
+        "created_at": "2026-09-13T13:29:36.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-13T14:29:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2099128363579564364"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/GlowingTree880…",
+              "end": 45,
+              "expanded_url": "https://twitter.com/GlowingTree880/status/2099126393837854806",
+              "start": 22,
+              "url": "https://t.co/pVo7eVMVqK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2099128363579564364",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2099126393837854806",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你在广州还是佛山\n我们佛山这现在雨势也挺大 https://t.co/pVo7eVMVqK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2099126385348599808"
+          ]
+        },
+        "author_id": "1963297807374106624",
+        "conversation_id": "2099126393837854806",
+        "created_at": "2026-09-13T13:21:46.000Z",
+        "display_text_range": [
+          0,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-13T14:21:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2099126393837854806"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/p8FpB66XjB",
+              "end": 150,
+              "expanded_url": "https://x.com/GlowingTree880/status/2099126393837854806/photo/1",
+              "media_key": "3_2099126385348599808",
+              "start": 127,
+              "url": "https://t.co/p8FpB66XjB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2099126393837854806",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2099126385348599808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "啊哇哇哇！为什么树树子每次去学校都碰上雨天喵，今晚去学校刚下楼就下大雨呜呜，树树子并没有做错什么喵😭 (树树爸会用电瓶车先载树树子去地铁站，所以下大雨不管是雨衣还是撑伞都挡不住)；今年广东的雨季好长喵，记得从4月还是5月开始要不就是40度要不就是在下雨 https://t.co/p8FpB66XjB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 167cm/45kg | 佛山 |  偏内向 玻璃心 双相中焦 ED GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 151,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2099128363579564364",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1573,
+          "following_count": 1581,
+          "like_count": 12297,
+          "listed_count": 5,
+          "media_count": 158,
+          "tweet_count": 1474
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-03T17:47:43.000Z",
+        "description": "是超可爱的树树子喵/mtf🏳️‍⚧️/生产日期2004-04-11/HRT2026-04-11🍥/某小破本计科研究牲在读喵/计算机爱好者/蔚蓝档案重度依赖/想要成为可爱的女孩子！/欢迎互fo喵",
+        "id": "1963297807374106624",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2099126393837854806",
+        "name": "超绝可爱树树子🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1963297807374106624/1756921994",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1963299198570524672/r0UD2-iK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 324,
+          "following_count": 289,
+          "like_count": 1423,
+          "listed_count": 2,
+          "media_count": 37,
+          "tweet_count": 587
+        },
+        "url": "",
+        "username": "GlowingTree880",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

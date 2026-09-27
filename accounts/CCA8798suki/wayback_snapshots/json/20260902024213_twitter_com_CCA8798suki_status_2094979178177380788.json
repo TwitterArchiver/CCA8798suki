@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2094979178177380788",
+    "created_at": "2026-09-02T02:42:13.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-02T03:42:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2094979178177380788"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/bghtnya/status…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/bghtnya/status/2094688458233278869",
+          "start": 9,
+          "url": "https://t.co/wT2q9yYZGM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2094979178177380788",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2094688458233278869",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "华语乐坛传来噩耗 https://t.co/wT2q9yYZGM"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 103703,
+        "height": 1600,
+        "media_key": "13_2094687766345129984",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2094687766345129984/img/4ONVrLrWPt_0L2IM.jpg",
+        "public_metrics": {
+          "view_count": 2631
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2094687766345129984/vid/avc1/1152x720/voEZ3qKZkPeYwp3D.mp4"
+          },
+          {
+            "bit_rate": 25128000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2094687766345129984/vid/avc1/2560x1600/bNqX3UELzCmH3Vsc.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2094687766345129984/vid/avc1/576x360/tafdQZTys0ekgADW.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2094687766345129984/vid/avc1/1728x1080/60EPIq2t3tIcQYS-.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2094687766345129984/pl/E_VPQa_NC8Xckywv.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2094687766345129984/vid/avc1/432x270/L1n3YYcGhhQIE13u.mp4"
+          }
+        ],
+        "width": 2560
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2094979178177380788",
+        "created_at": "2026-09-02T02:42:13.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-02T03:42:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2094979178177380788"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/bghtnya/status…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/bghtnya/status/2094688458233278869",
+              "start": 9,
+              "url": "https://t.co/wT2q9yYZGM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2094979178177380788",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2094688458233278869",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "华语乐坛传来噩耗 https://t.co/wT2q9yYZGM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2094687766345129984"
+          ]
+        },
+        "author_id": "1512976991976402949",
+        "conversation_id": "2094688458233278869",
+        "created_at": "2026-09-01T07:27:00.000Z",
+        "display_text_range": [
+          0,
+          99
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-01T08:27:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2094688458233278869"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 60,
+              "id": "1512976991976402949",
+              "start": 52,
+              "username": "bghtnya"
+            },
+            {
+              "end": 79,
+              "id": "1512976991976402949",
+              "start": 71,
+              "username": "bghtnya"
+            },
+            {
+              "end": 99,
+              "id": "2063957681984225280",
+              "start": 89,
+              "username": "YuwenMewo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Y1J6Vgrtml",
+              "end": 123,
+              "expanded_url": "https://x.com/bghtnya/status/2094688458233278869/video/1",
+              "media_key": "13_2094687766345129984",
+              "start": 100,
+              "url": "https://t.co/Y1J6Vgrtml"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2094688458233278869",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2094687766345129984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 5003,
+          "like_count": 76,
+          "quote_count": 5,
+          "reply_count": 39,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "毓文巧施空蛋计，骗取药娘两万亿\n药圈金曲《朋友的蛋》\n本家：《朋友的酒》 - 李晓杰\n调教：冰棍好烫啊 @bghtnya \n填词：冰棍好烫啊 @bghtnya \n参演：唐毓文  @YuwenMewo https://t.co/Y1J6Vgrtml"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 167cm/45kg | 佛山 |  偏内向 玻璃心 双相中焦 ED GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 151,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2094979178177380788",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1490,
+          "following_count": 1524,
+          "like_count": 11499,
+          "listed_count": 5,
+          "media_count": 150,
+          "tweet_count": 1340
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-10T02:13:28.000Z",
+        "description": "📖🖥 大一计算机 /  🍰1989.06.04 /  🧊🔥 冰棍必须是烫的！/  🍥 断续含糖  / 🏳‍⚧🏳️‍🌈  无性别or跨女同 / 🦋 INFP-A  /   Ⓐ☭ 无政府共产主义   /   🪨登越无人见闻顶，重置五岳三山名",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/bghta6",
+                "end": 23,
+                "expanded_url": "https://t.me/bghta6",
+                "start": 0,
+                "url": "https://t.co/NEsfcXr2hm"
+              }
+            ]
+          }
+        },
+        "id": "1512976991976402949",
+        "is_identity_verified": false,
+        "location": "https://github.com/bghtnya",
+        "most_recent_tweet_id": "2094966940423029006",
+        "name": "冰棍好烫喵 🍥🧊🍔🍟🍜🍣🍙🍧🍮🍩☕️💊🤤",
+        "pinned_tweet_id": "2056035833543815506",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1512976991976402949/1688735742",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2055187971880759296/_-CqoRg3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10878,
+          "following_count": 2335,
+          "like_count": 184105,
+          "listed_count": 21,
+          "media_count": 4168,
+          "tweet_count": 50464
+        },
+        "url": "https://t.co/NEsfcXr2hm",
+        "username": "bghtnya",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "New York Womenswear Fashion Week 10-15 September 2026\nLondon Womenswear Fashion Week 17-21 September 2026\nMilan Womenswear Fashion Week 22-28 September 2026\nParis Womenswear Fashion Week 28-6 October 2026",
+          "id": "2090752060832571392",
+          "name": "Fashion Weeks (Womenswear SS27) "
+        }
+      }
+    ],
+    "conversation_id": "2100077592460329428",
+    "created_at": "2026-09-16T04:21:30.000Z",
+    "display_text_range": [
+      0,
+      94
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-16T05:21:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2100077592460329428"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2100077592460329428",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "修我的适马70-300 APO DG花了360大洋\n加上原本买它就花了500大洋，总价值加起来都快够一颗尼康AFS 24-70 f2.8 G ED了\n\n真糟心啊，当时买的时候就应该多看看的\n\n昨晚还梦到我那私人老爹又家暴我，具体的场景就是我在好好吃东西然后他突然什么理由都没有就开始打我，而且因为精神科药物的问题导致特别真实"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "修我的适马70-300 APO DG花了360大洋\n加上原本买它就花了500大洋，总价值加起来都快够一颗尼康AFS 24-70 f2.8 G ED了\n\n真糟心啊，当时买的时候就应该多看看的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "New York Womenswear Fashion Week 10-15 September 2026\nLondon Womenswear Fashion Week 17-21 September 2026\nMilan Womenswear Fashion Week 22-28 September 2026\nParis Womenswear Fashion Week 28-6 October 2026",
+              "id": "2090752060832571392",
+              "name": "Fashion Weeks (Womenswear SS27) "
+            }
+          }
+        ],
+        "conversation_id": "2100077592460329428",
+        "created_at": "2026-09-16T04:21:30.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-16T05:21:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2100077592460329428"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2100077592460329428",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "修我的适马70-300 APO DG花了360大洋\n加上原本买它就花了500大洋，总价值加起来都快够一颗尼康AFS 24-70 f2.8 G ED了\n\n真糟心啊，当时买的时候就应该多看看的\n\n昨晚还梦到我那私人老爹又家暴我，具体的场景就是我在好好吃东西然后他突然什么理由都没有就开始打我，而且因为精神科药物的问题导致特别真实"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "修我的适马70-300 APO DG花了360大洋\n加上原本买它就花了500大洋，总价值加起来都快够一颗尼康AFS 24-70 f2.8 G ED了\n\n真糟心啊，当时买的时候就应该多看看的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 167cm/45kg | 佛山 |  偏内向 玻璃心 双相中焦 ED GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 151,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2100077592460329428",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1618,
+          "following_count": 1594,
+          "like_count": 12542,
+          "listed_count": 5,
+          "media_count": 166,
+          "tweet_count": 1513
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

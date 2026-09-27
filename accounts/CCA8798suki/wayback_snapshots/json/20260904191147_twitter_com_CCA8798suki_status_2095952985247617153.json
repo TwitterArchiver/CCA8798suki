@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2095493227285790923",
+    "created_at": "2026-09-04T19:11:47.000Z",
+    "display_text_range": [
+      11,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-04T20:11:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2095952985247617153"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2090775236090413056",
+          "start": 0,
+          "username": "Reverix0x"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2095952985247617153",
+    "in_reply_to_user_id": "2090775236090413056",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2095493227285790923",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Reverix0x 你和我生日只差2天诶，我是12/01/03"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 910,
+        "media_key": "3_2095492675881582592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HRSvfH9awAAcTg7.jpg",
+        "width": 752
+      },
+      {
+        "height": 862,
+        "media_key": "3_2095493133115240448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HRSv5vSasAA0LYr.jpg",
+        "width": 1252
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2095493227285790923",
+        "created_at": "2026-09-04T19:11:47.000Z",
+        "display_text_range": [
+          11,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-04T20:11:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2095952985247617153"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2090775236090413056",
+              "start": 0,
+              "username": "Reverix0x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2095952985247617153",
+        "in_reply_to_user_id": "2090775236090413056",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2095493227285790923",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Reverix0x 你和我生日只差2天诶，我是12/01/03"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2095492675881582592",
+            "3_2095493133115240448"
+          ]
+        },
+        "author_id": "2090775236090413056",
+        "conversation_id": "2095493227285790923",
+        "created_at": "2026-09-03T12:44:52.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-03T13:44:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2095493227285790923"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/lwHvxqA9Wp",
+              "end": 111,
+              "expanded_url": "https://x.com/Reverix0x/status/2095493227285790923/photo/1",
+              "media_key": "3_2095492675881582592",
+              "start": 88,
+              "url": "https://t.co/lwHvxqA9Wp"
+            },
+            {
+              "display_url": "pic.x.com/lwHvxqA9Wp",
+              "end": 111,
+              "expanded_url": "https://x.com/Reverix0x/status/2095493227285790923/photo/1",
+              "media_key": "3_2095493133115240448",
+              "start": 88,
+              "url": "https://t.co/lwHvxqA9Wp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2095493227285790923",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2095492675881582592"
+          },
+          {
+            "media_key": "3_2095493133115240448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 11553,
+          "like_count": 146,
+          "quote_count": 0,
+          "reply_count": 57,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "Reverix0x悲惨的一生\n1.6岁的时候妈妈死了\n2.畜生爹再婚了猎奇重组家庭\n3.每天都能被家暴呢\n4.学习不好纯啥子540的总分才考371.35\n5.被睾酮毁掉的废物 https://t.co/lwHvxqA9Wp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 167cm/45kg | 佛山 |  偏内向 玻璃心 双相中焦 ED GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 151,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2095952985247617153",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1513,
+          "following_count": 1544,
+          "like_count": 11604,
+          "listed_count": 5,
+          "media_count": 153,
+          "tweet_count": 1375
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-21T12:17:15.000Z",
+        "description": "MtF🏳️‍⚧️|HRT 2026.8.12土色+泰补+十倍凝胶|无证含糖🍥\n出柜2026/9/2 家人未表态\ncpp/kotlin | vibe coding0 | OIer\n生日2012.1.5|体重55kg|身高169cm\n求同类互fo|爱喝魔爪的小女孩|ENTP-T\n济南市市中区|可贴贴|欢迎找我玩",
+        "id": "2090775236090413056",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2095921208068042844",
+        "name": "Reverix0x🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2095149146537627764",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090775236090413056/1788453307",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090775297293705216/1Q1yp1Ep_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 138,
+          "following_count": 93,
+          "like_count": 234,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 112
+        },
+        "url": "",
+        "username": "Reverix0x",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2099875997537689911",
+    "created_at": "2026-09-16T18:14:27.000Z",
+    "display_text_range": [
+      14,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-16T19:14:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2100287212227276832"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2486372011",
+          "start": 0,
+          "username": "Meowneko_Mio"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2100287212227276832",
+    "in_reply_to_user_id": "2486372011",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2099875997537689911",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Meowneko_Mio 蛙趣，汝不早曰"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2099875997537689911",
+        "created_at": "2026-09-16T18:14:27.000Z",
+        "display_text_range": [
+          14,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-16T19:14:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2100287212227276832"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2486372011",
+              "start": 0,
+              "username": "Meowneko_Mio"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100287212227276832",
+        "in_reply_to_user_id": "2486372011",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2099875997537689911",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Meowneko_Mio 蛙趣，汝不早曰"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2486372011",
+        "conversation_id": "2099875997537689911",
+        "created_at": "2026-09-15T15:00:26.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-15T16:00:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2099875997537689911"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2099875997537689911",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "不冷的冷知識\n\n中國不承認以染色體作為性別鑑定，只承認以外生殖器形态判斷生理性別。\n\n在中國，生理女的定義就是第一性徵為女性性徵，生理男的定義是第一性徵為男性性徵。\n\n法定性別以顯現的外生殖器形態為唯一直觀依據。發生染色體核型與第一性徵不一致時（如 46,XY 完全性雄激素不敏感綜合徵或 46,XX 男性綜合徵），法律與戶籍部門完全以外生殖器的客觀形態判定性別，不以染色體判定性別。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 36,
+          "impression_count": 16637,
+          "like_count": 221,
+          "quote_count": 2,
+          "reply_count": 12,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "不冷的冷知識\n\n中國不承認以染色體作為性別鑑定，只承認以外生殖器形态判斷生理性別。\n\n在中國，生理女的定義就是第一性徵為女性性徵，生理男的定義是第一性徵為男性性徵。\n\n法定性別以顯現的外生殖器形態為唯一直觀依據。發生染色體核型與第一性徵不一致時（如 46,XY 完全性雄激素不敏感綜合徵或"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 167cm/45kg | 佛山 |  偏内向 玻璃心 双相中焦 ED GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 151,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2100287212227276832",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1620,
+          "following_count": 1612,
+          "like_count": 12689,
+          "listed_count": 5,
+          "media_count": 167,
+          "tweet_count": 1532
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-05-10T01:56:58.000Z",
+        "description": "Moonlight @chacattleya｜📷 | 🚃 | 🇲🇴 | 🇭🇰 ｜Best Linux @debian｜💫@McXiaowei @RenkoUsagi1155",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 10,
+                "username": "chacattleya"
+              },
+              {
+                "end": 58,
+                "start": 51,
+                "username": "debian"
+              },
+              {
+                "end": 70,
+                "start": 60,
+                "username": "McXiaowei"
+              },
+              {
+                "end": 86,
+                "start": 71,
+                "username": "RenkoUsagi1155"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "mio.mtf.im",
+                "end": 23,
+                "expanded_url": "https://mio.mtf.im/",
+                "start": 0,
+                "url": "https://t.co/pXwKl7p7Cy"
+              }
+            ]
+          }
+        },
+        "id": "2486372011",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2100250527938519061",
+        "name": "Mio",
+        "pinned_tweet_id": "1911442925419975127",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2486372011/1741537697",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000262071259377664/pPzK0Ja7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1156,
+          "following_count": 966,
+          "like_count": 82247,
+          "listed_count": 5,
+          "media_count": 584,
+          "tweet_count": 4825
+        },
+        "url": "https://t.co/pXwKl7p7Cy",
+        "username": "Meowneko_Mio",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

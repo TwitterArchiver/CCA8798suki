@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2096538796540227902",
+    "created_at": "2026-09-06T10:43:22.000Z",
+    "display_text_range": [
+      28,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-06T11:43:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2096549813009686637"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1687876238474629120",
+          "start": 0,
+          "username": "AgNo3_xq0719"
+        },
+        {
+          "end": 27,
+          "id": "1556293137105969153",
+          "start": 14,
+          "username": "NiimiyaHoshi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2096549813009686637",
+    "in_reply_to_user_id": "1687876238474629120",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2096538796540227902",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AgNo3_xq0719 @NiimiyaHoshi 怎么还接广😡"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2096538783391137793",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HRhm6mHbwAE2YL9.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2096538796540227902",
+        "created_at": "2026-09-06T10:43:22.000Z",
+        "display_text_range": [
+          28,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-06T11:43:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2096549813009686637"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1687876238474629120",
+              "start": 0,
+              "username": "AgNo3_xq0719"
+            },
+            {
+              "end": 27,
+              "id": "1556293137105969153",
+              "start": 14,
+              "username": "NiimiyaHoshi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2096549813009686637",
+        "in_reply_to_user_id": "1687876238474629120",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2096538796540227902",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AgNo3_xq0719 @NiimiyaHoshi 怎么还接广😡"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2096538783391137793"
+          ]
+        },
+        "author_id": "1687876238474629120",
+        "conversation_id": "2096538796540227902",
+        "created_at": "2026-09-06T09:59:35.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-06T10:59:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2096538796540227902"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1556293137105969153",
+              "start": 3,
+              "username": "NiimiyaHoshi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/yAaImrjmM6",
+              "end": 40,
+              "expanded_url": "https://x.com/AgNo3_xq0719/status/2096538796540227902/photo/1",
+              "media_key": "3_2096538783391137793",
+              "start": 17,
+              "url": "https://t.co/yAaImrjmM6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2096538796540227902",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2096538783391137793"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 19,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "何意味@NiimiyaHoshi https://t.co/yAaImrjmM6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 167cm/45kg | 佛山 |  偏内向 玻璃心 双相中焦 ED GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 151,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2096549813009686637",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1513,
+          "following_count": 1544,
+          "like_count": 11705,
+          "listed_count": 5,
+          "media_count": 153,
+          "tweet_count": 1383
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-05T17:20:44.000Z",
+        "description": "09｜od｜自伤｜双相情感障碍｜istp-t｜爱人@llzvkeai @NiimiyaHoshi @fngkli131022 接线下 可私信问 🚪52",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 25,
+                "username": "llzvkeai"
+              },
+              {
+                "end": 48,
+                "start": 35,
+                "username": "NiimiyaHoshi"
+              },
+              {
+                "end": 62,
+                "start": 49,
+                "username": "fngkli131022"
+              }
+            ]
+          }
+        },
+        "id": "1687876238474629120",
+        "is_identity_verified": false,
+        "location": "普瑞巴林星球",
+        "most_recent_tweet_id": "2096547492439679296",
+        "name": "硝酸银#浅（三世）",
+        "pinned_tweet_id": "2095522713213546956",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1687876238474629120/1777450045",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094034451638747136/yTM49hoW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 332,
+          "following_count": 338,
+          "like_count": 849,
+          "listed_count": 1,
+          "media_count": 33,
+          "tweet_count": 397
+        },
+        "url": "",
+        "username": "AgNo3_xq0719",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-07T14:57:25.000Z",
+        "description": "If you're a cat\nA little kitten\nYou must be bluepoint\nMeowing a lot\nHissing a lot\nBut you never purr",
+        "id": "1556293137105969153",
+        "is_identity_verified": false,
+        "location": "中華民國台灣 台南市",
+        "most_recent_tweet_id": "2095879645338169797",
+        "name": "新宮ほし",
+        "pinned_tweet_id": "2040642612579991613",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1556293137105969153/1770176869",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054889524296376320/nGmbmfEx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 380,
+          "following_count": 500,
+          "like_count": 13743,
+          "listed_count": 10,
+          "media_count": 248,
+          "tweet_count": 3064
+        },
+        "url": "",
+        "username": "NiimiyaHoshi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
