@@ -1,0 +1,454 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109585511098839041",
+        "3_2109585527091650560",
+        "3_2109585553436069888",
+        "3_2109585592187305985"
+      ]
+    },
+    "author_id": "2048693394226974720",
+    "conversation_id": "2109585627054588219",
+    "created_at": "2026-10-12T10:03:02.000Z",
+    "display_text_range": [
+      0,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T11:03:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109585627054588219"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1555140316629307393",
+          "start": 3,
+          "username": "MTNEKO8964"
+        },
+        {
+          "end": 28,
+          "id": "2073706386488512512",
+          "start": 16,
+          "username": "shundeboooo"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/gsfgl9sn56",
+          "end": 52,
+          "expanded_url": "https://x.com/CCA8798suki/status/2109585627054588219/photo/1",
+          "media_key": "3_2109585511098839041",
+          "start": 29,
+          "url": "https://t.co/gsfgl9sn56"
+        },
+        {
+          "display_url": "pic.x.com/gsfgl9sn56",
+          "end": 52,
+          "expanded_url": "https://x.com/CCA8798suki/status/2109585627054588219/photo/1",
+          "media_key": "3_2109585527091650560",
+          "start": 29,
+          "url": "https://t.co/gsfgl9sn56"
+        },
+        {
+          "display_url": "pic.x.com/gsfgl9sn56",
+          "end": 52,
+          "expanded_url": "https://x.com/CCA8798suki/status/2109585627054588219/photo/1",
+          "media_key": "3_2109585553436069888",
+          "start": 29,
+          "url": "https://t.co/gsfgl9sn56"
+        },
+        {
+          "display_url": "pic.x.com/gsfgl9sn56",
+          "end": 52,
+          "expanded_url": "https://x.com/CCA8798suki/status/2109585627054588219/photo/1",
+          "media_key": "3_2109585592187305985",
+          "start": 29,
+          "url": "https://t.co/gsfgl9sn56"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109585627054588219",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2109585511098839041"
+      },
+      {
+        "media_key": "3_2109585527091650560"
+      },
+      {
+        "media_key": "3_2109585553436069888"
+      },
+      {
+        "media_key": "3_2109585592187305985"
+      }
+    ],
+    "note_tweet": {
+      "entities": {
+        "mentions": [
+          {
+            "end": 14,
+            "id": "1555140316629307393",
+            "start": 3,
+            "username": "MTNEKO8964"
+          },
+          {
+            "end": 28,
+            "id": "2073706386488512512",
+            "start": 16,
+            "username": "shundeboooo"
+          }
+        ]
+      },
+      "text": "昨天和@MTNEKO8964以及@shundeboooo 一起去逛了位于广州番禺的主播女孩重度依赖快闪店，其中有两三个周边是我觉得比较有性价比的(盲盒吧唧和透卡，一个10一个20)，但大多数的周边可能还是因为成本贵导致定价贵的原因让我觉得定价太高了(比如几百块的小痛包)，逛下来体验还可以，就是不知道为啥租了那么大一个店面真正放置了商品的只有一小部分，而且位置在商场里稍微有些偏僻，碰巧的是遇上了两位地雷系服装的女孩子，说实话我觉得她们的穿搭蛮不错的，而且头发的颜色也很好看(让我有点想和她们合影，但最终还是放弃了)\n\n后面去了位于海珠区的一个商场(图3/图4)，体验了人生中第一把舞萌DX(居然有4台舞萌机子真的很多XwX)，以及游玩了一下太鼓，uhhh但舞萌对我来说还是太难了，最高的得分率只有80%，所以我还是安安分分的当一个弱智吧🤪\n\n顺便还收到了烫好的的超大“精神药品”拼豆，一路拿着个精神药品真的很难绷"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "昨天和@MTNEKO8964以及@shundeboooo https://t.co/gsfgl9sn56"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1988,
+        "media_key": "3_2109585511098839041",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUbA2GRbcAEwSkB.jpg",
+        "width": 1988
+      },
+      {
+        "height": 1627,
+        "media_key": "3_2109585527091650560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUbA3B2aYAAD1Gy.jpg",
+        "width": 1627
+      },
+      {
+        "height": 1611,
+        "media_key": "3_2109585553436069888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUbA4j_aUAAUr-A.jpg",
+        "width": 4096
+      },
+      {
+        "height": 3264,
+        "media_key": "3_2109585592187305985",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUbA60WbQAEcEnk.jpg",
+        "width": 2448
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109585511098839041",
+            "3_2109585527091650560",
+            "3_2109585553436069888",
+            "3_2109585592187305985"
+          ]
+        },
+        "author_id": "2048693394226974720",
+        "conversation_id": "2109585627054588219",
+        "created_at": "2026-10-12T10:03:02.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T11:03:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109585627054588219"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1555140316629307393",
+              "start": 3,
+              "username": "MTNEKO8964"
+            },
+            {
+              "end": 28,
+              "id": "2073706386488512512",
+              "start": 16,
+              "username": "shundeboooo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/gsfgl9sn56",
+              "end": 52,
+              "expanded_url": "https://x.com/CCA8798suki/status/2109585627054588219/photo/1",
+              "media_key": "3_2109585511098839041",
+              "start": 29,
+              "url": "https://t.co/gsfgl9sn56"
+            },
+            {
+              "display_url": "pic.x.com/gsfgl9sn56",
+              "end": 52,
+              "expanded_url": "https://x.com/CCA8798suki/status/2109585627054588219/photo/1",
+              "media_key": "3_2109585527091650560",
+              "start": 29,
+              "url": "https://t.co/gsfgl9sn56"
+            },
+            {
+              "display_url": "pic.x.com/gsfgl9sn56",
+              "end": 52,
+              "expanded_url": "https://x.com/CCA8798suki/status/2109585627054588219/photo/1",
+              "media_key": "3_2109585553436069888",
+              "start": 29,
+              "url": "https://t.co/gsfgl9sn56"
+            },
+            {
+              "display_url": "pic.x.com/gsfgl9sn56",
+              "end": 52,
+              "expanded_url": "https://x.com/CCA8798suki/status/2109585627054588219/photo/1",
+              "media_key": "3_2109585592187305985",
+              "start": 29,
+              "url": "https://t.co/gsfgl9sn56"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109585627054588219",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2109585511098839041"
+          },
+          {
+            "media_key": "3_2109585527091650560"
+          },
+          {
+            "media_key": "3_2109585553436069888"
+          },
+          {
+            "media_key": "3_2109585592187305985"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 14,
+                "id": "1555140316629307393",
+                "start": 3,
+                "username": "MTNEKO8964"
+              },
+              {
+                "end": 28,
+                "id": "2073706386488512512",
+                "start": 16,
+                "username": "shundeboooo"
+              }
+            ]
+          },
+          "text": "昨天和@MTNEKO8964以及@shundeboooo 一起去逛了位于广州番禺的主播女孩重度依赖快闪店，其中有两三个周边是我觉得比较有性价比的(盲盒吧唧和透卡，一个10一个20)，但大多数的周边可能还是因为成本贵导致定价贵的原因让我觉得定价太高了(比如几百块的小痛包)，逛下来体验还可以，就是不知道为啥租了那么大一个店面真正放置了商品的只有一小部分，而且位置在商场里稍微有些偏僻，碰巧的是遇上了两位地雷系服装的女孩子，说实话我觉得她们的穿搭蛮不错的，而且头发的颜色也很好看(让我有点想和她们合影，但最终还是放弃了)\n\n后面去了位于海珠区的一个商场(图3/图4)，体验了人生中第一把舞萌DX(居然有4台舞萌机子真的很多XwX)，以及游玩了一下太鼓，uhhh但舞萌对我来说还是太难了，最高的得分率只有80%，所以我还是安安分分的当一个弱智吧🤪\n\n顺便还收到了烫好的的超大“精神药品”拼豆，一路拿着个精神药品真的很难绷"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "昨天和@MTNEKO8964以及@shundeboooo https://t.co/gsfgl9sn56"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2109585627054588219",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1839,
+          "following_count": 1892,
+          "like_count": 15273,
+          "listed_count": 4,
+          "media_count": 196,
+          "tweet_count": 1853
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-04T10:35:41.000Z",
+        "description": "enby/去二元化主义\n简体中文🇨🇳/正體中文🇹🇼/English🇺🇸（learning）\n喜欢到处发表观点 欢迎指正/对不带脑子的人有很强攻击性\n不见证\n第n次转世/一只🐱\ntg频道https://t.co/lTJOZv0FHG",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/MTNEKO123456",
+                "end": 115,
+                "expanded_url": "https://t.me/MTNEKO123456",
+                "start": 92,
+                "url": "https://t.co/lTJOZv0FHG"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/MTNEKO123",
+                "end": 23,
+                "expanded_url": "http://t.me/MTNEKO123",
+                "start": 0,
+                "url": "https://t.co/ezCWEXTbqs"
+              }
+            ]
+          }
+        },
+        "id": "1555140316629307393",
+        "is_identity_verified": false,
+        "location": "联系我➡️",
+        "most_recent_tweet_id": "2109143543583543802",
+        "name": "面条喵🍥🐱🐈",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1993999956198477824/GL9pGhbD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 159,
+          "following_count": 67,
+          "like_count": 648,
+          "listed_count": 1,
+          "media_count": 13,
+          "tweet_count": 171
+        },
+        "url": "https://t.co/ezCWEXTbqs",
+        "username": "MTNEKO8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-05T09:52:43.000Z",
+        "description": "@schlen_land\n原@shundebo__\n aziwa'ninndro\nshundebo@shundebo.top/\nhttps://t.co/FpBeC0R3JQ\nhttps://t.co/w3qdPcRCe0",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 0,
+                "username": "schlen_land"
+              },
+              {
+                "end": 25,
+                "start": 14,
+                "username": "shundebo__"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/aziwaninndroic…",
+                "end": 87,
+                "expanded_url": "http://t.me/aziwaninndroichi",
+                "start": 64,
+                "url": "https://t.co/FpBeC0R3JQ"
+              },
+              {
+                "display_url": "schlen.top",
+                "end": 111,
+                "expanded_url": "https://schlen.top",
+                "start": 88,
+                "url": "https://t.co/w3qdPcRCe0"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/shundebo2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/shundebo2",
+                "start": 0,
+                "url": "https://t.co/iqOmV7H22o"
+              }
+            ]
+          }
+        },
+        "id": "2073706386488512512",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109155159507091769",
+        "name": "shundebo",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073706956444053504/hFKFFn21_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 153,
+          "following_count": 422,
+          "like_count": 3219,
+          "listed_count": 0,
+          "media_count": 41,
+          "tweet_count": 394
+        },
+        "url": "https://t.co/iqOmV7H22o",
+        "username": "shundeboooo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

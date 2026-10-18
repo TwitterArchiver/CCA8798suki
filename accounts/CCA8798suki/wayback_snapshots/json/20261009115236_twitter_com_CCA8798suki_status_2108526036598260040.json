@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2108502766100590879",
+    "created_at": "2026-10-09T11:52:36.000Z",
+    "display_text_range": [
+      9,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T12:52:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108526036598260040"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2072154670919974912",
+          "start": 0,
+          "username": "yyxx718"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108526036598260040",
+    "in_reply_to_user_id": "2072154670919974912",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108502766100590879",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yyxx718 劳保常用伎俩之丢人现眼"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2108502755094712320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HULoFZ1aUAASgS0.jpg",
+        "width": 1117
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2108502766100590879",
+        "created_at": "2026-10-09T11:52:36.000Z",
+        "display_text_range": [
+          9,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T12:52:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108526036598260040"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2072154670919974912",
+              "start": 0,
+              "username": "yyxx718"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108526036598260040",
+        "in_reply_to_user_id": "2072154670919974912",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108502766100590879",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yyxx718 劳保常用伎俩之丢人现眼"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108502755094712320"
+          ]
+        },
+        "author_id": "2072154670919974912",
+        "conversation_id": "2108502766100590879",
+        "created_at": "2026-10-09T10:20:08.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T11:20:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108502766100590879"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vI1xYnqctF",
+              "end": 71,
+              "expanded_url": "https://x.com/yyxx718/status/2108502766100590879/photo/1",
+              "media_key": "3_2108502755094712320",
+              "start": 48,
+              "url": "https://t.co/vI1xYnqctF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108502766100590879",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108502755094712320"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 164,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这是歧视！😭\n为什么你们都能自主开单\n我附近的医院我爸不让我去🌚\n我爸在那工作他说丢不起这个人 https://t.co/vI1xYnqctF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2108526036598260040",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1818,
+          "following_count": 1865,
+          "like_count": 15030,
+          "listed_count": 4,
+          "media_count": 194,
+          "tweet_count": 1822
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-01T03:08:58.000Z",
+        "description": "精神状态似乎稳定 准备上学（",
+        "id": "2072154670919974912",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108502766100590879",
+        "name": "yyxx🍥",
+        "pinned_tweet_id": "2106068727745908990",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2072154670919974912/1791115872",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106718731519045633/fcOEvLDe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 481,
+          "following_count": 89,
+          "like_count": 208,
+          "listed_count": 2,
+          "media_count": 40,
+          "tweet_count": 183
+        },
+        "url": "",
+        "username": "yyxx718",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

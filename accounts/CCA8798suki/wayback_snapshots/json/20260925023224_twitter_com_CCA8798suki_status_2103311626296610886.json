@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2103160817419997566",
+    "created_at": "2026-09-25T02:32:24.000Z",
+    "display_text_range": [
+      14,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-25T03:32:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103311626296610886"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2064296390704975873",
+          "start": 0,
+          "username": "AdaugoAguiyi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103311626296610886",
+    "in_reply_to_user_id": "2064296390704975873",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103160817419997566",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AdaugoAguiyi 恭喜ヾ ^_^♪"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 14833,
+        "height": 1280,
+        "media_key": "13_2103160737921183744",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2103160737921183744/img/oa4pETQ8OgBh320d.jpg",
+        "public_metrics": {
+          "view_count": 1223060
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2103160737921183744/vid/avc1/320x568/jCjgwZOlTIJtoJuN.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2103160737921183744/vid/avc1/480x852/P-UkaMY-xJkoYy_G.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2103160737921183744/vid/avc1/720x1280/vDuJmoOtkINpemlq.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2103160737921183744/pl/JuyvSnQaPCL7FQYn.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2103160817419997566",
+        "created_at": "2026-09-25T02:32:24.000Z",
+        "display_text_range": [
+          14,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T03:32:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103311626296610886"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2064296390704975873",
+              "start": 0,
+              "username": "AdaugoAguiyi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103311626296610886",
+        "in_reply_to_user_id": "2064296390704975873",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103160817419997566",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AdaugoAguiyi 恭喜ヾ ^_^♪"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2103160737921183744"
+          ]
+        },
+        "author_id": "2064296390704975873",
+        "conversation_id": "2103160817419997566",
+        "created_at": "2026-09-24T16:33:08.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-24T17:33:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103160817419997566"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kLWHaq7s2O",
+              "end": 71,
+              "expanded_url": "https://x.com/AdaugoAguiyi/status/2103160817419997566/video/1",
+              "media_key": "13_2103160737921183744",
+              "start": 48,
+              "url": "https://t.co/kLWHaq7s2O"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103160817419997566",
+        "lang": "fr",
+        "media_metadata": [
+          {
+            "media_key": "13_2103160737921183744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 465,
+          "impression_count": 2122585,
+          "like_count": 42125,
+          "quote_count": 38,
+          "reply_count": 122,
+          "retweet_count": 979
+        },
+        "reply_settings": "everyone",
+        "text": "Officially Çànçer free. Congratulations to her. https://t.co/kLWHaq7s2O"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2103311626296610886",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1729,
+          "following_count": 1745,
+          "like_count": 13771,
+          "listed_count": 5,
+          "media_count": 184,
+          "tweet_count": 1705
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-09T10:41:52.000Z",
+        "description": "Faith, Prayer & Global News — bringing people together through prayer while keeping them informed about what’s happening around the world.",
+        "id": "2064296390704975873",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2103263205845787128",
+        "name": "Adaugo Aguiyi",
+        "pinned_tweet_id": "2094910498902843783",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2064296390704975873/1782903883",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2064297452740509697/FrxOf5uK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2098,
+          "following_count": 1053,
+          "like_count": 305,
+          "listed_count": 2,
+          "media_count": 993,
+          "tweet_count": 1371
+        },
+        "url": "",
+        "username": "AdaugoAguiyi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2106338834694975534",
+    "created_at": "2026-10-03T14:58:57.000Z",
+    "display_text_range": [
+      13,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T15:58:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106398608799232414"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2098782134307840000",
+          "start": 0,
+          "username": "tsinginlove"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106398608799232414",
+    "in_reply_to_user_id": "2098782134307840000",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106338834694975534",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tsinginlove 恭喜"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 506,
+        "media_key": "3_2106338826214051840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTs4AKkaEAAzapg.jpg",
+        "width": 582
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2106338834694975534",
+        "created_at": "2026-10-03T14:58:57.000Z",
+        "display_text_range": [
+          13,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T15:58:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106398608799232414"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2098782134307840000",
+              "start": 0,
+              "username": "tsinginlove"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106398608799232414",
+        "in_reply_to_user_id": "2098782134307840000",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106338834694975534",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tsinginlove 恭喜"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106338826214051840"
+          ]
+        },
+        "author_id": "2098782134307840000",
+        "conversation_id": "2106338834694975534",
+        "created_at": "2026-10-03T11:01:26.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T12:01:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106338834694975534"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AK5P3JFW7f",
+              "end": 30,
+              "expanded_url": "https://x.com/tsinginlove/status/2106338834694975534/photo/1",
+              "media_key": "3_2106338826214051840",
+              "start": 7,
+              "url": "https://t.co/AK5P3JFW7f"
+            },
+            {
+              "display_url": "x.com/tsinginlove/st…",
+              "end": 54,
+              "expanded_url": "https://twitter.com/tsinginlove/status/2106330415107883328",
+              "start": 31,
+              "url": "https://t.co/AeISdWuBME"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106338834694975534",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2106338826214051840"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4010,
+          "like_count": 46,
+          "quote_count": 0,
+          "reply_count": 24,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106330415107883328",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "祝200fo https://t.co/AK5P3JFW7f https://t.co/AeISdWuBME"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2106398608799232414",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1773,
+          "following_count": 1803,
+          "like_count": 14347,
+          "listed_count": 4,
+          "media_count": 187,
+          "tweet_count": 1756
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-12T14:33:49.000Z",
+        "description": "想要和大家交朋友哦😘",
+        "id": "2098782134307840000",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106358068137128247",
+        "name": "青音",
+        "pinned_tweet_id": "2106300136242680179",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098782134307840000/1789224213",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106299186862071808/MIx6n-1a_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 491,
+          "following_count": 268,
+          "like_count": 164,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 65
+        },
+        "url": "",
+        "username": "tsinginlove",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

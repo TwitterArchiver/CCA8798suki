@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2106818461964070981",
+    "created_at": "2026-10-04T18:47:18.000Z",
+    "display_text_range": [
+      0,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T19:47:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2106818461964070981"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/cx330_xyn2/sta…",
+          "end": 51,
+          "expanded_url": "https://twitter.com/cx330_xyn2/status/2106766982947410030",
+          "start": 28,
+          "url": "https://t.co/QvX3nthqTv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106818461964070981",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106766982947410030",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "某人这时候就不会拿刀办事了\n怎么我受到的待遇没有重演呢 https://t.co/QvX3nthqTv"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2106818461964070981",
+        "created_at": "2026-10-04T18:47:18.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T19:47:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106818461964070981"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/cx330_xyn2/sta…",
+              "end": 51,
+              "expanded_url": "https://twitter.com/cx330_xyn2/status/2106766982947410030",
+              "start": 28,
+              "url": "https://t.co/QvX3nthqTv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106818461964070981",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106766982947410030",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "某人这时候就不会拿刀办事了\n怎么我受到的待遇没有重演呢 https://t.co/QvX3nthqTv"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2019787701432532992",
+        "conversation_id": "2106766982947410030",
+        "created_at": "2026-10-04T15:22:45.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T16:22:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106766982947410030"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2106766982947410030",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 457,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我操你妈终于见识到又有主人又有对象的了\n还几把给我驱逐到阳台睡完了她和她主人睡\n这期感觉吃到屎了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2106818461964070981",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1788,
+          "following_count": 1834,
+          "like_count": 14626,
+          "listed_count": 4,
+          "media_count": 189,
+          "tweet_count": 1783
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-06T14:58:22.000Z",
+        "description": "mtf | 跨性别女同 | 闲聊推 | 生产日期2012.8.10 | 168cm70kg东北小药娘 | 现居北京 | 重度抑郁 | 无证含糖 | hrt开始时间2025.6.25 | 炸柜转家长党 | kiger | 同类互fo",
+        "id": "2019787701432532992",
+        "is_identity_verified": false,
+        "location": "北京",
+        "most_recent_tweet_id": "2106766982947410030",
+        "name": "cx330🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2038348080182186181",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2019787701432532992/1773308331",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032028385405530113/r9jQ0gP5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 548,
+          "following_count": 328,
+          "like_count": 177,
+          "listed_count": 1,
+          "media_count": 45,
+          "tweet_count": 181
+        },
+        "url": "",
+        "username": "cx330_xyn2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

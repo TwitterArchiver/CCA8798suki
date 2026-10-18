@@ -1,0 +1,389 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108133639305523200",
+        "3_2108133648851677184"
+      ]
+    },
+    "author_id": "2048693394226974720",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1168499224297656321",
+          "name": "Discord"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1168499224297656321",
+          "name": "Discord"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "id": "1196446161223028736",
+          "name": "Social media"
+        }
+      }
+    ],
+    "conversation_id": "2108133655801639362",
+    "created_at": "2026-10-08T09:53:25.000Z",
+    "display_text_range": [
+      0,
+      131
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T10:53:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108133655801639362"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 131,
+          "id": "1661040982325084160",
+          "start": 122,
+          "username": "sentxna_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/1IABYvUKpE",
+          "end": 155,
+          "expanded_url": "https://x.com/CCA8798suki/status/2108133655801639362/photo/1",
+          "media_key": "3_2108133639305523200",
+          "start": 132,
+          "url": "https://t.co/1IABYvUKpE"
+        },
+        {
+          "display_url": "pic.x.com/1IABYvUKpE",
+          "end": 155,
+          "expanded_url": "https://x.com/CCA8798suki/status/2108133655801639362/photo/1",
+          "media_key": "3_2108133648851677184",
+          "start": 132,
+          "url": "https://t.co/1IABYvUKpE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108133655801639362",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2108133639305523200"
+      },
+      {
+        "media_key": "3_2108133648851677184"
+      }
+    ],
+    "note_tweet": {
+      "entities": {
+        "mentions": [
+          {
+            "end": 131,
+            "id": "1661040982325084160",
+            "start": 122,
+            "username": "sentxna_"
+          },
+          {
+            "end": 212,
+            "id": "1399766153053061121",
+            "start": 204,
+            "username": "premium"
+          },
+          {
+            "end": 223,
+            "id": "17874544",
+            "start": 215,
+            "username": "Support"
+          }
+        ]
+      },
+      "text": "大家请注意！\nX上目前出现了新型骗局！\n「玖捌巧施连环计，骗子误入断头台」\n\n具体骗术如下：\n骗子会以“你的账号不小心被我举报了，如果你在24小时内没有提交申请，你的账号就会被封禁”的方式诱导你添加他们所谓的“客服Discord”\n目前，已知 @sentxna_ 的账号已被盗用，不要相信此人向你发送的任何诱导私信\n请大家更加不要相信他人要求你提供年龄，注册时的国家/地区等信息的骗术！\n\n正规的X客服只有 @premium 和 @Support ！\n\n且正规X客服对你是爱搭不理的(就算有消息也只通过邮件和英语私信发送)，绝对不会用除英语外的外语主动联系你要求发送信息！"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "大家请注意！\nX上目前出现了新型骗局！\n「玖捌巧施连环计，骗子误入断头台」\n\n具体骗术如下：\n骗子会以“你的账号不小心被我举报了，如果你在24小时内没有提交申请，你的账号就会被封禁”的方式诱导你添加他们所谓的“客服Discord”\n目前，已知 @sentxna_ https://t.co/1IABYvUKpE"
+  },
+  "errors": [
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [1399766153053061121].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "1399766153053061121",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1399766153053061121"
+    },
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [17874544].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "17874544",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "17874544"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2108133639305523200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUGYYCXbcAAFalp.jpg",
+        "width": 613
+      },
+      {
+        "height": 578,
+        "media_key": "3_2108133648851677184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUGYYl7aMAAI2AH.jpg",
+        "width": 674
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108133639305523200",
+            "3_2108133648851677184"
+          ]
+        },
+        "author_id": "2048693394226974720",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1168499224297656321",
+              "name": "Discord"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1168499224297656321",
+              "name": "Discord"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          }
+        ],
+        "conversation_id": "2108133655801639362",
+        "created_at": "2026-10-08T09:53:25.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T10:53:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108133655801639362"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 131,
+              "id": "1661040982325084160",
+              "start": 122,
+              "username": "sentxna_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/1IABYvUKpE",
+              "end": 155,
+              "expanded_url": "https://x.com/CCA8798suki/status/2108133655801639362/photo/1",
+              "media_key": "3_2108133639305523200",
+              "start": 132,
+              "url": "https://t.co/1IABYvUKpE"
+            },
+            {
+              "display_url": "pic.x.com/1IABYvUKpE",
+              "end": 155,
+              "expanded_url": "https://x.com/CCA8798suki/status/2108133655801639362/photo/1",
+              "media_key": "3_2108133648851677184",
+              "start": 132,
+              "url": "https://t.co/1IABYvUKpE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108133655801639362",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108133639305523200"
+          },
+          {
+            "media_key": "3_2108133648851677184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 131,
+                "id": "1661040982325084160",
+                "start": 122,
+                "username": "sentxna_"
+              },
+              {
+                "end": 212,
+                "id": "1399766153053061121",
+                "start": 204,
+                "username": "premium"
+              },
+              {
+                "end": 223,
+                "id": "17874544",
+                "start": 215,
+                "username": "Support"
+              }
+            ]
+          },
+          "text": "大家请注意！\nX上目前出现了新型骗局！\n「玖捌巧施连环计，骗子误入断头台」\n\n具体骗术如下：\n骗子会以“你的账号不小心被我举报了，如果你在24小时内没有提交申请，你的账号就会被封禁”的方式诱导你添加他们所谓的“客服Discord”\n目前，已知 @sentxna_ 的账号已被盗用，不要相信此人向你发送的任何诱导私信\n请大家更加不要相信他人要求你提供年龄，注册时的国家/地区等信息的骗术！\n\n正规的X客服只有 @premium 和 @Support ！\n\n且正规X客服对你是爱搭不理的(就算有消息也只通过邮件和英语私信发送)，绝对不会用除英语外的外语主动联系你要求发送信息！"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "大家请注意！\nX上目前出现了新型骗局！\n「玖捌巧施连环计，骗子误入断头台」\n\n具体骗术如下：\n骗子会以“你的账号不小心被我举报了，如果你在24小时内没有提交申请，你的账号就会被封禁”的方式诱导你添加他们所谓的“客服Discord”\n目前，已知 @sentxna_ https://t.co/1IABYvUKpE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2108133655801639362",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1817,
+          "following_count": 1859,
+          "like_count": 14981,
+          "listed_count": 4,
+          "media_count": 192,
+          "tweet_count": 1818
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-23T16:07:04.000Z",
+        "description": "青山swag院大学💜💫💫",
+        "id": "1661040982325084160",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2103077025972125738",
+        "name": "SENTXNA🥷💜",
+        "pinned_tweet_id": "2068989951820419406",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1661040982325084160/1756993100",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2063233303621332992/mKtMHVlf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1250,
+          "following_count": 1293,
+          "like_count": 21777,
+          "listed_count": 2,
+          "media_count": 500,
+          "tweet_count": 1377
+        },
+        "url": "",
+        "username": "sentxna_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

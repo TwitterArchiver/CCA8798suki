@@ -1,0 +1,240 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2109661391351349570",
+    "created_at": "2026-10-12T19:58:19.000Z",
+    "display_text_range": [
+      16,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T20:58:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109735436730147181"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1767135651382931456",
+          "start": 0,
+          "username": "sluggishwinter"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109735436730147181",
+    "in_reply_to_user_id": "1767135651382931456",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109661391351349570",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sluggishwinter 泥嚎！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2109661391351349570",
+        "created_at": "2026-10-12T19:58:19.000Z",
+        "display_text_range": [
+          16,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T20:58:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109735436730147181"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1767135651382931456",
+              "start": 0,
+              "username": "sluggishwinter"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109735436730147181",
+        "in_reply_to_user_id": "1767135651382931456",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109661391351349570",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sluggishwinter 泥嚎！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1767135651382931456",
+        "conversation_id": "2109661391351349570",
+        "created_at": "2026-10-12T15:04:05.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T16:04:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109661391351349570"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 118,
+              "start": 107,
+              "tag": "한국인과연결되고싶다"
+            },
+            {
+              "end": 130,
+              "start": 120,
+              "tag": "想和中国人建立联系"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109661391351349570",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 20396,
+          "like_count": 306,
+          "quote_count": 2,
+          "reply_count": 161,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "韓国、中国のみんな！！\n私の声が聞こえますか～!!!～！\n最近、韓国、中国の方々の投稿をよく見かけますが、私も皆さんと仲良くなりたいです！！！\n私と楽しく遊んでくれる方はいらっしゃいますか？！\n私は日本人です！\n\n#한국인과연결되고싶다 \n#想和中国人建立联系"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2109735436730147181",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1850,
+          "following_count": 1900,
+          "like_count": 15352,
+          "listed_count": 4,
+          "media_count": 196,
+          "tweet_count": 1861
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-11T10:29:24.000Z",
+        "description": "🇯🇵言いたいことをいいますヨ",
+        "id": "1767135651382931456",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109661391351349570",
+        "name": "きき",
+        "pinned_tweet_id": "1767140160230281311",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1767135651382931456/1710154152",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109660483473330176/it_ORDm8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 62,
+          "following_count": 19,
+          "like_count": 20,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 14
+        },
+        "url": "",
+        "username": "sluggishwinter",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

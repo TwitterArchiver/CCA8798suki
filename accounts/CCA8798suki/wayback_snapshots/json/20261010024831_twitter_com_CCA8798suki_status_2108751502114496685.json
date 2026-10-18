@@ -1,0 +1,296 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2108751502114496685",
+    "created_at": "2026-10-10T02:48:31.000Z",
+    "display_text_range": [
+      0,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T03:48:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108751502114496685"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/tan90_258/stat…",
+          "end": 38,
+          "expanded_url": "https://twitter.com/tan90_258/status/2108520459151290624",
+          "start": 15,
+          "url": "https://t.co/R1JPUMSclL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108751502114496685",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108520459151290624",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "希望大家永远不会需要自杀干预 https://t.co/R1JPUMSclL"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 668,
+        "media_key": "3_2108520326329950208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUL4ELyWYAATQQv.jpg",
+        "width": 652
+      },
+      {
+        "height": 626,
+        "media_key": "3_2108520430252257280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUL4KO7W8AAYaHY.jpg",
+        "width": 667
+      },
+      {
+        "height": 711,
+        "media_key": "3_2108520381195653120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUL4HYLWkAAmZ56.jpg",
+        "width": 719
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2108751502114496685",
+        "created_at": "2026-10-10T02:48:31.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T03:48:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108751502114496685"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/tan90_258/stat…",
+              "end": 38,
+              "expanded_url": "https://twitter.com/tan90_258/status/2108520459151290624",
+              "start": 15,
+              "url": "https://t.co/R1JPUMSclL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108751502114496685",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108520459151290624",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "希望大家永远不会需要自杀干预 https://t.co/R1JPUMSclL"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108520326329950208",
+            "3_2108520430252257280",
+            "3_2108520381195653120"
+          ]
+        },
+        "author_id": "2026669427769696256",
+        "conversation_id": "2108520459151290624",
+        "created_at": "2026-10-09T11:30:26.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T12:30:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108520459151290624"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NXDco0b9Jt",
+              "end": 38,
+              "expanded_url": "https://x.com/tan90_258/status/2108520459151290624/photo/1",
+              "media_key": "3_2108520326329950208",
+              "start": 15,
+              "url": "https://t.co/NXDco0b9Jt"
+            },
+            {
+              "display_url": "pic.x.com/NXDco0b9Jt",
+              "end": 38,
+              "expanded_url": "https://x.com/tan90_258/status/2108520459151290624/photo/1",
+              "media_key": "3_2108520430252257280",
+              "start": 15,
+              "url": "https://t.co/NXDco0b9Jt"
+            },
+            {
+              "display_url": "pic.x.com/NXDco0b9Jt",
+              "end": 38,
+              "expanded_url": "https://x.com/tan90_258/status/2108520459151290624/photo/1",
+              "media_key": "3_2108520381195653120",
+              "start": 15,
+              "url": "https://t.co/NXDco0b9Jt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108520459151290624",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108520326329950208"
+          },
+          {
+            "media_key": "3_2108520430252257280"
+          },
+          {
+            "media_key": "3_2108520381195653120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 83,
+          "impression_count": 16322,
+          "like_count": 316,
+          "quote_count": 3,
+          "reply_count": 18,
+          "retweet_count": 15
+        },
+        "reply_settings": "everyone",
+        "text": "木桶饭的三个阶段belike https://t.co/NXDco0b9Jt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2108751502114496685",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1820,
+          "following_count": 1873,
+          "like_count": 15125,
+          "listed_count": 4,
+          "media_count": 194,
+          "tweet_count": 1829
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-25T14:44:00.000Z",
+        "description": "",
+        "id": "2026669427769696256",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108736354162991484",
+        "name": "AndrocurOfficial🍥",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105911936554766336/1cfsOFTl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 72,
+          "following_count": 64,
+          "like_count": 173,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 162
+        },
+        "url": "",
+        "username": "tan90_258",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

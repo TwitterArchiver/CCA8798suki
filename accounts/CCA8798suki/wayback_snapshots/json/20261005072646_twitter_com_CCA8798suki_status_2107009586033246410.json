@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2107000436934967779",
+    "created_at": "2026-10-05T07:26:46.000Z",
+    "display_text_range": [
+      9,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T08:26:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107009586033246410"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1510043826479824896",
+          "start": 0,
+          "username": "GCZZero"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107009586033246410",
+    "in_reply_to_user_id": "1510043826479824896",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107005260615332021",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@GCZZero 你也很棒哒"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2107000436934967779",
+        "created_at": "2026-10-05T07:26:46.000Z",
+        "display_text_range": [
+          9,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T08:26:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107009586033246410"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1510043826479824896",
+              "start": 0,
+              "username": "GCZZero"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107009586033246410",
+        "in_reply_to_user_id": "1510043826479824896",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107005260615332021",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@GCZZero 你也很棒哒"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1510043826479824896",
+        "conversation_id": "2107000436934967779",
+        "created_at": "2026-10-05T07:09:35.000Z",
+        "display_text_range": [
+          13,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T08:09:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107005260615332021"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2048693394226974720",
+              "start": 0,
+              "username": "CCA8798suki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107005260615332021",
+        "in_reply_to_user_id": "2048693394226974720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107000436934967779",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CCA8798suki 抱抱你\n唉 窝不吃药脑子都笨😮‍💨"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2107009586033246410",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1799,
+          "following_count": 1849,
+          "like_count": 14845,
+          "listed_count": 4,
+          "media_count": 190,
+          "tweet_count": 1798
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-01T23:58:06.000Z",
+        "description": "github@groupguanfang/寻找归宿中/升本中/age21/尽量不情绪化讨论正经话题/疯狂碎碎念/record daily emotions/匿名提问https://t.co/XC0Eb6ng7B欧尼酱@gujinchuanqi",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 121,
+                "start": 108,
+                "username": "gujinchuanqi"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/gczzero1/",
+                "end": 105,
+                "expanded_url": "https://ngl.link/gczzero1/",
+                "start": 82,
+                "url": "https://t.co/XC0Eb6ng7B"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "naily.cc",
+                "end": 23,
+                "expanded_url": "https://naily.cc",
+                "start": 0,
+                "url": "https://t.co/nq20eKmkFU"
+              }
+            ]
+          }
+        },
+        "id": "1510043826479824896",
+        "is_identity_verified": true,
+        "location": "0.99m",
+        "most_recent_tweet_id": "2107009583021797487",
+        "name": "Zero（私人版）",
+        "pinned_tweet_id": "2092066599520071749",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1510043826479824896/1680998433",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101832944323317760/QeC_ATS6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 355,
+          "following_count": 1049,
+          "like_count": 25570,
+          "listed_count": 1,
+          "media_count": 254,
+          "tweet_count": 2333
+        },
+        "url": "https://t.co/nq20eKmkFU",
+        "username": "GCZZero",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

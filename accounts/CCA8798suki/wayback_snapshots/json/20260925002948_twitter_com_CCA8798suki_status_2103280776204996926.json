@@ -1,0 +1,286 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2103064313410044026",
+    "created_at": "2026-09-25T00:29:48.000Z",
+    "display_text_range": [
+      10,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-25T01:29:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103280776204996926"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1823636080345931782",
+          "start": 0,
+          "username": "luoaowoo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103280776204996926",
+    "in_reply_to_user_id": "1823636080345931782",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103280573611708642",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@luoaowoo 我不是更垃圾("
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 265,
+        "media_key": "3_2103280358225805313",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTBaV5cbAAEeGA1.jpg",
+        "width": 470
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2103064313410044026",
+        "created_at": "2026-09-25T00:29:48.000Z",
+        "display_text_range": [
+          10,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T01:29:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103280776204996926"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1823636080345931782",
+              "start": 0,
+              "username": "luoaowoo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103280776204996926",
+        "in_reply_to_user_id": "1823636080345931782",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103280573611708642",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@luoaowoo 我不是更垃圾("
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103280358225805313"
+          ]
+        },
+        "author_id": "1823636080345931782",
+        "conversation_id": "2103064313410044026",
+        "created_at": "2026-09-25T00:29:00.000Z",
+        "display_text_range": [
+          13,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T01:29:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103280573611708642"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2048693394226974720",
+              "start": 0,
+              "username": "CCA8798suki"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/L4EJOPhz5I",
+              "end": 97,
+              "expanded_url": "https://x.com/luoaowoo/status/2103280573611708642/photo/1",
+              "media_key": "3_2103280358225805313",
+              "start": 74,
+              "url": "https://t.co/L4EJOPhz5I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103280573611708642",
+        "in_reply_to_user_id": "2048693394226974720",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2103280358225805313"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103064313410044026",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CCA8798suki 完蛋了\n\ncsp-s第一轮无望过线了…玩了这么久的oi第一次栽到第一轮上😭\n\n高二最后一次了我考这么垃圾我对不起所有人😣 https://t.co/L4EJOPhz5I"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2103280776204996926",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1721,
+          "following_count": 1700,
+          "like_count": 13529,
+          "listed_count": 5,
+          "media_count": 185,
+          "tweet_count": 1698
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-14T08:21:45.000Z",
+        "description": "介绍看置顶帖哦～\n坐标河南郑州，欢迎面基，一个不太健康的xyn哦",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "luoaowoo.cn",
+                "end": 23,
+                "expanded_url": "https://luoaowoo.cn",
+                "start": 0,
+                "url": "https://t.co/pqxLKTOWl5"
+              }
+            ]
+          }
+        },
+        "id": "1823636080345931782",
+        "is_identity_verified": false,
+        "location": "🌏🇨🇳",
+        "most_recent_tweet_id": "2103280573611708642",
+        "name": "洛嗷呜luoaowoo",
+        "pinned_tweet_id": "2083162479627243539",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1823636080345931782/1779607027",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1929490251443224576/085L7RI9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 140,
+          "following_count": 160,
+          "like_count": 272,
+          "listed_count": 0,
+          "media_count": 45,
+          "tweet_count": 458
+        },
+        "url": "https://t.co/pqxLKTOWl5",
+        "username": "luoaowoo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
