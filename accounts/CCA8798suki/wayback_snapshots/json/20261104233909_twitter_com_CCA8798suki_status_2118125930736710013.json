@@ -1,0 +1,280 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2117919504550216092",
+    "created_at": "2026-11-04T23:39:09.000Z",
+    "display_text_range": [
+      17,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T00:39:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118125930736710013"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2092869276365418496",
+          "start": 0,
+          "username": "VoidTimelessSea"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118125930736710013",
+    "in_reply_to_user_id": "2092869276365418496",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117919504550216092",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@VoidTimelessSea 节哀，晚安."
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2117919504550216092",
+        "created_at": "2026-11-04T23:39:09.000Z",
+        "display_text_range": [
+          17,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T00:39:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118125930736710013"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2092869276365418496",
+              "start": 0,
+              "username": "VoidTimelessSea"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118125930736710013",
+        "in_reply_to_user_id": "2092869276365418496",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117919504550216092",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@VoidTimelessSea 节哀，晚安."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2092869276365418496",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2117919504550216092",
+        "created_at": "2026-11-04T09:58:53.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T10:58:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117919504550216092"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/m41qpqwe/statu…",
+              "end": 163,
+              "expanded_url": "https://twitter.com/m41qpqwe/status/2117895861673857446",
+              "start": 140,
+              "url": "https://t.co/OWZ11Ut749"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117919504550216092",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 663,
+          "like_count": 33,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117895861673857446",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "为什么啊…不…不要这样…\n昨天还在好好说话的…\n当时我或许就不该因为那件事情去找她…这样她也就不会参与危机干预，也就不会…\n在我的印象里，姐姐真的是很好的人…为什么她…\n姐姐和医生一起接的电话…那也就几乎不可能是…为什么啊…\n姐姐…晚安…愿你在那边是个自由，健康，快乐的女孩子… https://t.co/OWZ11Ut749"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2118125930736710013",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2034,
+          "following_count": 2140,
+          "like_count": 16831,
+          "listed_count": 2,
+          "media_count": 212,
+          "tweet_count": 2265
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-27T06:59:38.000Z",
+        "description": "咱最爱的老婆@saiondiakari\n星幕列文or星落时海| MtF 🏳️‍⚧️| INFP | 178cm 56kg\nHRT 2026.06.01 小证含糖|精神状态很差|同类互fo\n明日方舟/群星Stellaris | 如果哪里做的不合适还请见谅",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 6,
+                "username": "saiondiakari"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/VoidTimelessSea",
+                "end": 23,
+                "expanded_url": "http://t.me/VoidTimelessSea",
+                "start": 0,
+                "url": "https://t.co/qGO7wlJVZs"
+              }
+            ]
+          }
+        },
+        "id": "2092869276365418496",
+        "is_identity_verified": false,
+        "location": "星幕终末第一文明存续舰队 | 出谷记号方舟舰",
+        "most_recent_tweet_id": "2118093642036609436",
+        "name": "星落时海🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2114191561261224395",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2092869276365418496/1791694135",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115253469154004992/cxOhGsDz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 676,
+          "following_count": 426,
+          "like_count": 8186,
+          "listed_count": 0,
+          "media_count": 101,
+          "tweet_count": 1468
+        },
+        "url": "https://t.co/qGO7wlJVZs",
+        "username": "VoidTimelessSea",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

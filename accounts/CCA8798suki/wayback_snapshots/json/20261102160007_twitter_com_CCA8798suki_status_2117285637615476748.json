@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2117285637615476748",
+    "created_at": "2026-11-02T16:00:07.000Z",
+    "display_text_range": [
+      0,
+      111
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T16:59:07.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117285385294487577",
+      "2117285637615476748"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Goldstein19896…",
+          "end": 135,
+          "expanded_url": "https://twitter.com/Goldstein198964/status/2117282685454594332",
+          "start": 112,
+          "url": "https://t.co/shHQ9V2NZD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117285637615476748",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "感谢您的提问，我作以下答复：\n1.大证是指由指定医院开出的用于进行手术或可以用于进行手术的正式易性症诊断\n2.小证是指由地方医院或指定医院开出的不能用于手术，仅用于精神科证明某人患有“性身份障碍”(亦有其他叫法)的证明材料\n3.尚无法明晰您所指的“合规性认证”具体是什么，但上述材料均是为了证明某人患有“性身份障碍”所需的证明材料\n3.两证的持有者不会享受到任何特殊优待\n4.只作为证明材料存在"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117282685454594332",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "感谢您的提问，我作以下答复：\n1.大证是指由指定医院开出的用于进行手术或可以用于进行手术的正式易性症诊断\n2.小证是指由地方医院或指定医院开出的不能用于手术，仅用于精神科证明某人患有“性身份障碍”(亦有其他叫法)的证明材料 https://t.co/shHQ9V2NZD"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2117285385294487577",
+        "created_at": "2026-11-02T15:59:07.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T16:59:07.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117285385294487577",
+          "2117285637615476748"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Goldstein19896…",
+              "end": 131,
+              "expanded_url": "https://twitter.com/Goldstein198964/status/2117282685454594332",
+              "start": 108,
+              "url": "https://t.co/shHQ9V2NZD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117285385294487577",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "感谢您的提问，我作以下答复：\n1.大证是指由指定医院开出的用于进行手术或可以用于进行手术的正式易性症诊断\n2.小证是指由地方医院或指定医院开出的不能用于手术，仅用于精神科证明“性身份障碍”(亦有其他叫法)的证明材料\n3.尚无法明晰您所指的“合规性认证”具体是什么，但上述材料均是为了证明某人患有“性身份障碍”所需的证明材料\n3.两证的持有者不会享受到任何特殊优待\n4.只作为证明材料存在"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117282685454594332",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "感谢您的提问，我作以下答复：\n1.大证是指由指定医院开出的用于进行手术或可以用于进行手术的正式易性症诊断\n2.小证是指由地方医院或指定医院开出的不能用于手术，仅用于精神科证明“性身份障碍”(亦有其他叫法)的证明材料 https://t.co/shHQ9V2NZD"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2117285637615476748",
+        "created_at": "2026-11-02T16:00:07.000Z",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T16:59:07.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117285385294487577",
+          "2117285637615476748"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Goldstein19896…",
+              "end": 135,
+              "expanded_url": "https://twitter.com/Goldstein198964/status/2117282685454594332",
+              "start": 112,
+              "url": "https://t.co/shHQ9V2NZD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117285637615476748",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "感谢您的提问，我作以下答复：\n1.大证是指由指定医院开出的用于进行手术或可以用于进行手术的正式易性症诊断\n2.小证是指由地方医院或指定医院开出的不能用于手术，仅用于精神科证明某人患有“性身份障碍”(亦有其他叫法)的证明材料\n3.尚无法明晰您所指的“合规性认证”具体是什么，但上述材料均是为了证明某人患有“性身份障碍”所需的证明材料\n3.两证的持有者不会享受到任何特殊优待\n4.只作为证明材料存在"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117282685454594332",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "感谢您的提问，我作以下答复：\n1.大证是指由指定医院开出的用于进行手术或可以用于进行手术的正式易性症诊断\n2.小证是指由地方医院或指定医院开出的不能用于手术，仅用于精神科证明某人患有“性身份障碍”(亦有其他叫法)的证明材料 https://t.co/shHQ9V2NZD"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1555458913855713282",
+        "conversation_id": "2116938236778234174",
+        "created_at": "2026-11-02T15:48:24.000Z",
+        "display_text_range": [
+          13,
+          115
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T16:48:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117282685454594332"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2048693394226974720",
+              "start": 0,
+              "username": "CCA8798suki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117282685454594332",
+        "in_reply_to_user_id": "2048693394226974720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116938236778234174",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CCA8798suki 抱歉占个楼：请问贵群体中的大证小证的作用是什么？俩者有什么区别？是作为被纳入大陆医疗体系的合规性认证嘛？是否同时给予其所有者一定的医疗资源的优待？还是只作为一种鉴定结果存在？恕我愚昧，还望解答。顺祝时祺。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2117285637615476748",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2010,
+          "following_count": 2086,
+          "like_count": 16484,
+          "listed_count": 2,
+          "media_count": 211,
+          "tweet_count": 2207
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-05T07:41:32.000Z",
+        "description": "沉迷游戏中",
+        "id": "1555458913855713282",
+        "is_identity_verified": false,
+        "location": "世外桃源",
+        "most_recent_tweet_id": "2117282685454594332",
+        "name": "果尔德施坦因",
+        "pinned_tweet_id": "1696812068429852688",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1555458913855713282/1671205606",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1735324549477240832/A8h7epCO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 297,
+          "following_count": 472,
+          "like_count": 4817,
+          "listed_count": 2,
+          "media_count": 112,
+          "tweet_count": 1408
+        },
+        "url": "",
+        "username": "Goldstein198964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

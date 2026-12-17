@@ -1,0 +1,331 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2117840464028246106",
+    "created_at": "2026-11-04T20:07:24.000Z",
+    "display_text_range": [
+      14,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T21:07:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118072643048071398"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1968104507990216704",
+          "start": 0,
+          "username": "Lynn_Rin0721"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118072643048071398",
+    "in_reply_to_user_id": "1968104507990216704",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117840464028246106",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Lynn_Rin0721 可爱哦"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2117840442041700352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWQUqUbaEAAndGS.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1806,
+        "media_key": "3_2117840453991362561",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWQUrA8bcAEoQbL.jpg",
+        "width": 1257
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2117840464028246106",
+        "created_at": "2026-11-04T20:07:24.000Z",
+        "display_text_range": [
+          14,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T21:07:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118072643048071398"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1968104507990216704",
+              "start": 0,
+              "username": "Lynn_Rin0721"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118072643048071398",
+        "in_reply_to_user_id": "1968104507990216704",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117840464028246106",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Lynn_Rin0721 可爱哦"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117840442041700352",
+            "3_2117840453991362561"
+          ]
+        },
+        "author_id": "1968104507990216704",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2117840464028246106",
+        "created_at": "2026-11-04T04:44:48.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T05:44:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117840464028246106"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 12,
+              "start": 8,
+              "tag": "锦亚澄"
+            },
+            {
+              "end": 21,
+              "start": 13,
+              "tag": "cosplay"
+            },
+            {
+              "end": 26,
+              "start": 23,
+              "tag": "男娘"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/DR3v8Z0SYn",
+              "end": 50,
+              "expanded_url": "https://x.com/Lynn_Rin0721/status/2117840464028246106/photo/1",
+              "media_key": "3_2117840442041700352",
+              "start": 27,
+              "url": "https://t.co/DR3v8Z0SYn"
+            },
+            {
+              "display_url": "pic.x.com/DR3v8Z0SYn",
+              "end": 50,
+              "expanded_url": "https://x.com/Lynn_Rin0721/status/2117840464028246106/photo/1",
+              "media_key": "3_2117840453991362561",
+              "start": 27,
+              "url": "https://t.co/DR3v8Z0SYn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117840464028246106",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117840442041700352"
+          },
+          {
+            "media_key": "3_2117840453991362561"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 38,
+          "impression_count": 14302,
+          "like_count": 406,
+          "quote_count": 0,
+          "reply_count": 66,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "新人第一次发推\n#锦亚澄 #cosplay  #男娘 https://t.co/DR3v8Z0SYn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2118072655442231348",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2031,
+          "following_count": 2119,
+          "like_count": 16698,
+          "listed_count": 2,
+          "media_count": 211,
+          "tweet_count": 2248
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-17T00:07:55.000Z",
+        "description": "男的 无药 172/54 互fo如果我漏了请戳我！\n音游/二游/fps 玩的比较杂喵",
+        "id": "1968104507990216704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118069724823409028",
+        "name": "0721",
+        "pinned_tweet_id": "2117840464028246106",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1968104507990216704/1793767713",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117815430794682368/ykvvSMJH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 284,
+          "following_count": 47,
+          "like_count": 440,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 42
+        },
+        "url": "",
+        "username": "Lynn_Rin0721",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

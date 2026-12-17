@@ -1,0 +1,282 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2111761107341975898",
+    "created_at": "2026-10-18T19:46:04.000Z",
+    "display_text_range": [
+      9,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T20:46:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111906679369674806"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1155044887009660935",
+          "start": 0,
+          "username": "l1ngosu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111906679369674806",
+    "in_reply_to_user_id": "1155044887009660935",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111761107341975898",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@l1ngosu 蹲蹲"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 993,
+        "media_key": "3_2111761097829314560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU57h6aa8AAF-TJ.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2111761107341975898",
+        "created_at": "2026-10-18T19:46:04.000Z",
+        "display_text_range": [
+          9,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T20:46:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111906679369674806"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1155044887009660935",
+              "start": 0,
+              "username": "l1ngosu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111906679369674806",
+        "in_reply_to_user_id": "1155044887009660935",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111761107341975898",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@l1ngosu 蹲蹲"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111761097829314560"
+          ]
+        },
+        "author_id": "1155044887009660935",
+        "conversation_id": "2111761107341975898",
+        "created_at": "2026-10-18T10:07:37.000Z",
+        "display_text_range": [
+          0,
+          158
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T11:07:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111761107341975898"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "欢迎来到 苹果醋分装社，这里是线下游戏的道具商店。 所有商品均为游戏内虚拟道具，不涉及实物发货。 使用果醋币余额购买道具 充值后余额即时到账 购买记录保存在当前账号 虚拟道具不支持退款 如有问题请联系主持人",
+              "display_url": "lingosu.online",
+              "end": 68,
+              "expanded_url": "https://lingosu.online",
+              "start": 45,
+              "status": 200,
+              "title": "苹果醋 | 分装社",
+              "unwound_url": "https://lingosu.online",
+              "url": "https://t.co/N5RqJQewZg"
+            },
+            {
+              "display_url": "pic.x.com/DRhWs0MzHv",
+              "end": 182,
+              "expanded_url": "https://x.com/l1ngosu/status/2111761107341975898/photo/1",
+              "media_key": "3_2111761097829314560",
+              "start": 159,
+              "url": "https://t.co/DRhWs0MzHv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111761107341975898",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111761097829314560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 140,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "（开业抽奖）這！是一個化學極樂社團！\n我們歡迎大家加入蘋果醋分裝社\n歡迎小藥商免費入住喵\nhttps://t.co/N5RqJQewZg\n現在關注轉發+註冊，參與抽獎喵\n註冊邀請碼：LGS-A39A-A27A\n獎池：平壤檳榔pro 2t 3人\n10r 1人\n 阿p毛絨掛件 1人\n 5r   5人\n轉發大於20人開獎 https://t.co/DRhWs0MzHv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2111906679369674806",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1903,
+          "following_count": 1957,
+          "like_count": 15704,
+          "listed_count": 3,
+          "media_count": 200,
+          "tweet_count": 1951
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-07-27T09:18:55.000Z",
+        "description": "蘋果醋分裝社帳號 \n 非個人帳\n✝️耶穌共產主義✝️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lingosu.online",
+                "end": 23,
+                "expanded_url": "http://lingosu.online",
+                "start": 0,
+                "url": "https://t.co/1uhlhM2Vuh"
+              }
+            ]
+          }
+        },
+        "id": "1155044887009660935",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2111842354047127981",
+        "name": "林檎酢",
+        "pinned_tweet_id": "2111742126887424132",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1155044887009660935/1791515995",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108389572581392384/F9TbXwxQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10,
+          "following_count": 34,
+          "like_count": 6,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 5
+        },
+        "url": "https://t.co/1uhlhM2Vuh",
+        "username": "l1ngosu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

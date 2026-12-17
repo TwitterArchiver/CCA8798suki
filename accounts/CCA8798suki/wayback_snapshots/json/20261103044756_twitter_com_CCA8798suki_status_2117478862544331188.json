@@ -1,0 +1,280 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2116936576592957856",
+    "created_at": "2026-11-03T04:47:56.000Z",
+    "display_text_range": [
+      15,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T05:47:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117478862544331188"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1821078137549303808",
+          "start": 0,
+          "username": "baitaokeainie"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117478862544331188",
+    "in_reply_to_user_id": "1821078137549303808",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117447164582580356",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@baitaokeainie 哈哈哈+1"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 300,
+        "media_key": "16_2117447151878062080",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HWKu90ZawAAPNht.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HWKu90ZawAAPNht.mp4"
+          }
+        ],
+        "width": 300
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2116936576592957856",
+        "created_at": "2026-11-03T04:47:56.000Z",
+        "display_text_range": [
+          15,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T05:47:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117478862544331188"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1821078137549303808",
+              "start": 0,
+              "username": "baitaokeainie"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117478862544331188",
+        "in_reply_to_user_id": "1821078137549303808",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117447164582580356",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@baitaokeainie 哈哈哈+1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2117447151878062080"
+          ]
+        },
+        "author_id": "1821078137549303808",
+        "conversation_id": "2116936576592957856",
+        "created_at": "2026-11-03T02:41:58.000Z",
+        "display_text_range": [
+          13,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T03:41:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117447164582580356"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2048693394226974720",
+              "start": 0,
+              "username": "CCA8798suki"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/fq0q3w6VCS",
+              "end": 53,
+              "expanded_url": "https://x.com/baitaokeainie/status/2117447164582580356/photo/1",
+              "media_key": "16_2117447151878062080",
+              "start": 30,
+              "url": "https://t.co/fq0q3w6VCS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117447164582580356",
+        "in_reply_to_user_id": "2048693394226974720",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2117447151878062080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116936576592957856",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CCA8798suki 我也以为定位线是那个裙子的一部分 https://t.co/fq0q3w6VCS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2117478862544331188",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2007,
+          "following_count": 2084,
+          "like_count": 16491,
+          "listed_count": 2,
+          "media_count": 211,
+          "tweet_count": 2213
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-07T06:57:33.000Z",
+        "description": "个人介绍捏：\n性格：内向/善良\n其他：南梁/弱受/笨蛋\n哪有什么你喜欢我的约定，只有那天被风吹散的蒲公英ヾ(^▽^*)))",
+        "id": "1821078137549303808",
+        "is_identity_verified": false,
+        "location": "China GuangDong",
+        "most_recent_tweet_id": "2117451928280187199",
+        "name": "白釉桃かわい",
+        "pinned_tweet_id": "2105286545716765137",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1821078137549303808/1785405564",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1911460850705031168/Jy7CJcSx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 89,
+          "following_count": 31,
+          "like_count": 56,
+          "listed_count": 0,
+          "media_count": 67,
+          "tweet_count": 152
+        },
+        "url": "",
+        "username": "baitaokeainie",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

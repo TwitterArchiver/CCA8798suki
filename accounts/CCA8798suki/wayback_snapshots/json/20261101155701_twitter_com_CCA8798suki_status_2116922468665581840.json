@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2116922468665581840",
+    "created_at": "2026-11-01T15:57:01.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T16:57:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116922468665581840"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1826017288878710784",
+          "start": 3,
+          "username": "_woshiemmm_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116922468665581840",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 9
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116760652991623388",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @_woshiemmm_: 等等500fo了？！\n未免太快了吧。。感谢大家呢www最近没钱啦500fo的抽奖可能要过一会呢，但还是在评论区抽人哦，只不过分一二三等奖啦\n一等奖：国补两盒\n二等奖：国补一盒\n三等奖：13.14的奶茶红包\n除一等奖以外二三等奖都是抽两个人哦，等…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2712,
+        "media_key": "3_2116760643084976128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWA-lv2bgAAFMTK.jpg",
+        "width": 1220
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2116922468665581840",
+        "created_at": "2026-11-01T15:57:01.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T16:57:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116922468665581840"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1826017288878710784",
+              "start": 3,
+              "username": "_woshiemmm_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116922468665581840",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116760652991623388",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @_woshiemmm_: 等等500fo了？！\n未免太快了吧。。感谢大家呢www最近没钱啦500fo的抽奖可能要过一会呢，但还是在评论区抽人哦，只不过分一二三等奖啦\n一等奖：国补两盒\n二等奖：国补一盒\n三等奖：13.14的奶茶红包\n除一等奖以外二三等奖都是抽两个人哦，等…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116760643084976128"
+          ]
+        },
+        "author_id": "1826017288878710784",
+        "conversation_id": "2116760652991623388",
+        "created_at": "2026-11-01T05:14:01.000Z",
+        "display_text_range": [
+          0,
+          151
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T06:14:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116760652991623388"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/R5bBEj06DR",
+              "end": 175,
+              "expanded_url": "https://x.com/_woshiemmm_/status/2116760652991623388/photo/1",
+              "media_key": "3_2116760643084976128",
+              "start": 152,
+              "url": "https://t.co/R5bBEj06DR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116760652991623388",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116760643084976128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 3786,
+          "like_count": 84,
+          "quote_count": 0,
+          "reply_count": 65,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "等等500fo了？！\n未免太快了吧。。感谢大家呢www最近没钱啦500fo的抽奖可能要过一会呢，但还是在评论区抽人哦，只不过分一二三等奖啦\n一等奖：国补两盒\n二等奖：国补一盒\n三等奖：13.14的奶茶红包\n除一等奖以外二三等奖都是抽两个人哦，等到有钱啦就开奖www\n最后，无论如何，鱼子酱都很感谢大家呢 https://t.co/R5bBEj06DR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2116922468665581840",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1968,
+          "following_count": 2046,
+          "like_count": 16236,
+          "listed_count": 3,
+          "media_count": 211,
+          "tweet_count": 2146
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-20T22:03:53.000Z",
+        "description": "15岁/177/51kg/🏳️‍⚧️/mtf\n出厂日期110511\n不od不割手在变成自己想成为模样的途中强化心理素质\n可以叫我Ghoti 也可以叫我鱼子酱\n希望大家都要好好的🥺\nhrt:2026082\n半家长党？\n永远的好姐姐：@Persisting97748",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 131,
+                "start": 115,
+                "username": "Persisting97748"
+              }
+            ]
+          }
+        },
+        "id": "1826017288878710784",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116836893203763245",
+        "name": "Ghoti🍥",
+        "pinned_tweet_id": "2107008314873954550",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1826017288878710784/1787496062",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107484783324594176/5b7PxFeh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 613,
+          "following_count": 208,
+          "like_count": 35,
+          "listed_count": 0,
+          "media_count": 37,
+          "tweet_count": 417
+        },
+        "url": "",
+        "username": "_woshiemmm_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

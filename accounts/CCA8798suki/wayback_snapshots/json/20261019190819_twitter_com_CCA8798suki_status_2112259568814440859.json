@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2111906261000499365",
+    "created_at": "2026-10-19T19:08:19.000Z",
+    "display_text_range": [
+      17,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T20:08:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112259568814440859"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1793728031862951936",
+          "start": 0,
+          "username": "linzi2091622070"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112259568814440859",
+    "in_reply_to_user_id": "1793728031862951936",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112258019853775216",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@linzi2091622070 我不指望他们能听得进去，我只是想防止更多人变成这样的人"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2111906261000499365",
+        "created_at": "2026-10-19T19:08:19.000Z",
+        "display_text_range": [
+          17,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T20:08:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112259568814440859"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1793728031862951936",
+              "start": 0,
+              "username": "linzi2091622070"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112259568814440859",
+        "in_reply_to_user_id": "1793728031862951936",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112258019853775216",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@linzi2091622070 我不指望他们能听得进去，我只是想防止更多人变成这样的人"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1793728031862951936",
+        "conversation_id": "2111906261000499365",
+        "created_at": "2026-10-19T19:02:10.000Z",
+        "display_text_range": [
+          26,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T20:02:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112258019853775216"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2048693394226974720",
+              "start": 0,
+              "username": "CCA8798suki"
+            },
+            {
+              "end": 25,
+              "id": "1696820771468062720",
+              "start": 13,
+              "username": "fmPf1KVp6_S"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112258019853775216",
+        "in_reply_to_user_id": "1793728031862951936",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112257669172253004",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CCA8798suki @fmPf1KVp6_S 看了下你后文主旨是吃药自杀嬉皮笑脸，你觉得这种人，会听得进你说的不给社会添乱嘛😿"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2112259568814440859",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1909,
+          "following_count": 1962,
+          "like_count": 15732,
+          "listed_count": 3,
+          "media_count": 201,
+          "tweet_count": 1965
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-23T19:42:42.000Z",
+        "description": "😘雑食党はどんな素敵なキャラクターも好きです",
+        "id": "1793728031862951936",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112258019853775216",
+        "name": "林芝💤",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1793728031862951936/1775830773",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039048713918947328/8dPmPBh4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 196,
+          "following_count": 312,
+          "like_count": 17365,
+          "listed_count": 0,
+          "media_count": 297,
+          "tweet_count": 1889
+        },
+        "url": "",
+        "username": "linzi2091622070",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

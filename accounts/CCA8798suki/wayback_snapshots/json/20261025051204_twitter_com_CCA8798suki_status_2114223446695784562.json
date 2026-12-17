@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2114223446695784562",
+    "created_at": "2026-10-25T05:12:04.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T06:12:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114223446695784562"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2111365774497771520",
+          "start": 3,
+          "username": "ciluo9790"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114223446695784562",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 16
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113774480392888345",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ciluo9790: 介于之前的号开了蓝v虽然还有但是依旧被shadowban，所以那个号确实没法再用了，不过如果停止被ban还是能用，但至于多久我也不清楚，所以就这个号好好经营，先抽个奖。截止到11.15，条件关注评论转发，被shadowban可以私信我我会在互关列表…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1202,
+        "media_key": "3_2113774472742555649",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVWirwcb0AEGIS5.jpg",
+        "width": 1308
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2114223446695784562",
+        "created_at": "2026-10-25T05:12:04.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T06:12:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114223446695784562"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2111365774497771520",
+              "start": 3,
+              "username": "ciluo9790"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114223446695784562",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 16
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113774480392888345",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ciluo9790: 介于之前的号开了蓝v虽然还有但是依旧被shadowban，所以那个号确实没法再用了，不过如果停止被ban还是能用，但至于多久我也不清楚，所以就这个号好好经营，先抽个奖。截止到11.15，条件关注评论转发，被shadowban可以私信我我会在互关列表…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113774472742555649"
+          ]
+        },
+        "author_id": "2111365774497771520",
+        "conversation_id": "2113774480392888345",
+        "created_at": "2026-10-23T23:28:02.000Z",
+        "display_text_range": [
+          0,
+          160
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T00:28:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113774480392888345"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/DeZfodsVIZ",
+              "end": 184,
+              "expanded_url": "https://x.com/ciluo9790/status/2113774480392888345/photo/1",
+              "media_key": "3_2113774472742555649",
+              "start": 161,
+              "url": "https://t.co/DeZfodsVIZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113774480392888345",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113774472742555649"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 547,
+          "like_count": 23,
+          "quote_count": 1,
+          "reply_count": 17,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "介于之前的号开了蓝v虽然还有但是依旧被shadowban，所以那个号确实没法再用了，不过如果停止被ban还是能用，但至于多久我也不清楚，所以就这个号好好经营，先抽个奖。截止到11.15，条件关注评论转发，被shadowban可以私信我我会在互关列表抽\n1等奖30块1人\n2等奖20块1人\n3等奖6块3人\n很抱歉我没啥钱了 https://t.co/DeZfodsVIZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2114223446695784562",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1940,
+          "following_count": 2020,
+          "like_count": 16064,
+          "listed_count": 3,
+          "media_count": 208,
+          "tweet_count": 2112
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-17T07:58:17.000Z",
+        "description": "大号@therealciluo999\n被shadowban了所以会用这个号\n会慢一点fo回去",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 2,
+                "username": "therealciluo999"
+              }
+            ]
+          }
+        },
+        "id": "2111365774497771520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113839738675474731",
+        "name": "辞落n号机",
+        "pinned_tweet_id": "2113774480392888345",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2111365774497771520/1792224845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111366297150013440/bdXY3epk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 23,
+          "like_count": 17,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 18
+        },
+        "url": "",
+        "username": "ciluo9790",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

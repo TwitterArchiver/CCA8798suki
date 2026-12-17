@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2111235592126357620",
+    "created_at": "2026-10-18T03:40:09.000Z",
+    "display_text_range": [
+      12,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T04:40:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111663597269274878"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1582160749648285697",
+          "start": 0,
+          "username": "Dangdangpi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111663597269274878",
+    "in_reply_to_user_id": "1582160749648285697",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111235592126357620",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Dangdangpi 我滴天哪....太恐怖了，我必须庆幸我的父母至少不是这种冷漠无情的人"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2111235592126357620",
+        "created_at": "2026-10-18T03:40:09.000Z",
+        "display_text_range": [
+          12,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T04:40:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111663597269274878"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1582160749648285697",
+              "start": 0,
+              "username": "Dangdangpi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111663597269274878",
+        "in_reply_to_user_id": "1582160749648285697",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111235592126357620",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Dangdangpi 我滴天哪....太恐怖了，我必须庆幸我的父母至少不是这种冷漠无情的人"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1582160749648285697",
+        "conversation_id": "2111235592126357620",
+        "created_at": "2026-10-16T23:19:24.000Z",
+        "display_text_range": [
+          0,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T00:19:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111235592126357620"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111235592126357620",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "一些被关在山西精卫的经历\n\n8月27日，我在开放病房吃了24t普瑞巴林被强制洗胃之后，医院说不再接收我。我本以为是可以不再住院，但是被家长以评估能否做mect骗到了山西省精神卫生中心五层中医科。\n\n中医科是山西精卫一个全封闭的科室只有一条不算长的楼道和两侧的病房。刚进入护士站时，给我量血压称体重，我还没有发现什么异常，以为是评估mect，直到三个护士带着我进入病房，我才发现不对劲，转头往外跑时，被直接按住拉到了监护室的床上，四肢绑了起来，只能以一个固定的姿势，感受着躯体化，望着天花板。\n\n没一会，护士带着病号服进来，强制扒下了我的衣服，数我身上有多少道自残的痕迹。我有说我可以自己换衣服，但却被无视掉，解开双脚换完裤子又锁上，再解开双手给我换完了病号服，之后就将监护室的门锁上。我大声喊着护士，却一点回应都没有…\n\n再然后，医生来了，我和他说告诉我家长，我要转院到回龙观，和邸晓兰说好了，要去那边住院。但全部都被无视掉，反而问我我和我对象有没有过亲密行为但完全没问病情，我至今都很不满医生不从患者这里了解病情，反而全部从家长那里了解…并且医生一直称呼我对象为你的小男友，有点讨厌……\n\n四肢被固定在床边，动弹不得，躯体化让胸口心脏全身肌肉不断的刺痛着，绝望感，无力感想要死亡，却做不到。我难受着不断喊着护士，这次似乎是有病友帮我转达，和护士说完症状之后，叫来了枕边心电图，做完之后，又将我锁在监护室，石沉大海。直到第二天我才知道昨晚做的心电图有问题，但是却被置之不理。\n\n第二日，我被从床上解开，穿上了约束衣，约束衣似乎从来都不洗，味道很大。监护室会锁门，我只能在狭窄且不长的楼道漫无目的的走来走去，周边有大叫的人，躺在地上的人，趴着匍匐前进的，还有痴呆很严重的人，恐惧感一直包裹着我…\n\n在这里面的日子没有手机，自从穿上约束衣开始，我一直在解离，强烈的不真实感，不敢相信我真的非自愿入院了，不相信父母会这样做，还保留着能转院的希望。于是在第五天，在范主任查房的时候，我把一块香皂切成小块吞了下去，以为这样可以洗胃，洗胃的话应该能见到父母，可是我错了，一个曾是军人的护士把我按倒在床上，半跪在我身上，给我绑上了约束带，之后便又锁上了监护室的门，把我放置不管…\n\n又回到了最初被绑起来的日子，监护室里的其他人，上小便都是不能下床的，会使用尿壶接，但我一直无法接受尿壶，央求护士带我去卫生间，很多护士都特别不耐烦，只有一个护士愿意带我去，这似乎还成为了当时的一点心理安慰。\n\n被绑起来的日子十分难熬，身体几乎无法活动，只能躺在床上，望着天花板，十分的折磨。每天都在恳求医生给我解开，但一直都不被理睬…\n\n被绑起来的时候，医生给我开了mect，做mect变成了放风，可以不用躺在床上，但是约束带会像手铐一样约束住两只手，根据护士回忆说我第一次做mect的时候做完就无意识流眼泪，哭的特别厉害，是抱着护士回到监护室的，当我有意识的时候已经在监护室里了。\n\n这里的饭也特别难吃，似乎一天20元的餐标，吃饭只能用勺子，我好多天不吃饭，被护士威胁说要鼻饲，从鼻子插胃管强制喂w\n\n剩下的之后再写（"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 44,
+          "impression_count": 20670,
+          "like_count": 184,
+          "quote_count": 8,
+          "reply_count": 43,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "一些被关在山西精卫的经历\n\n8月27日，我在开放病房吃了24t普瑞巴林被强制洗胃之后，医院说不再接收我。我本以为是可以不再住院，但是被家长以评估能否做mect骗到了山西省精神卫生中心五层中医科。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2111663597269274878",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1896,
+          "following_count": 1953,
+          "like_count": 15662,
+          "listed_count": 4,
+          "media_count": 199,
+          "tweet_count": 1938
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-18T00:05:01.000Z",
+        "description": "08|晓山瑞希| mtx🍥🏳️‍⚧️|互fo|OI中退|扩列dd|小证含糖\n最爱的春江宝宝(爱人)@cj251051\n最爱最喜欢的姐姐@byeddsrem\n想要爱，铛铛的未来要和春江一起",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 58,
+                "start": 49,
+                "username": "cj251051"
+              },
+              {
+                "end": 77,
+                "start": 67,
+                "username": "byeddsrem"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/dangdangpi",
+                "end": 23,
+                "expanded_url": "https://t.me/dangdangpi",
+                "start": 0,
+                "url": "https://t.co/Qt2xnf19bI"
+              }
+            ]
+          }
+        },
+        "id": "1582160749648285697",
+        "is_identity_verified": false,
+        "location": "誰もいないの世界",
+        "most_recent_tweet_id": "2111625635026362424",
+        "name": "铛铛🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1582160749648285697/1715620509",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076289489815945216/r8olOEvp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 199,
+          "following_count": 206,
+          "like_count": 2985,
+          "listed_count": 1,
+          "media_count": 52,
+          "tweet_count": 905
+        },
+        "url": "https://t.co/Qt2xnf19bI",
+        "username": "Dangdangpi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

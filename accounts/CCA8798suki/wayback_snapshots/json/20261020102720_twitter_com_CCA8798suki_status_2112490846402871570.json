@@ -1,0 +1,301 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2111906261000499365",
+    "created_at": "2026-10-20T10:27:20.000Z",
+    "display_text_range": [
+      33,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T11:27:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112490846402871570"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1636637151919218689",
+          "start": 0,
+          "username": "GetSomeNoodles"
+        },
+        {
+          "end": 32,
+          "id": "1511904281049595904",
+          "start": 16,
+          "username": "xiaoxiu08988226"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112490846402871570",
+    "in_reply_to_user_id": "1636637151919218689",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "本文此处用法仅仅是为了修辞以及增加力量感，并非严谨用法，请您谅解\n\n其次，如果是积极的行动，那么说明行动的“趋势”是在往好的地方发展，同时增加“积极方面”的不确定性，而增加“积极方面”的不确定性不在本文讨论范围内，因为此为社会的主流趋势，或者说是占大部分的主流趋势，反之如果是负面的行动，那么确实会增加“不积极方面”的不确定性，比如因SC导致的各种问题，此类增加的不确定性是本文的讨论范围，请您明晰"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112439153204085219",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@GetSomeNoodles @xiaoxiu08988226 本文此处用法仅仅是为了修辞以及增加力量感，并非严谨用法，请您谅解"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2111906261000499365",
+        "created_at": "2026-10-20T10:27:20.000Z",
+        "display_text_range": [
+          33,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T11:27:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112490846402871570"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1636637151919218689",
+              "start": 0,
+              "username": "GetSomeNoodles"
+            },
+            {
+              "end": 32,
+              "id": "1511904281049595904",
+              "start": 16,
+              "username": "xiaoxiu08988226"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112490846402871570",
+        "in_reply_to_user_id": "1636637151919218689",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "本文此处用法仅仅是为了修辞以及增加力量感，并非严谨用法，请您谅解\n\n其次，如果是积极的行动，那么说明行动的“趋势”是在往好的地方发展，同时增加“积极方面”的不确定性，而增加“积极方面”的不确定性不在本文讨论范围内，因为此为社会的主流趋势，或者说是占大部分的主流趋势，反之如果是负面的行动，那么确实会增加“不积极方面”的不确定性，比如因SC导致的各种问题，此类增加的不确定性是本文的讨论范围，请您明晰"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112439153204085219",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@GetSomeNoodles @xiaoxiu08988226 本文此处用法仅仅是为了修辞以及增加力量感，并非严谨用法，请您谅解"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1636637151919218689",
+        "conversation_id": "2111906261000499365",
+        "created_at": "2026-10-20T07:01:56.000Z",
+        "display_text_range": [
+          30,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T08:01:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112439153204085219"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2048693394226974720",
+              "start": 0,
+              "username": "CCA8798suki"
+            },
+            {
+              "end": 29,
+              "id": "1511904281049595904",
+              "start": 13,
+              "username": "xiaoxiu08988226"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112439153204085219",
+        "in_reply_to_user_id": "2048693394226974720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112253193338122610",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CCA8798suki @xiaoxiu08988226 首先奥卡姆剃刀不是这样用的，其次任何行动都可能增加未来的不确定性"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2112490846402871570",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1911,
+          "following_count": 1978,
+          "like_count": 15820,
+          "listed_count": 3,
+          "media_count": 202,
+          "tweet_count": 1988
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-17T07:54:46.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "xjp.icu",
+                "end": 23,
+                "expanded_url": "https://xjp.icu",
+                "start": 0,
+                "url": "https://t.co/1yqduMWMGM"
+              }
+            ]
+          }
+        },
+        "id": "1636637151919218689",
+        "is_identity_verified": false,
+        "location": "洼地",
+        "most_recent_tweet_id": "2112439153204085219",
+        "name": "整点面条",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1636637151919218689/1774596579",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039188936476778496/gxEwUi0i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 155,
+          "following_count": 439,
+          "like_count": 1949,
+          "listed_count": 3,
+          "media_count": 62,
+          "tweet_count": 768
+        },
+        "url": "https://t.co/1yqduMWMGM",
+        "username": "GetSomeNoodles",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-07T03:10:56.000Z",
+        "description": "爱看毛新宇选集，热爱邓小平战车，预期寿命150岁，指引世界走向独裁非我不可",
+        "id": "1511904281049595904",
+        "is_identity_verified": false,
+        "location": "毛泽东大厦",
+        "most_recent_tweet_id": "2112486395201859655",
+        "name": "毛泽西",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101991899968253952/j2k5Nr_X_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4,
+          "following_count": 15,
+          "like_count": 185,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 329
+        },
+        "url": "",
+        "username": "xiaoxiu08988226",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

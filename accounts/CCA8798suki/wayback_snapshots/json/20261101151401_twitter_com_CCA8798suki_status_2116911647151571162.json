@@ -1,0 +1,298 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2116863637965148261",
+    "created_at": "2026-11-01T15:14:01.000Z",
+    "display_text_range": [
+      12,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T16:14:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116911647151571162"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1188595071433760768",
+          "start": 0,
+          "username": "yyyyueeeee"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116911647151571162",
+    "in_reply_to_user_id": "1188595071433760768",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116863637965148261",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yyyyueeeee 哈哈哈"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15807,
+        "height": 1280,
+        "media_key": "13_2116863538937647104",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116863538937647104/img/16AtxJlnC3cvKS1K.jpg",
+        "public_metrics": {
+          "view_count": 666
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116863538937647104/vid/avc1/320x568/GDLlg16DBfAsBGGL.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116863538937647104/vid/avc1/480x852/Cs4F5qSs5DvZv_nZ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116863538937647104/vid/avc1/720x1280/uEQBefTBZkA4nKqo.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116863538937647104/pl/OSWc6Ao8XFrPrmTZ.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2116863637965148261",
+        "created_at": "2026-11-01T15:14:01.000Z",
+        "display_text_range": [
+          12,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T16:14:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116911647151571162"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1188595071433760768",
+              "start": 0,
+              "username": "yyyyueeeee"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116911647151571162",
+        "in_reply_to_user_id": "1188595071433760768",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116863637965148261",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yyyyueeeee 哈哈哈"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116863538937647104"
+          ]
+        },
+        "author_id": "1188595071433760768",
+        "conversation_id": "2116863637965148261",
+        "created_at": "2026-11-01T12:03:15.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T13:03:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116863637965148261"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pctpeMplG3",
+              "end": 44,
+              "expanded_url": "https://x.com/yyyyueeeee/status/2116863637965148261/video/1",
+              "media_key": "13_2116863538937647104",
+              "start": 21,
+              "url": "https://t.co/pctpeMplG3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116863637965148261",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2116863538937647104"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 1234,
+          "like_count": 94,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "当S会笑场哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈 https://t.co/pctpeMplG3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2116911647151571162",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1967,
+          "following_count": 2043,
+          "like_count": 16204,
+          "listed_count": 3,
+          "media_count": 211,
+          "tweet_count": 2140
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-10-27T23:15:31.000Z",
+        "description": "不是福瑞控,胶佬zen佬,不吃菲比,玩的全是成年的                                                      side笔记@yyyyueeeee | 玩胶日记@YyueJ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 96,
+                "start": 85,
+                "username": "yyyyueeeee"
+              },
+              {
+                "end": 109,
+                "start": 103,
+                "username": "YyueJ"
+              }
+            ]
+          }
+        },
+        "id": "1188595071433760768",
+        "is_identity_verified": false,
+        "location": "广door",
+        "most_recent_tweet_id": "2116876684943413716",
+        "name": "yyyyueeeee",
+        "pinned_tweet_id": "1972661634402513038",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1188595071433760768/1746484296",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2049025590326697984/gr1FSn7o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7051,
+          "following_count": 1216,
+          "like_count": 4,
+          "listed_count": 9,
+          "media_count": 685,
+          "tweet_count": 2519
+        },
+        "url": "",
+        "username": "yyyyueeeee",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

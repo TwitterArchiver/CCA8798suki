@@ -1,0 +1,284 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2111906261000499365",
+    "created_at": "2026-10-21T06:12:06.000Z",
+    "display_text_range": [
+      21,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T07:12:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112789002906734714"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2581798104",
+          "start": 0,
+          "username": "ShinkuCon"
+        },
+        {
+          "end": 20,
+          "id": "2059658307225411584",
+          "start": 11,
+          "username": "squidq25"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112789002906734714",
+    "in_reply_to_user_id": "2581798104",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112746586107441348",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ShinkuCon @squidq25 是的，所以我觉得发表评论前审题是重要的，当然我也有遗漏之处，感谢你们的指出"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2111906261000499365",
+        "created_at": "2026-10-21T06:12:06.000Z",
+        "display_text_range": [
+          21,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T07:12:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112789002906734714"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2581798104",
+              "start": 0,
+              "username": "ShinkuCon"
+            },
+            {
+              "end": 20,
+              "id": "2059658307225411584",
+              "start": 11,
+              "username": "squidq25"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112789002906734714",
+        "in_reply_to_user_id": "2581798104",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112746586107441348",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ShinkuCon @squidq25 是的，所以我觉得发表评论前审题是重要的，当然我也有遗漏之处，感谢你们的指出"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2581798104",
+        "conversation_id": "2111906261000499365",
+        "created_at": "2026-10-21T03:23:33.000Z",
+        "display_text_range": [
+          23,
+          162
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T04:23:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112746586107441348"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2048693394226974720",
+              "start": 0,
+              "username": "CCA8798suki"
+            },
+            {
+              "end": 22,
+              "id": "2059658307225411584",
+              "start": 13,
+              "username": "squidq25"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112746586107441348",
+        "in_reply_to_user_id": "2048693394226974720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112250373780152804",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CCA8798suki @squidq25 真正因為痛苦的人是會因為要去死而嬉皮笑臉的，因為他能真正地離開痛苦了\n而這種人的確不會發消息炫耀，因為沒什麼差了\n\n蠻單純的but for邏輯，所以有人會覺得你說的話太高傲，因為後半句跟前半句不一定是同一批人，但在你眼裡都是不尊重生命的人\n\n但他們就是尊重了生命，才選擇自我了結"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2112789002906734714",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1926,
+          "following_count": 1996,
+          "like_count": 15905,
+          "listed_count": 3,
+          "media_count": 203,
+          "tweet_count": 2038
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-06-22T07:51:25.000Z",
+        "description": "",
+        "id": "2581798104",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112788357868847402",
+        "name": "瑠璃 八重羽",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2581798104/1430391959",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/593731936960450560/N7sQa0fq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8,
+          "following_count": 796,
+          "like_count": 627,
+          "listed_count": 1,
+          "media_count": 375,
+          "tweet_count": 1386
+        },
+        "url": "",
+        "username": "ShinkuCon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-27T15:30:32.000Z",
+        "description": "i am a banana",
+        "id": "2059658307225411584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112642593070944593",
+        "name": "squid",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059658307225411584/1791005713",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110675606157549569/R9Oz65lV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 374,
+          "following_count": 27,
+          "like_count": 1825,
+          "listed_count": 1,
+          "media_count": 166,
+          "tweet_count": 591
+        },
+        "url": "",
+        "username": "squidq25",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

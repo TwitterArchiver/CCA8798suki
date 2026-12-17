@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115059429272109056"
+      ]
+    },
+    "author_id": "2048693394226974720",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2115059665059172387",
+    "created_at": "2026-10-27T12:34:54.000Z",
+    "display_text_range": [
+      0,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T13:34:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115059665059172387"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 47,
+          "id": "2048693394226974720",
+          "start": 35,
+          "username": "CCA8798suki"
+        },
+        {
+          "end": 68,
+          "id": "1797634844719284225",
+          "start": 54,
+          "username": "shiyu_dntknow"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/F1qXNcaobD",
+          "end": 92,
+          "expanded_url": "https://x.com/CCA8798suki/status/2115059665059172387/photo/1",
+          "media_key": "3_2115059429272109056",
+          "start": 69,
+          "url": "https://t.co/F1qXNcaobD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115059665059172387",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2115059429272109056"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "在麦当劳门口因为没有第三台手机拍面基图而面露难色被迫互拍再拼图的两人\n@CCA8798suki &amp; @shiyu_dntknow https://t.co/F1qXNcaobD"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1338,
+        "media_key": "3_2115059429272109056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVozWEiawAAZXcb.jpg",
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115059429272109056"
+          ]
+        },
+        "author_id": "2048693394226974720",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2115059665059172387",
+        "created_at": "2026-10-27T12:34:54.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T13:34:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115059665059172387"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 47,
+              "id": "2048693394226974720",
+              "start": 35,
+              "username": "CCA8798suki"
+            },
+            {
+              "end": 68,
+              "id": "1797634844719284225",
+              "start": 54,
+              "username": "shiyu_dntknow"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/F1qXNcaobD",
+              "end": 92,
+              "expanded_url": "https://x.com/CCA8798suki/status/2115059665059172387/photo/1",
+              "media_key": "3_2115059429272109056",
+              "start": 69,
+              "url": "https://t.co/F1qXNcaobD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115059665059172387",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115059429272109056"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "在麦当劳门口因为没有第三台手机拍面基图而面露难色被迫互拍再拼图的两人\n@CCA8798suki &amp; @shiyu_dntknow https://t.co/F1qXNcaobD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2115059665059172387",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1952,
+          "following_count": 2028,
+          "like_count": 16118,
+          "listed_count": 3,
+          "media_count": 209,
+          "tweet_count": 2126
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-03T14:22:15.000Z",
+        "description": "这里是时语,梦想是做一个温柔的人w\n常驻广州/欢迎同类私信互fo线下面基贴贴\nmtx🏳️‍⚧️(she/her)hrt2026.2.2 小证 26.10.13 birthday🎉09.02.23\nBD快速循环/ADHD/PTSD(已康复)\n我们活着，就是对恶意最大的抵抗”\n时语的自杀性底物→@siuuuuneo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 146,
+                "username": "siuuuuneo"
+              }
+            ]
+          }
+        },
+        "id": "1797634844719284225",
+        "is_identity_verified": false,
+        "location": "Canton,Guangdong",
+        "most_recent_tweet_id": "2114631225046647027",
+        "name": "時語不知道",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1797634844719284225/1770608850",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2006295433988243456/xiUr2jD7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 382,
+          "following_count": 437,
+          "like_count": 1678,
+          "listed_count": 1,
+          "media_count": 48,
+          "tweet_count": 744
+        },
+        "url": "",
+        "username": "shiyu_dntknow",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,747 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Types of sports, like soccer and basketball",
+          "id": "11",
+          "name": "Sport"
+        },
+        "entity": {
+          "description": "Chess",
+          "id": "847869150353440768",
+          "name": "Chess"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+          "id": "1557697289971322880",
+          "name": "Sports & Fitness Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Chess",
+          "id": "847869150353440768",
+          "name": "Chess"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Sports",
+          "id": "847900493514891265",
+          "name": "Sports"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Board Games",
+          "id": "872578743771963392",
+          "name": "Tabletop gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Traditional tabletop games like poker, chess, and mahjong.",
+          "id": "1175097393290735616",
+          "name": "Traditional games"
+        }
+      }
+    ],
+    "conversation_id": "2116216272782569920",
+    "created_at": "2026-10-30T17:10:51.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T18:10:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116216272782569920"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 111,
+          "start": 107,
+          "tag": "xyn"
+        },
+        {
+          "end": 116,
+          "start": 112,
+          "tag": "MtF"
+        },
+        {
+          "end": 123,
+          "start": 117,
+          "tag": "Chess"
+        },
+        {
+          "end": 127,
+          "start": 124,
+          "tag": "中文"
+        },
+        {
+          "end": 133,
+          "start": 128,
+          "tag": "国际象棋"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2045224199120191488",
+          "start": 3,
+          "username": "qwqcon"
+        }
+      ],
+      "urls": [
+        {
+          "description": "Play chess online for free on Chess.com with over 250 million members from around the world. Have fun playing with friends or challenging the computer!",
+          "display_url": "chess.com",
+          "end": 80,
+          "expanded_url": "https://chess.com",
+          "images": [
+            {
+              "height": 630,
+              "url": "https://pbs.twimg.com/news_img/2114595175653834753/VfP8wvrV?format=png&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2114595175653834753/VfP8wvrV?format=png&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 57,
+          "status": 200,
+          "title": "Chess.com - Play Chess Online - Free Games",
+          "unwound_url": "https://www.chess.com/",
+          "url": "https://t.co/gE2ZDJ9NnL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116216272782569920",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116180851574849683",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @qwqcon: 有玩国际象棋的xyn/mtf吗\n如果有的话欢迎加群喵...\n群里还有rapid 1900（https://t.co/gE2ZDJ9NnL）的xyn喵~\n（不过感觉这方面的人特别少呢QwQ）\n#xyn #MtF #Chess #中文 #国际象棋 https…"
+  },
+  "includes": {
+    "media": [
+      {
+        "alt_text": "国际象棋",
+        "height": 1199,
+        "media_key": "3_2116180839096782848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV4vQtraEAAduD8.jpg",
+        "width": 674
+      },
+      {
+        "height": 736,
+        "media_key": "3_2116180382685245440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV4u2JaasAAxY0m.jpg",
+        "width": 735
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Types of sports, like soccer and basketball",
+              "id": "11",
+              "name": "Sport"
+            },
+            "entity": {
+              "description": "Chess",
+              "id": "847869150353440768",
+              "name": "Chess"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+              "id": "1557697289971322880",
+              "name": "Sports & Fitness Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Chess",
+              "id": "847869150353440768",
+              "name": "Chess"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Sports",
+              "id": "847900493514891265",
+              "name": "Sports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Board Games",
+              "id": "872578743771963392",
+              "name": "Tabletop gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Traditional tabletop games like poker, chess, and mahjong.",
+              "id": "1175097393290735616",
+              "name": "Traditional games"
+            }
+          }
+        ],
+        "conversation_id": "2116216272782569920",
+        "created_at": "2026-10-30T17:10:51.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T18:10:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116216272782569920"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 111,
+              "start": 107,
+              "tag": "xyn"
+            },
+            {
+              "end": 116,
+              "start": 112,
+              "tag": "MtF"
+            },
+            {
+              "end": 123,
+              "start": 117,
+              "tag": "Chess"
+            },
+            {
+              "end": 127,
+              "start": 124,
+              "tag": "中文"
+            },
+            {
+              "end": 133,
+              "start": 128,
+              "tag": "国际象棋"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2045224199120191488",
+              "start": 3,
+              "username": "qwqcon"
+            }
+          ],
+          "urls": [
+            {
+              "description": "Play chess online for free on Chess.com with over 250 million members from around the world. Have fun playing with friends or challenging the computer!",
+              "display_url": "chess.com",
+              "end": 80,
+              "expanded_url": "https://chess.com",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2114595175653834753/VfP8wvrV?format=png&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2114595175653834753/VfP8wvrV?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 57,
+              "status": 200,
+              "title": "Chess.com - Play Chess Online - Free Games",
+              "unwound_url": "https://www.chess.com/",
+              "url": "https://t.co/gE2ZDJ9NnL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116216272782569920",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116180851574849683",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @qwqcon: 有玩国际象棋的xyn/mtf吗\n如果有的话欢迎加群喵...\n群里还有rapid 1900（https://t.co/gE2ZDJ9NnL）的xyn喵~\n（不过感觉这方面的人特别少呢QwQ）\n#xyn #MtF #Chess #中文 #国际象棋 https…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116180839096782848",
+            "3_2116180382685245440"
+          ]
+        },
+        "author_id": "2045224199120191488",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Types of sports, like soccer and basketball",
+              "id": "11",
+              "name": "Sport"
+            },
+            "entity": {
+              "description": "Chess",
+              "id": "847869150353440768",
+              "name": "Chess"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+              "id": "1557697289971322880",
+              "name": "Sports & Fitness Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Chess",
+              "id": "847869150353440768",
+              "name": "Chess"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Sports",
+              "id": "847900493514891265",
+              "name": "Sports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Board Games",
+              "id": "872578743771963392",
+              "name": "Tabletop gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Traditional tabletop games like poker, chess, and mahjong.",
+              "id": "1175097393290735616",
+              "name": "Traditional games"
+            }
+          }
+        ],
+        "conversation_id": "2116180851574849683",
+        "created_at": "2026-10-30T14:50:06.000Z",
+        "display_text_range": [
+          0,
+          121
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T15:50:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116180851574849683"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 99,
+              "start": 95,
+              "tag": "xyn"
+            },
+            {
+              "end": 104,
+              "start": 100,
+              "tag": "MtF"
+            },
+            {
+              "end": 111,
+              "start": 105,
+              "tag": "Chess"
+            },
+            {
+              "end": 115,
+              "start": 112,
+              "tag": "中文"
+            },
+            {
+              "end": 121,
+              "start": 116,
+              "tag": "国际象棋"
+            }
+          ],
+          "urls": [
+            {
+              "description": "Play chess online for free on Chess.com with over 250 million members from around the world. Have fun playing with friends or challenging the computer!",
+              "display_url": "chess.com",
+              "end": 68,
+              "expanded_url": "https://chess.com",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2114595175653834753/VfP8wvrV?format=png&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2114595175653834753/VfP8wvrV?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 45,
+              "status": 200,
+              "title": "Chess.com - Play Chess Online - Free Games",
+              "unwound_url": "https://www.chess.com/",
+              "url": "https://t.co/gE2ZDJ9NnL"
+            },
+            {
+              "display_url": "pic.x.com/q8dNFCFSMB",
+              "end": 145,
+              "expanded_url": "https://x.com/qwqcon/status/2116180851574849683/photo/1",
+              "media_key": "3_2116180839096782848",
+              "start": 122,
+              "url": "https://t.co/q8dNFCFSMB"
+            },
+            {
+              "display_url": "pic.x.com/q8dNFCFSMB",
+              "end": 145,
+              "expanded_url": "https://x.com/qwqcon/status/2116180851574849683/photo/1",
+              "media_key": "3_2116180382685245440",
+              "start": 122,
+              "url": "https://t.co/q8dNFCFSMB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116180851574849683",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "alt_text": "国际象棋",
+            "media_key": "3_2116180839096782848"
+          },
+          {
+            "media_key": "3_2116180382685245440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 38,
+          "like_count": 5,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "有玩国际象棋的xyn/mtf吗\n如果有的话欢迎加群喵...\n群里还有rapid 1900（https://t.co/gE2ZDJ9NnL）的xyn喵~\n（不过感觉这方面的人特别少呢QwQ）\n#xyn #MtF #Chess #中文 #国际象棋 https://t.co/q8dNFCFSMB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2116216272782569920",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1955,
+          "following_count": 2025,
+          "like_count": 16130,
+          "listed_count": 3,
+          "media_count": 211,
+          "tweet_count": 2132
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-17T19:34:04.000Z",
+        "description": "🏳️‍⚧️09MtF♓INFP-T🚫家长反对党\n💻CS预备役🎯Target🇩🇪🇧🇪🇪🇺\n🩹MDD/OCD📚27年高考🧑‍🎓UESTC\n♟️Chess😵下手の横好き\n✨欢迎正常dm、互fo私🚀喵～\n😭最好诡秘@luoaowoo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 103,
+                "username": "luoaowoo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "i.qwqcon.com",
+                "end": 23,
+                "expanded_url": "https://i.qwqcon.com",
+                "start": 0,
+                "url": "https://t.co/bBnFU8nqc6"
+              }
+            ]
+          }
+        },
+        "id": "2045224199120191488",
+        "is_identity_verified": false,
+        "location": "Enceladus, Saturn",
+        "most_recent_tweet_id": "2116180851574849683",
+        "name": "浅葱🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2045224199120191488/1790398985",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116178260631617537/A3Sy_TvK_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 553,
+          "following_count": 319,
+          "like_count": 722,
+          "listed_count": 0,
+          "media_count": 27,
+          "tweet_count": 408
+        },
+        "url": "https://t.co/bBnFU8nqc6",
+        "username": "qwqcon",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

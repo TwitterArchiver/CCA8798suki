@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2110526866159480942",
+    "created_at": "2026-10-15T14:01:34.000Z",
+    "display_text_range": [
+      12,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T15:01:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110732820243239347"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2068326497006530560",
+          "start": 0,
+          "username": "emilyzweix"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110732820243239347",
+    "in_reply_to_user_id": "2068326497006530560",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110526866159480942",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@emilyzweix 因为有这些经历，你的人生更精彩\n加油！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1310,
+        "media_key": "3_2110526860623020032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUoY_2hbAAANkCl.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2110526866159480942",
+        "created_at": "2026-10-15T14:01:34.000Z",
+        "display_text_range": [
+          12,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T15:01:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110732820243239347"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2068326497006530560",
+              "start": 0,
+              "username": "emilyzweix"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110732820243239347",
+        "in_reply_to_user_id": "2068326497006530560",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110526866159480942",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@emilyzweix 因为有这些经历，你的人生更精彩\n加油！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110526860623020032"
+          ]
+        },
+        "author_id": "2068326497006530560",
+        "conversation_id": "2110526866159480942",
+        "created_at": "2026-10-15T00:23:11.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T00:56:05.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110520046355415489",
+          "2110526866159480942"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/YgVsxNgPxU",
+              "end": 167,
+              "expanded_url": "https://x.com/emilyzweix/status/2110526866159480942/photo/1",
+              "media_key": "3_2110526860623020032",
+              "start": 144,
+              "url": "https://t.co/YgVsxNgPxU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110526866159480942",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110526860623020032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "还有200天啊，好难熬哦，早上睡不着，想了想自己的精神病史\n\n2016年：第一次在开车上班路上全身手脚麻木，心跳加速，停车路边休息很久才缓解，当时还不知道是躯体化症状\n\n2017年：到处各种检查，神经内科，消化内科，心血管，均检查无殊。反复检查无果，期间伴随多次躯体化 严重影响生活工作 整晚整晚的无法入睡\n\n2018年：浙二医院神经内科医生再次检查无果后，推荐去精神科看看，检测出焦虑症并伴随抑郁症，随后开始用药，但副作用太大了非常难受。朋友介绍省立同德医院的一名精神科医生，详聊后为我制定治疗方案，副作用反应极小，也终于能睡个好觉\n\n2018年大概下半年：焦虑症躯体化发作，导致过度呼吸氧中毒，第一次被120拉去医院\n\n2019年，再度120送医院，同年晋升失败导致我离开上家公司\n\n2018～2026.5 这七年一直在接受精神科治疗，但我出于个人顾虑始终未和医生透露焦虑源是性别焦虑，推说是工作压力，导致医生误判😂，期间躯体化突然发作这种现象我已经学了一些小招数，比如快发作时戴个口罩，尽量控制鼻子呼吸（将舌头抵住上颚）\n\n2026.5.27：我终于和医生坦白了我的性别焦虑问题，医生跟我聊了好久（对不住后面的患者了🤣），认可我的性认同，给了我一些如何缓解的建议，并说如果家人发现他可以帮我去说明情况；同日晚上，我跟爱人坦白了我的性别焦虑，我的童年，我被猥亵的历史，我这么多年为了成为一个好儿子，好爸爸，好丈夫的压力。很幸运，得到了爱人的理解\n\n2026.5.30: 我的医生为我开具了易性症的医院证明（似乎是大证？）\n\n2026.6.2：前往浙二医院内分泌科，在进行一系列体检后，开始正规HRT治疗。之后开始选择SRS医院和适合自己的术式，最终敲定kamol医院，选择腹腔镜乙肠\n\n2026.7.16：第一次发邮件跟kamol医院沟通\n\n2026.7.28：敲定手术日期2027.5.3号，主要考虑给身体适应hrt后的新内分泌作为一年过度\n\n大概就是这样子，2016年到2026年十年跨度，我知道我的选择未来必然面临的生活上职场上的困境，但我无悔\n\n共勉之"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 67567,
+          "like_count": 79,
+          "quote_count": 0,
+          "reply_count": 16,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "还有200天啊，好难熬哦，早上睡不着，想了想自己的精神病史\n\n2016年：第一次在开车上班路上全身手脚麻木，心跳加速，停车路边休息很久才缓解，当时还不知道是躯体化症状\n\n2017年：到处各种检查，神经内科，消化内科，心血管，均检查无殊。反复检查无果，期间伴随多次躯体化 严重影响生活工作 https://t.co/YgVsxNgPxU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2110732820243239347",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1881,
+          "following_count": 1912,
+          "like_count": 15419,
+          "listed_count": 4,
+          "media_count": 198,
+          "tweet_count": 1904
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-20T13:37:08.000Z",
+        "description": "奔四大龄MTF | HRT Ing  | 欢迎同类扩列  | 程序员",
+        "id": "2068326497006530560",
+        "is_identity_verified": false,
+        "location": "China",
+        "most_recent_tweet_id": "2110716515188371819",
+        "name": "Emily🏳️‍⚧️",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109930414320254977/jmmMZQWC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2685,
+          "following_count": 449,
+          "like_count": 1070,
+          "listed_count": 5,
+          "media_count": 83,
+          "tweet_count": 1194
+        },
+        "url": "",
+        "username": "emilyzweix",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,282 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2113070609647518180",
+    "created_at": "2026-10-23T07:00:23.000Z",
+    "display_text_range": [
+      13,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T08:00:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113525929238827103"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1846368308767105024",
+          "start": 0,
+          "username": "AmekuraNina"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113525929238827103",
+    "in_reply_to_user_id": "1846368308767105024",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113070609647518180",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AmekuraNina 太恐怖了d(ŐдŐ๑)"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 6269,
+        "height": 720,
+        "media_key": "13_2113070576587911168",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2113070576587911168/img/2BKcyeMk692iIsWk.jpg",
+        "public_metrics": {
+          "view_count": 41007
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113070576587911168/vid/avc1/480x270/sW3uhU-NrPHv41nA.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113070576587911168/vid/avc1/640x360/pee4Nrs0uOFa8VQH.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113070576587911168/vid/avc1/1280x720/UFi0eJtJI1iGVZeU.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2113070576587911168/pl/NNJAuTNkrZOZO3ZL.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2113070609647518180",
+        "created_at": "2026-10-23T07:00:23.000Z",
+        "display_text_range": [
+          13,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T08:00:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113525929238827103"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1846368308767105024",
+              "start": 0,
+              "username": "AmekuraNina"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113525929238827103",
+        "in_reply_to_user_id": "1846368308767105024",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113070609647518180",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AmekuraNina 太恐怖了d(ŐдŐ๑)"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2113070576587911168"
+          ]
+        },
+        "author_id": "1846368308767105024",
+        "conversation_id": "2113070609647518180",
+        "created_at": "2026-10-22T00:51:06.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T01:51:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113070609647518180"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ajnKIBNwoK",
+              "end": 167,
+              "expanded_url": "https://x.com/AmekuraNina/status/2113070609647518180/video/1",
+              "media_key": "13_2113070576587911168",
+              "start": 144,
+              "url": "https://t.co/ajnKIBNwoK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113070609647518180",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2113070576587911168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 62,
+          "impression_count": 62584,
+          "like_count": 313,
+          "quote_count": 1,
+          "reply_count": 101,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "解释一下昨天发生的事情 我(仁奈) 他(大爷)\n事情是这样的，我前往医院进行每个月的例行激素检查，我按顺序排队等待叫号。听到广播叫号后，我进入了诊室，但此时诊室内还有两名复诊老人正在与医生沟通，仁奈不想打扰别人所以站到旁边等候。这两名老人走后，又进来了一位大妈来复诊…字数限制了看评论区 https://t.co/ajnKIBNwoK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2113525929238827103",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1942,
+          "following_count": 2012,
+          "like_count": 15999,
+          "listed_count": 3,
+          "media_count": 207,
+          "tweet_count": 2081
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-16T01:51:52.000Z",
+        "description": "一具错误的躯壳，和一个被困其中的残缺灵魂\n活在每片褪色的记忆里，却在最美好的年华逝去\n正因心怀对死亡的向往，才更能抱起决心努力活下去\n\n出厂:2010/04/07  hrt:2026/08/29  180/54\n梦想是交到好多朋友，也憧憬着能被温柔以待\n渴望大家来找我聊天，仁奈爱着世间每一个人\n但是不友善我还是会屏蔽的",
+        "id": "1846368308767105024",
+        "is_identity_verified": false,
+        "location": "中国大连",
+        "most_recent_tweet_id": "2113522893179269228",
+        "name": "仁奈nina🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2110207417216798949",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1846368308767105024/1792327150",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2068802788235378688/gIGTmQJV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 849,
+          "following_count": 746,
+          "like_count": 1130,
+          "listed_count": 4,
+          "media_count": 43,
+          "tweet_count": 428
+        },
+        "url": "",
+        "username": "AmekuraNina",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

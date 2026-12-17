@@ -1,0 +1,376 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2115192962082844745",
+    "created_at": "2026-11-03T05:56:42.000Z",
+    "display_text_range": [
+      30,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T06:56:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117496168393650669"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1844059887468507136",
+          "start": 0,
+          "username": "Rei02_Shimizu"
+        },
+        {
+          "end": 29,
+          "id": "1642466383832449024",
+          "start": 15,
+          "username": "Rei01_Shimizu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117496168393650669",
+    "in_reply_to_user_id": "1844059887468507136",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115192962082844745",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Rei02_Shimizu @Rei01_Shimizu ✓✓✓互fo吗"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [Rei01_Shimizu].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "Rei01_Shimizu",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "Rei01_Shimizu"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2115192955346845697",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVqsyT7bgAEXlAe.jpg",
+        "width": 1176
+      },
+      {
+        "height": 570,
+        "media_key": "3_2115192955350958080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVqsyT8aQAAVdcv.jpg",
+        "width": 570
+      },
+      {
+        "height": 1552,
+        "media_key": "3_2115192955292332032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVqsyTubsAAYm79.jpg",
+        "width": 916
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2115192955355226112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVqsyT9bYAA6w0n.jpg",
+        "width": 1174
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2115192962082844745",
+        "created_at": "2026-11-03T05:56:42.000Z",
+        "display_text_range": [
+          30,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T06:56:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117496168393650669"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1844059887468507136",
+              "start": 0,
+              "username": "Rei02_Shimizu"
+            },
+            {
+              "end": 29,
+              "id": "1642466383832449024",
+              "start": 15,
+              "username": "Rei01_Shimizu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117496168393650669",
+        "in_reply_to_user_id": "1844059887468507136",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115192962082844745",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Rei02_Shimizu @Rei01_Shimizu ✓✓✓互fo吗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115192955346845697",
+            "3_2115192955350958080",
+            "3_2115192955292332032",
+            "3_2115192955355226112"
+          ]
+        },
+        "author_id": "1844059887468507136",
+        "conversation_id": "2115192962082844745",
+        "created_at": "2026-10-27T21:24:35.000Z",
+        "display_text_range": [
+          0,
+          151
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T22:24:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115192962082844745"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 45,
+              "id": "1642466383832449024",
+              "start": 31,
+              "username": "Rei01_Shimizu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2CNOUYQK8m",
+              "end": 175,
+              "expanded_url": "https://x.com/Rei02_Shimizu/status/2115192962082844745/photo/1",
+              "media_key": "3_2115192955346845697",
+              "start": 152,
+              "url": "https://t.co/2CNOUYQK8m"
+            },
+            {
+              "display_url": "pic.x.com/2CNOUYQK8m",
+              "end": 175,
+              "expanded_url": "https://x.com/Rei02_Shimizu/status/2115192962082844745/photo/1",
+              "media_key": "3_2115192955350958080",
+              "start": 152,
+              "url": "https://t.co/2CNOUYQK8m"
+            },
+            {
+              "display_url": "pic.x.com/2CNOUYQK8m",
+              "end": 175,
+              "expanded_url": "https://x.com/Rei02_Shimizu/status/2115192962082844745/photo/1",
+              "media_key": "3_2115192955292332032",
+              "start": 152,
+              "url": "https://t.co/2CNOUYQK8m"
+            },
+            {
+              "display_url": "pic.x.com/2CNOUYQK8m",
+              "end": 175,
+              "expanded_url": "https://x.com/Rei02_Shimizu/status/2115192962082844745/photo/1",
+              "media_key": "3_2115192955355226112",
+              "start": 152,
+              "url": "https://t.co/2CNOUYQK8m"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115192962082844745",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115192955346845697"
+          },
+          {
+            "media_key": "3_2115192955350958080"
+          },
+          {
+            "media_key": "3_2115192955292332032"
+          },
+          {
+            "media_key": "3_2115192955355226112"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 201,
+                "start": 198,
+                "tag": "门槛"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 45,
+                "id": "1642466383832449024",
+                "start": 31,
+                "username": "Rei01_Shimizu"
+              }
+            ]
+          },
+          "text": "你好！这里是小潋🚪52纯绿其余陪伴请私信我（女生不用过）\n前世@Rei01_Shimizu｜互关回家好吗\n07｜大二休学中｜ip贵阳\n磕药｜餐券｜重抑重焦｜双性恋｜抽烟｜喝酒\n我是日语生！所以我会唱很多日语歌，\n然后啊我还会画画！如果你搞oc的话我可以给你画oc！\n偶尔也会擦点边…具体的可以私信我了解\n私信没有回是被吞了！\n我的目标是在休学的这年攒够去日本留学的钱！\n我死都不想回到那个学校…\n#门槛"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 509,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "你好！这里是小潋🚪52纯绿其余陪伴请私信我（女生不用过）\n前世@Rei01_Shimizu｜互关回家好吗\n07｜大二休学中｜ip贵阳\n磕药｜餐券｜重抑重焦｜双性恋｜抽烟｜喝酒\n我是日语生！所以我会唱很多日语歌，\n然后啊我还会画画！如果你搞oc的话我可以给你画oc！\n偶尔也会擦点边…具体的可以私信我了解 https://t.co/2CNOUYQK8m"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2117496168393650669",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2010,
+          "following_count": 2102,
+          "like_count": 16586,
+          "listed_count": 2,
+          "media_count": 211,
+          "tweet_count": 2225
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-09T16:58:53.000Z",
+        "description": "🚪52纯绿｜你好我是小潋｜可以叫我小潋或者潋酱｜非单｜重焦重抑｜哦滴｜zc｜日系｜坐标贵阳 目前准大二休学中｜幸せを探す レイたんだよww\n前世@Rei01_Shimizu",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 72,
+                "username": "Rei01_Shimizu"
+              }
+            ]
+          }
+        },
+        "id": "1844059887468507136",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117410407086514203",
+        "name": "小潋2.0（寻回互关中",
+        "pinned_tweet_id": "2115192962082844745",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1844059887468507136/1790540460",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104305236894756864/Hqfs6F6G_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 101,
+          "following_count": 60,
+          "like_count": 59,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 97
+        },
+        "url": "",
+        "username": "Rei02_Shimizu",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

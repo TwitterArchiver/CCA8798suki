@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2110695696139428073",
+    "created_at": "2026-10-15T11:34:03.000Z",
+    "display_text_range": [
+      0,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T12:34:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110695696139428073"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/steampork_114/…",
+          "end": 47,
+          "expanded_url": "https://twitter.com/steampork_114/status/2110668383427690549",
+          "start": 24,
+          "url": "https://t.co/uWkpOPEorz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110695696139428073",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110668383427690549",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "羡慕死家长党了，我妈可不会去主动了解这么多东西 https://t.co/uWkpOPEorz"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2110668373575307264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUqZs_WbkAAIKjD.jpg",
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2110695696139428073",
+        "created_at": "2026-10-15T11:34:03.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T12:34:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110695696139428073"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/steampork_114/…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/steampork_114/status/2110668383427690549",
+              "start": 24,
+              "url": "https://t.co/uWkpOPEorz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110695696139428073",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110668383427690549",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "羡慕死家长党了，我妈可不会去主动了解这么多东西 https://t.co/uWkpOPEorz"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110668373575307264"
+          ]
+        },
+        "author_id": "1716000108003946496",
+        "conversation_id": "2110668383427690549",
+        "created_at": "2026-10-15T09:45:31.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T10:45:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110668383427690549"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PrIfcG9Hvf",
+              "end": 42,
+              "expanded_url": "https://x.com/steampork_114/status/2110668383427690549/photo/1",
+              "media_key": "3_2110668373575307264",
+              "start": 19,
+              "url": "https://t.co/PrIfcG9Hvf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110668383427690549",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110668373575307264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 2335,
+          "like_count": 46,
+          "quote_count": 3,
+          "reply_count": 9,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我妈相册里发现的，这是什么意思？？？ https://t.co/PrIfcG9Hvf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2110695696139428073",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1879,
+          "following_count": 1913,
+          "like_count": 15409,
+          "listed_count": 4,
+          "media_count": 198,
+          "tweet_count": 1903
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-22T07:54:52.000Z",
+        "description": "老婆💗: @luna4rzd\n———————————\nMTF｜HRT2026.2.22🏳️‍⚧️🍥｜找了三次晶的学生｜昵称：猪排，stmpk｜生产日期2012.3.18｜靠老婆的泰补活着…｜坐标北京｜出柜2026.4｜妈家暴爸理解",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "luna4rzd"
+              }
+            ]
+          }
+        },
+        "id": "1716000108003946496",
+        "is_identity_verified": false,
+        "location": "Beijing",
+        "most_recent_tweet_id": "2110695183595782335",
+        "name": "stmpk_114挽柔 🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2104875906754113982",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1716000108003946496/1785297663",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082311453407944704/q1IRSlvw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1132,
+          "following_count": 1156,
+          "like_count": 3601,
+          "listed_count": 1,
+          "media_count": 78,
+          "tweet_count": 426
+        },
+        "url": "",
+        "username": "steampork_114",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

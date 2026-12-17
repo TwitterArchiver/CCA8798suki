@@ -1,0 +1,567 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A Video Game Publisher like 'Activision'",
+          "id": "78",
+          "name": "Video Game Publisher"
+        },
+        "entity": {
+          "description": "Sega",
+          "id": "943877135894056966",
+          "name": "Sega"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Sega",
+          "id": "943877135894056966",
+          "name": "Sega"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Video Game Publisher",
+          "id": "1070028312276127746",
+          "name": "Game development"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "2128020396809084928",
+          "name": "テスト12月"
+        }
+      }
+    ],
+    "conversation_id": "2129606876656697431",
+    "created_at": "2026-12-06T16:00:20.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T17:00:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129606876656697431"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Rain_Antar1121…",
+          "end": 62,
+          "expanded_url": "https://twitter.com/Rain_Antar1121/status/2129551428125638996",
+          "start": 39,
+          "url": "https://t.co/wXGQxgNz3d"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129606876656697431",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129551428125638996",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "你说得对，但是舞萌DX是一款由SEGA及华立科技公司共同开发的滚筒洗衣机游戏 https://t.co/wXGQxgNz3d"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2129551326975832064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY2vpidbMAAOZ1_.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A Video Game Publisher like 'Activision'",
+              "id": "78",
+              "name": "Video Game Publisher"
+            },
+            "entity": {
+              "description": "Sega",
+              "id": "943877135894056966",
+              "name": "Sega"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Sega",
+              "id": "943877135894056966",
+              "name": "Sega"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Video Game Publisher",
+              "id": "1070028312276127746",
+              "name": "Game development"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2129606876656697431",
+        "created_at": "2026-12-06T16:00:20.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T17:00:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129606876656697431"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Rain_Antar1121…",
+              "end": 62,
+              "expanded_url": "https://twitter.com/Rain_Antar1121/status/2129551428125638996",
+              "start": 39,
+              "url": "https://t.co/wXGQxgNz3d"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129606876656697431",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129551428125638996",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你说得对，但是舞萌DX是一款由SEGA及华立科技公司共同开发的滚筒洗衣机游戏 https://t.co/wXGQxgNz3d"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129551326975832064"
+          ]
+        },
+        "author_id": "1894461745277931524",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2129551428125638996",
+        "created_at": "2026-12-06T12:20:00.000Z",
+        "display_text_range": [
+          0,
+          198
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T13:20:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129551428125638996"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 50,
+              "id": "1894461745277931524",
+              "start": 35,
+              "username": "Rain_Antar1121"
+            },
+            {
+              "end": 61,
+              "id": "1735823981947879424",
+              "start": 51,
+              "username": "Haodu_dev"
+            },
+            {
+              "end": 74,
+              "id": "2048693394226974720",
+              "start": 62,
+              "username": "CCA8798suki"
+            },
+            {
+              "end": 85,
+              "id": "1852686868846092288",
+              "start": 75,
+              "username": "TL_Xingyi"
+            },
+            {
+              "end": 100,
+              "id": "1797634844719284225",
+              "start": 86,
+              "username": "shiyu_dntknow"
+            },
+            {
+              "end": 115,
+              "id": "1938537315586244608",
+              "start": 101,
+              "username": "ruoruoruoMing"
+            },
+            {
+              "end": 126,
+              "id": "1824501290203856896",
+              "start": 116,
+              "username": "linnanoda"
+            },
+            {
+              "end": 137,
+              "id": "1931371678174453761",
+              "start": 127,
+              "username": "yiyu1005_"
+            },
+            {
+              "end": 151,
+              "id": "1913125745645514752",
+              "start": 138,
+              "username": "Siamoh_Swift"
+            },
+            {
+              "end": 162,
+              "id": "1934526980403134464",
+              "start": 152,
+              "username": "xichen114"
+            },
+            {
+              "end": 171,
+              "id": "1966750197427695617",
+              "start": 163,
+              "username": "mrf3611"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/vDC9Krb5e0",
+              "end": 222,
+              "expanded_url": "https://x.com/Rain_Antar1121/status/2129551428125638996/photo/1",
+              "media_key": "3_2129551326975832064",
+              "start": 199,
+              "url": "https://t.co/vDC9Krb5e0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129551428125638996",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129551326975832064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 50,
+                "id": "1894461745277931524",
+                "start": 35,
+                "username": "Rain_Antar1121"
+              },
+              {
+                "end": 61,
+                "id": "1735823981947879424",
+                "start": 51,
+                "username": "Haodu_dev"
+              },
+              {
+                "end": 74,
+                "id": "2048693394226974720",
+                "start": 62,
+                "username": "CCA8798suki"
+              },
+              {
+                "end": 85,
+                "id": "1852686868846092288",
+                "start": 75,
+                "username": "TL_Xingyi"
+              },
+              {
+                "end": 100,
+                "id": "1797634844719284225",
+                "start": 86,
+                "username": "shiyu_dntknow"
+              },
+              {
+                "end": 115,
+                "id": "1938537315586244608",
+                "start": 101,
+                "username": "ruoruoruoMing"
+              },
+              {
+                "end": 126,
+                "id": "1824501290203856896",
+                "start": 116,
+                "username": "linnanoda"
+              },
+              {
+                "end": 137,
+                "id": "1931371678174453761",
+                "start": 127,
+                "username": "yiyu1005_"
+              },
+              {
+                "end": 151,
+                "id": "1913125745645514752",
+                "start": 138,
+                "username": "Siamoh_Swift"
+              },
+              {
+                "end": 162,
+                "id": "1934526980403134464",
+                "start": 152,
+                "username": "xichen114"
+              },
+              {
+                "end": 171,
+                "id": "1966750197427695617",
+                "start": 163,
+                "username": "mrf3611"
+              }
+            ]
+          },
+          "text": "广州11人大面面～好多小猫咪ฅ₍ᐢ⸝⸝›  ̫ ‹⸝⸝ᐢ₎ฅ˒˒❤️\n@Rain_Antar1121 @Haodu_dev @CCA8798suki @TL_Xingyi @shiyu_dntknow @ruoruoruoMing @linnanoda @yiyu1005_ @Siamoh_Swift @xichen114 @mrf3611 \n\n机厅合影ww咱第二次打舞萌🥰背景地板有蓝粉白🏳️‍⚧️光效欸好神奇）没想到能抓住这么多小可爱…谢谢最好的你们来陪咱哦😘～"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 2356,
+          "like_count": 58,
+          "quote_count": 5,
+          "reply_count": 9,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "广州11人大面面～好多小猫咪ฅ₍ᐢ⸝⸝›  ̫ ‹⸝⸝ᐢ₎ฅ˒˒❤️\n@Rain_Antar1121 @Haodu_dev @CCA8798suki @TL_Xingyi @shiyu_dntknow @ruoruoruoMing @linnanoda @yiyu1005_ @Siamoh_Swift @xichen114 @mrf3611 \n\n机厅合影ww咱第二次打舞萌🥰背景地板有蓝粉白🏳️ https://t.co/vDC9Krb5e0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2129606876656697431",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2062,
+          "following_count": 2137,
+          "like_count": 16811,
+          "listed_count": 2,
+          "media_count": 224,
+          "tweet_count": 2307
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-25T18:57:47.000Z",
+        "description": "MtF🏳️‍⚧️🎀 | 07年女孩纸🍬 | 杭州/南京 | 同类互fo喵🍥 | 可以叫咱瑞/ra | 温顺软软小动物 | 社恐小透明 | 阵发中二病 | 可爱就想抱紧紧 | 天文🔭/航天🛰️/航空✈️/科幻🌌/业余无线电📡BA4VUF/一切好玩的事情 | 认真观察有趣的世界 | 贴贴愿意看到这里的你🥰",
+        "id": "1894461745277931524",
+        "is_identity_verified": false,
+        "location": "Triton, Neptune",
+        "most_recent_tweet_id": "2129567320611979329",
+        "name": "Rain Antares🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2052346517000986852",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1894461745277931524/1780660701",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056704069759356928/L2l-00kV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5905,
+          "following_count": 7477,
+          "like_count": 27929,
+          "listed_count": 13,
+          "media_count": 610,
+          "tweet_count": 9447
+        },
+        "url": "",
+        "username": "Rain_Antar1121",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

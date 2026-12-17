@@ -1,0 +1,428 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to  marketing and advertiser agencies, publishers of magazines, newspapers, blogs, books",
+          "id": "1557697121477832705",
+          "name": "Publisher & News Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A genre for books, like Fiction",
+          "id": "85",
+          "name": "Book Genre"
+        },
+        "entity": {
+          "description": "Health, mind and body",
+          "id": "859532297376219136",
+          "name": "Health & wellness books"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544274442051584",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Books and literature",
+          "id": "847519659179954178",
+          "name": "Books"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Health, mind and body",
+          "id": "859532297376219136",
+          "name": "Health & wellness books"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Wellness & Health",
+          "id": "903303816698671104",
+          "name": "Wellness and health"
+        }
+      }
+    ],
+    "conversation_id": "2112905563688333463",
+    "created_at": "2026-10-21T13:55:16.000Z",
+    "display_text_range": [
+      0,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T14:55:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112905563688333463"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/mothsbetween/s…",
+          "end": 87,
+          "expanded_url": "https://twitter.com/mothsbetween/status/2112839359179403311",
+          "start": 64,
+          "url": "https://t.co/ZfsKraHL7I"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112905563688333463",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "第一，我对所有因为各种原因被迫走上这条路的人表示理解及尊重，本文没有直接点明要进行论述的对象是本文的遗漏之处，先前已有人指出；\n第二，这不代表我是在说那些精神错乱的人嬉皮笑脸地离开是“自私且错误”的行为，你完全没有考虑到表述对象的真实性，我见过真的把SC当作prank的人，但你见过真的精神错乱然后真的嬉皮笑脸离开的人吗？\n第三，国内的SC干预系统有好有坏，你只见到了坏的一面，却忽略了那些在凌晨快速出警，力挽狂澜的部分公职人员们\n第四，这是一篇劝告而不是说教，在你说我傲慢之前不妨看看自己的论点内有没有掺杂自己的主观成分在\n第五，本篇有许多遗漏地方，感谢你指出本篇在某些方面的遗漏之处，但我希望你不要一味地“事后代入”，你可以想想我在发帖前有没有精力考虑如此多方面，谢谢"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112839359179403311",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "第一，我对所有因为各种原因被迫走上这条路的人表示理解及尊重，本文没有直接点明要进行论述的对象是本文的遗漏之处，先前已有人指出； https://t.co/ZfsKraHL7I"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to  marketing and advertiser agencies, publishers of magazines, newspapers, blogs, books",
+              "id": "1557697121477832705",
+              "name": "Publisher & News Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A genre for books, like Fiction",
+              "id": "85",
+              "name": "Book Genre"
+            },
+            "entity": {
+              "description": "Health, mind and body",
+              "id": "859532297376219136",
+              "name": "Health & wellness books"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Books and literature",
+              "id": "847519659179954178",
+              "name": "Books"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Health, mind and body",
+              "id": "859532297376219136",
+              "name": "Health & wellness books"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2112905563688333463",
+        "created_at": "2026-10-21T13:55:16.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T14:55:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112905563688333463"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/mothsbetween/s…",
+              "end": 87,
+              "expanded_url": "https://twitter.com/mothsbetween/status/2112839359179403311",
+              "start": 64,
+              "url": "https://t.co/ZfsKraHL7I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112905563688333463",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "第一，我对所有因为各种原因被迫走上这条路的人表示理解及尊重，本文没有直接点明要进行论述的对象是本文的遗漏之处，先前已有人指出；\n第二，这不代表我是在说那些精神错乱的人嬉皮笑脸地离开是“自私且错误”的行为，你完全没有考虑到表述对象的真实性，我见过真的把SC当作prank的人，但你见过真的精神错乱然后真的嬉皮笑脸离开的人吗？\n第三，国内的SC干预系统有好有坏，你只见到了坏的一面，却忽略了那些在凌晨快速出警，力挽狂澜的部分公职人员们\n第四，这是一篇劝告而不是说教，在你说我傲慢之前不妨看看自己的论点内有没有掺杂自己的主观成分在\n第五，本篇有许多遗漏地方，感谢你指出本篇在某些方面的遗漏之处，但我希望你不要一味地“事后代入”，你可以想想我在发帖前有没有精力考虑如此多方面，谢谢"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112839359179403311",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "第一，我对所有因为各种原因被迫走上这条路的人表示理解及尊重，本文没有直接点明要进行论述的对象是本文的遗漏之处，先前已有人指出； https://t.co/ZfsKraHL7I"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2062253309554225152",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2112839359179403311",
+        "created_at": "2026-10-21T09:32:12.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T10:32:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112839359179403311"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/CCA8798suki/st…",
+              "end": 154,
+              "expanded_url": "https://twitter.com/CCA8798suki/status/2112788682063462506",
+              "start": 131,
+              "url": "https://t.co/3gwR7BsQRg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112839359179403311",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 15,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112788682063462506",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "又是怎么了啊哈哈？我不觉得心理健康的人会把寻死当成找乐子，自杀倾向到底要外化表现成什么挣扎的惨样才能获得你们的认可？会骂这乐子发言的人其实更多才是被迫行走在自杀边缘的人吧，咋还有狗脸大言不惭地说自己懂尊重，自己不在原文里讲明对象非要支离破碎地扯什么自杀的自私性 https://t.co/3gwR7BsQRg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2112905563688333463",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1934,
+          "following_count": 2001,
+          "like_count": 15929,
+          "listed_count": 3,
+          "media_count": 203,
+          "tweet_count": 2049
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-03T19:24:54.000Z",
+        "description": "they/them",
+        "id": "2062253309554225152",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112886833218826300",
+        "name": "Acccccc",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2062253309554225152/1787252345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2064297784753471488/7L8LhRcq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9,
+          "following_count": 30,
+          "like_count": 3780,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 1797
+        },
+        "url": "",
+        "username": "mothsbetween",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

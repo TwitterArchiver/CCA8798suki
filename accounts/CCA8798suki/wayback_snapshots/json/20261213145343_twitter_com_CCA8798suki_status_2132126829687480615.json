@@ -1,0 +1,478 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2132126829687480615",
+    "created_at": "2026-12-13T14:53:43.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T15:53:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132126829687480615"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Rain_Antar1121…",
+          "end": 36,
+          "expanded_url": "https://twitter.com/Rain_Antar1121/status/2132077111934357561",
+          "start": 13,
+          "url": "https://t.co/B6yeH91If8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132126829687480615",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132077111934357561",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "你说得对，但是舞萌很好玩 https://t.co/B6yeH91If8"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2838,
+        "media_key": "3_2132077099104268288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZao003a8AAtU4x.jpg",
+        "width": 3786
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2132077099091734528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZao000bsAAO04W.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2132126829687480615",
+        "created_at": "2026-12-13T14:53:43.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T15:53:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132126829687480615"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Rain_Antar1121…",
+              "end": 36,
+              "expanded_url": "https://twitter.com/Rain_Antar1121/status/2132077111934357561",
+              "start": 13,
+              "url": "https://t.co/B6yeH91If8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132126829687480615",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132077111934357561",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你说得对，但是舞萌很好玩 https://t.co/B6yeH91If8"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132077099104268288",
+            "3_2132077099091734528"
+          ]
+        },
+        "author_id": "1894461745277931524",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2132077111934357561",
+        "created_at": "2026-12-13T11:36:10.000Z",
+        "display_text_range": [
+          0,
+          243
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T12:36:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132077111934357561"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 43,
+              "id": "1894461745277931524",
+              "start": 28,
+              "username": "Rain_Antar1121"
+            },
+            {
+              "end": 55,
+              "id": "1555140316629307393",
+              "start": 44,
+              "username": "MTNEKO8964"
+            },
+            {
+              "end": 69,
+              "id": "1913125745645514752",
+              "start": 56,
+              "username": "Siamoh_Swift"
+            },
+            {
+              "end": 81,
+              "id": "1813768883540725760",
+              "start": 70,
+              "username": "ye_and_yae"
+            },
+            {
+              "end": 98,
+              "id": "1606188226821005312",
+              "start": 82,
+              "username": "YukiFox_5848103"
+            },
+            {
+              "end": 111,
+              "id": "2048693394226974720",
+              "start": 99,
+              "username": "CCA8798suki"
+            },
+            {
+              "end": 126,
+              "id": "1938537315586244608",
+              "start": 112,
+              "username": "ruoruoruoMing"
+            },
+            {
+              "end": 137,
+              "id": "1934526980403134464",
+              "start": 127,
+              "username": "xichen114"
+            },
+            {
+              "end": 149,
+              "id": "1976995735532138496",
+              "start": 138,
+              "username": "JanboMikan"
+            },
+            {
+              "end": 164,
+              "id": "1633715238322466817",
+              "start": 150,
+              "username": "plumedream233"
+            },
+            {
+              "end": 175,
+              "id": "1131911207915380736",
+              "start": 165,
+              "username": "nene00219"
+            },
+            {
+              "end": 186,
+              "id": "1401167721044221956",
+              "start": 176,
+              "username": "sourefish"
+            },
+            {
+              "end": 197,
+              "id": "1824501290203856896",
+              "start": 187,
+              "username": "linnanoda"
+            },
+            {
+              "end": 208,
+              "id": "2106954356872609792",
+              "start": 198,
+              "username": "awa_rinnn"
+            },
+            {
+              "end": 219,
+              "id": "1931371678174453761",
+              "start": 209,
+              "username": "yiyu1005_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/I0UjuTitJ5",
+              "end": 267,
+              "expanded_url": "https://x.com/Rain_Antar1121/status/2132077111934357561/photo/1",
+              "media_key": "3_2132077099104268288",
+              "start": 244,
+              "url": "https://t.co/I0UjuTitJ5"
+            },
+            {
+              "display_url": "pic.x.com/I0UjuTitJ5",
+              "end": 267,
+              "expanded_url": "https://x.com/Rain_Antar1121/status/2132077111934357561/photo/2",
+              "media_key": "3_2132077099091734528",
+              "start": 244,
+              "url": "https://t.co/I0UjuTitJ5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132077111934357561",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132077099104268288"
+          },
+          {
+            "media_key": "3_2132077099091734528"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 43,
+                "id": "1894461745277931524",
+                "start": 28,
+                "username": "Rain_Antar1121"
+              },
+              {
+                "end": 55,
+                "id": "1555140316629307393",
+                "start": 44,
+                "username": "MTNEKO8964"
+              },
+              {
+                "end": 69,
+                "id": "1913125745645514752",
+                "start": 56,
+                "username": "Siamoh_Swift"
+              },
+              {
+                "end": 81,
+                "id": "1813768883540725760",
+                "start": 70,
+                "username": "ye_and_yae"
+              },
+              {
+                "end": 98,
+                "id": "1606188226821005312",
+                "start": 82,
+                "username": "YukiFox_5848103"
+              },
+              {
+                "end": 111,
+                "id": "2048693394226974720",
+                "start": 99,
+                "username": "CCA8798suki"
+              },
+              {
+                "end": 126,
+                "id": "1938537315586244608",
+                "start": 112,
+                "username": "ruoruoruoMing"
+              },
+              {
+                "end": 137,
+                "id": "1934526980403134464",
+                "start": 127,
+                "username": "xichen114"
+              },
+              {
+                "end": 149,
+                "id": "1976995735532138496",
+                "start": 138,
+                "username": "JanboMikan"
+              },
+              {
+                "end": 164,
+                "id": "1633715238322466817",
+                "start": 150,
+                "username": "plumedream233"
+              },
+              {
+                "end": 175,
+                "id": "1131911207915380736",
+                "start": 165,
+                "username": "nene00219"
+              },
+              {
+                "end": 186,
+                "id": "1401167721044221956",
+                "start": 176,
+                "username": "sourefish"
+              },
+              {
+                "end": 197,
+                "id": "1824501290203856896",
+                "start": 187,
+                "username": "linnanoda"
+              },
+              {
+                "end": 208,
+                "id": "2106954356872609792",
+                "start": 198,
+                "username": "awa_rinnn"
+              },
+              {
+                "end": 219,
+                "id": "1931371678174453761",
+                "start": 209,
+                "username": "yiyu1005_"
+              }
+            ]
+          },
+          "text": "广州16人大面面～二周目喵呜(⑅˘̤ ᵕ˘̤)*❤️*\n@Rain_Antar1121 @MTNEKO8964 @Siamoh_Swift @ye_and_yae @YukiFox_5848103 @CCA8798suki @ruoruoruoMing @xichen114 @JanboMikan @plumedream233 @nene00219 @sourefish @linnanoda @awa_rinnn @yiyu1005_ 以及平板上的 原来是扣扣啊还以为系baka 🥳\n\n广州真好呢，在大城市咱这一点点能量就能滚雪球聚起超级多的小可爱…好惊喜喵，谢谢你们愿意等咱🥺～有缘再会呀😘"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 5535,
+          "like_count": 73,
+          "quote_count": 6,
+          "reply_count": 17,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "广州16人大面面～二周目喵呜(⑅˘̤ ᵕ˘̤)*❤️*\n@Rain_Antar1121 @MTNEKO8964 @Siamoh_Swift @ye_and_yae @YukiFox_5848103 @CCA8798suki @ruoruoruoMing @xichen114 @JanboMikan @plumedream233 @nene00219 @sourefish @linnanoda @awa_rinnn @yiyu1005_ 以及平板上的 原来是扣扣啊还以为系baka 🥳 https://t.co/I0UjuTitJ5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2132126829687480615",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2058,
+          "following_count": 2123,
+          "like_count": 16756,
+          "listed_count": 2,
+          "media_count": 224,
+          "tweet_count": 2308
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-25T18:57:47.000Z",
+        "description": "MtF🏳️‍⚧️🎀 | 07年女孩纸🍬 | 杭州/南京 | 同类互fo喵🍥 | 可以叫咱瑞/ra | 温顺软软小动物 | 社恐小透明 | 阵发中二病 | 可爱就想抱紧紧 | 天文🔭/航天🛰️/航空✈️/科幻🌌/业余无线电📡BA4VUF/一切好玩的事情 | 认真观察有趣的世界 | 贴贴愿意看到这里的你🥰",
+        "id": "1894461745277931524",
+        "is_identity_verified": false,
+        "location": "Triton, Neptune",
+        "most_recent_tweet_id": "2132122726156607872",
+        "name": "Rain Antares🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2052346517000986852",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1894461745277931524/1780660701",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056704069759356928/L2l-00kV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5929,
+          "following_count": 7482,
+          "like_count": 28168,
+          "listed_count": 13,
+          "media_count": 616,
+          "tweet_count": 9567
+        },
+        "url": "",
+        "username": "Rain_Antar1121",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2112278836062908848",
+    "created_at": "2026-10-19T20:24:53.000Z",
+    "display_text_range": [
+      0,
+      131
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T21:24:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112278836062908848"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2112278836062908848",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "每个人的话和意见都可能会有错误，世上鲜有完全正确的理论和观点，因此：\n\n在发表自己的观点之前应该充分理解不同的观点，以及不同观点想表达的实际意思，充分理解不同观点的必要措施包括：考虑一词多义、明确语境、联系上下文、站在不同的立场看待问题、尽量少揣测观点的衍生意等\n\n同时，发表观点前应避免一词多义、阴阳怪气、人身攻击等情况\n\n愿我们都能勤于思考，以免造成不必要的误会和冲突，综合多方观点，自己的思考才能更加深入；融会贯通，才能走的更加长远"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "每个人的话和意见都可能会有错误，世上鲜有完全正确的理论和观点，因此：\n\n在发表自己的观点之前应该充分理解不同的观点，以及不同观点想表达的实际意思，充分理解不同观点的必要措施包括：考虑一词多义、明确语境、联系上下文、站在不同的立场看待问题、尽量少揣测观点的衍生意等"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2112278836062908848",
+        "created_at": "2026-10-19T20:24:53.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T21:24:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112278836062908848"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112278836062908848",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "每个人的话和意见都可能会有错误，世上鲜有完全正确的理论和观点，因此：\n\n在发表自己的观点之前应该充分理解不同的观点，以及不同观点想表达的实际意思，充分理解不同观点的必要措施包括：考虑一词多义、明确语境、联系上下文、站在不同的立场看待问题、尽量少揣测观点的衍生意等\n\n同时，发表观点前应避免一词多义、阴阳怪气、人身攻击等情况\n\n愿我们都能勤于思考，以免造成不必要的误会和冲突，综合多方观点，自己的思考才能更加深入；融会贯通，才能走的更加长远"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "每个人的话和意见都可能会有错误，世上鲜有完全正确的理论和观点，因此：\n\n在发表自己的观点之前应该充分理解不同的观点，以及不同观点想表达的实际意思，充分理解不同观点的必要措施包括：考虑一词多义、明确语境、联系上下文、站在不同的立场看待问题、尽量少揣测观点的衍生意等"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2112278836062908848",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1909,
+          "following_count": 1965,
+          "like_count": 15745,
+          "listed_count": 3,
+          "media_count": 201,
+          "tweet_count": 1970
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

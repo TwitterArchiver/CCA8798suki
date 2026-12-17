@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2116148266874409189",
+    "created_at": "2026-10-30T18:12:05.000Z",
+    "display_text_range": [
+      8,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T19:12:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116231684811260264"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2060683199739764736",
+          "start": 0,
+          "username": "qmjy02"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116231684811260264",
+    "in_reply_to_user_id": "2060683199739764736",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116148266874409189",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@qmjy02 生日快乐!(^O^)y"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4080,
+        "media_key": "3_2116148253435846656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV4Rn-obYAAhLA-.jpg",
+        "width": 3060
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2116148266874409189",
+        "created_at": "2026-10-30T18:12:05.000Z",
+        "display_text_range": [
+          8,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T19:12:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116231684811260264"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2060683199739764736",
+              "start": 0,
+              "username": "qmjy02"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116231684811260264",
+        "in_reply_to_user_id": "2060683199739764736",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116148266874409189",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qmjy02 生日快乐!(^O^)y"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116148253435846656"
+          ]
+        },
+        "author_id": "2060683199739764736",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2116148266874409189",
+        "created_at": "2026-10-30T12:40:37.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T13:40:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116148266874409189"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Eo2ZmTK3jY",
+              "end": 49,
+              "expanded_url": "https://x.com/qmjy02/status/2116148266874409189/photo/1",
+              "media_key": "3_2116148253435846656",
+              "start": 26,
+              "url": "https://t.co/Eo2ZmTK3jY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116148266874409189",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116148253435846656"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 3156,
+          "like_count": 246,
+          "quote_count": 0,
+          "reply_count": 80,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "请X的大家，吃蛋糕～（仅限友跨和可可爱爱的跨跨们） https://t.co/Eo2ZmTK3jY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2116231684811260264",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1956,
+          "following_count": 2026,
+          "like_count": 16133,
+          "listed_count": 3,
+          "media_count": 211,
+          "tweet_count": 2133
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-30T11:23:02.000Z",
+        "description": "mtf｜同类互fo｜出厂日期：2009.10.30｜INFP｜双性恋｜166.6cm｜44.16kg｜hrt：2026.09.17｜我们活着，就是对恶意的反抗！｜中度抑郁｜轻度焦虑｜有证有糖，但自行hrt（未成年不给开证明）｜玻璃心病娇｜是一个m｜目前只与跨互fo｜",
+        "id": "2060683199739764736",
+        "is_identity_verified": false,
+        "location": "现居广西南宁兴宁区",
+        "most_recent_tweet_id": "2116148266874409189",
+        "name": "雪落清茗🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2111147675928392145",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060683199739764736/1787121239",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110183243429593088/3tXt2LJk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 425,
+          "following_count": 367,
+          "like_count": 218,
+          "listed_count": 1,
+          "media_count": 38,
+          "tweet_count": 546
+        },
+        "url": "",
+        "username": "qmjy02",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2118072655442231348",
+    "created_at": "2026-11-04T20:07:27.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T21:07:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118072655442231348"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1854921049990643712",
+          "start": 3,
+          "username": "QanQan77"
+        },
+        {
+          "end": 123,
+          "id": "1854921049990643712",
+          "start": 114,
+          "username": "QanQan77"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118072655442231348",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 131
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117908105828667715",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @QanQan77: 🎁 抽2人！送一瓶10倍雌二醇凝胶（国内非偏远地区包邮）\n\n奖品：10倍雌二醇凝胶 ×1瓶，一共抽2名幸运儿，包邮直接寄到家～\n⏰ 开奖时间：11月7日中午12点整（北京时间）\n\n怎么参与：\n关注我 @QanQan77 \n转发本帖\n\n开奖使用 Tap…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2118072655442231348",
+        "created_at": "2026-11-04T20:07:27.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T21:07:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118072655442231348"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1854921049990643712",
+              "start": 3,
+              "username": "QanQan77"
+            },
+            {
+              "end": 123,
+              "id": "1854921049990643712",
+              "start": 114,
+              "username": "QanQan77"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118072655442231348",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 131
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117908105828667715",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @QanQan77: 🎁 抽2人！送一瓶10倍雌二醇凝胶（国内非偏远地区包邮）\n\n奖品：10倍雌二醇凝胶 ×1瓶，一共抽2名幸运儿，包邮直接寄到家～\n⏰ 开奖时间：11月7日中午12点整（北京时间）\n\n怎么参与：\n关注我 @QanQan77 \n转发本帖\n\n开奖使用 Tap…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1854921049990643712",
+        "conversation_id": "2117908105828667715",
+        "created_at": "2026-11-04T09:13:35.000Z",
+        "display_text_range": [
+          0,
+          160
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T10:13:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117908105828667715"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 109,
+              "id": "1854921049990643712",
+              "start": 100,
+              "username": "QanQan77"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117908105828667715",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 109,
+                "id": "1854921049990643712",
+                "start": 100,
+                "username": "QanQan77"
+              }
+            ]
+          },
+          "text": "🎁 抽2人！送一瓶10倍雌二醇凝胶（国内非偏远地区包邮）\n\n奖品：10倍雌二醇凝胶 ×1瓶，一共抽2名幸运儿，包邮直接寄到家～\n⏰ 开奖时间：11月7日中午12点整（北京时间）\n\n怎么参与：\n关注我 @QanQan77 \n转发本帖\n\n开奖使用 TapeXO 从本帖全部转发里随机抽，链上可验证，绝对公平。\n\n规则小提醒：\n一个号只能参与一次，小号机器号会被直接踢掉\n开奖时会核对有没有关注+转发，不满足就顺延下一位\n中奖后72小时内私信我领奖，过期就换人啦\n本活动与X无关，解释权归我～"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 12231,
+          "like_count": 109,
+          "quote_count": 0,
+          "reply_count": 65,
+          "retweet_count": 131
+        },
+        "reply_settings": "everyone",
+        "text": "🎁 抽2人！送一瓶10倍雌二醇凝胶（国内非偏远地区包邮）\n\n奖品：10倍雌二醇凝胶 ×1瓶，一共抽2名幸运儿，包邮直接寄到家～\n⏰ 开奖时间：11月7日中午12点整（北京时间）\n\n怎么参与：\n关注我 @QanQan77 \n转发本帖\n\n开奖使用 TapeXO 从本帖全部转发里随机抽，链上可验证，绝对公平。\n\n规则小提醒："
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2118072655442231348",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2031,
+          "following_count": 2119,
+          "like_count": 16698,
+          "listed_count": 2,
+          "media_count": 211,
+          "tweet_count": 2248
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-08T16:17:05.000Z",
+        "description": "带证含糖🍥/同类互fo喵/偶尔发点涩涩~/中科院某所硕士在读/独立开发者/控梦高手/多意识体(四位)/性瘾/双相但永远不发负面情绪内容\n杯子:@Mag1ceye\nhttps://t.co/a372fwR2AG",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 71,
+                "username": "Mag1ceye"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "github.com/github154737",
+                "end": 104,
+                "expanded_url": "https://github.com/github154737",
+                "start": 81,
+                "url": "https://t.co/a372fwR2AG"
+              }
+            ]
+          }
+        },
+        "id": "1854921049990643712",
+        "is_identity_verified": false,
+        "location": "London, England",
+        "most_recent_tweet_id": "2117908105828667715",
+        "name": "蛋挞喵（卖凝胶版）🍥🏳‍⚧️",
+        "pinned_tweet_id": "2113694858057548224",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084165169987600384/fNQKSoHb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6120,
+          "following_count": 1527,
+          "like_count": 545,
+          "listed_count": 16,
+          "media_count": 43,
+          "tweet_count": 445
+        },
+        "url": "",
+        "username": "QanQan77",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

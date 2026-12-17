@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120424374264365056",
+        "3_2120424411224567808",
+        "3_2120424445798199296"
+      ]
+    },
+    "author_id": "2048693394226974720",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2120424455059169442",
+    "created_at": "2026-11-11T07:52:40.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T08:52:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120424455059169442"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/ddfEEDm7Rf",
+          "end": 29,
+          "expanded_url": "https://x.com/CCA8798suki/status/2120424455059169442/photo/1",
+          "media_key": "3_2120424374264365056",
+          "start": 6,
+          "url": "https://t.co/ddfEEDm7Rf"
+        },
+        {
+          "display_url": "pic.x.com/ddfEEDm7Rf",
+          "end": 29,
+          "expanded_url": "https://x.com/CCA8798suki/status/2120424455059169442/photo/1",
+          "media_key": "3_2120424411224567808",
+          "start": 6,
+          "url": "https://t.co/ddfEEDm7Rf"
+        },
+        {
+          "display_url": "pic.x.com/ddfEEDm7Rf",
+          "end": 29,
+          "expanded_url": "https://x.com/CCA8798suki/status/2120424455059169442/photo/1",
+          "media_key": "3_2120424445798199296",
+          "start": 6,
+          "url": "https://t.co/ddfEEDm7Rf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120424455059169442",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2120424374264365056"
+      },
+      {
+        "media_key": "3_2120424411224567808"
+      },
+      {
+        "media_key": "3_2120424445798199296"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "9天，w0 https://t.co/ddfEEDm7Rf"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3000,
+        "media_key": "3_2120424374264365056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW1Cu-EbgAAxCz1.jpg",
+        "width": 4000
+      },
+      {
+        "height": 3000,
+        "media_key": "3_2120424411224567808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW1CxHwbcAAOeqV.jpg",
+        "width": 4000
+      },
+      {
+        "height": 1203,
+        "media_key": "3_2120424445798199296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW1CzIjbMAA4I18.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120424374264365056",
+            "3_2120424411224567808",
+            "3_2120424445798199296"
+          ]
+        },
+        "author_id": "2048693394226974720",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2120424455059169442",
+        "created_at": "2026-11-11T07:52:40.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T08:52:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120424455059169442"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ddfEEDm7Rf",
+              "end": 29,
+              "expanded_url": "https://x.com/CCA8798suki/status/2120424455059169442/photo/1",
+              "media_key": "3_2120424374264365056",
+              "start": 6,
+              "url": "https://t.co/ddfEEDm7Rf"
+            },
+            {
+              "display_url": "pic.x.com/ddfEEDm7Rf",
+              "end": 29,
+              "expanded_url": "https://x.com/CCA8798suki/status/2120424455059169442/photo/1",
+              "media_key": "3_2120424411224567808",
+              "start": 6,
+              "url": "https://t.co/ddfEEDm7Rf"
+            },
+            {
+              "display_url": "pic.x.com/ddfEEDm7Rf",
+              "end": 29,
+              "expanded_url": "https://x.com/CCA8798suki/status/2120424455059169442/photo/1",
+              "media_key": "3_2120424445798199296",
+              "start": 6,
+              "url": "https://t.co/ddfEEDm7Rf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120424455059169442",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2120424374264365056"
+          },
+          {
+            "media_key": "3_2120424411224567808"
+          },
+          {
+            "media_key": "3_2120424445798199296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "9天，w0 https://t.co/ddfEEDm7Rf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2120424455059169442",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2060,
+          "following_count": 2166,
+          "like_count": 16899,
+          "listed_count": 2,
+          "media_count": 216,
+          "tweet_count": 2289
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

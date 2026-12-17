@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2117849386894127112",
+    "created_at": "2026-11-04T23:33:45.000Z",
+    "display_text_range": [
+      15,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T00:33:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118124570331033753"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1939212586639335425",
+          "start": 0,
+          "username": "rnlshui110082"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118124570331033753",
+    "in_reply_to_user_id": "1939212586639335425",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117849386894127112",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rnlshui110082 系度"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2117849386894127112",
+        "created_at": "2026-11-04T23:33:45.000Z",
+        "display_text_range": [
+          15,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T00:33:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118124570331033753"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1939212586639335425",
+              "start": 0,
+              "username": "rnlshui110082"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118124570331033753",
+        "in_reply_to_user_id": "1939212586639335425",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117849386894127112",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rnlshui110082 系度"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1939212586639335425",
+        "conversation_id": "2117849386894127112",
+        "created_at": "2026-11-04T05:20:16.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T06:20:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117849386894127112"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117849386894127112",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 11975,
+          "like_count": 113,
+          "quote_count": 4,
+          "reply_count": 36,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "治疗抑郁症为什么不直接注射多巴胺？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2118124570331033753",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2034,
+          "following_count": 2136,
+          "like_count": 16810,
+          "listed_count": 2,
+          "media_count": 212,
+          "tweet_count": 2263
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-29T06:41:44.000Z",
+        "description": "经济学⎮元认知⎮AI研学者⎮日常思考⎮历史爱好者\n寻找自我ing\n小男娘。努力好好生活。努力抑郁康复。\n分享碎碎念和小感悟\n尝试理解AI大人神谕",
+        "id": "1939212586639335425",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2118008181066756455",
+        "name": "大鲤鱼",
+        "pinned_tweet_id": "2109293826602873344",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099108289799995392/f6-kqL2A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2102,
+          "following_count": 2100,
+          "like_count": 6645,
+          "listed_count": 0,
+          "media_count": 173,
+          "tweet_count": 2985
+        },
+        "url": "",
+        "username": "rnlshui110082",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

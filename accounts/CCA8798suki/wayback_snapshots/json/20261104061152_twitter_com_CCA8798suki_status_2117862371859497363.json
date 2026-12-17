@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2117862371859497363",
+    "created_at": "2026-11-04T06:11:52.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T07:11:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117862371859497363"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Rococo90933671…",
+          "end": 67,
+          "expanded_url": "https://twitter.com/Rococo90933671/status/2117801509647953926",
+          "start": 44,
+          "url": "https://t.co/NMA1Eg4kCx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117862371859497363",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117801509647953926",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "传播淫秽物品和非法贩运精神药品一样都是入刑的，所以淫秽物品是精二，孩子们我说的对吗(x https://t.co/NMA1Eg4kCx"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2117801405113327616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWPxKEiaYAAMy_X.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2117801458376769537",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWPxNK9aAAEY0dR.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2117862371859497363",
+        "created_at": "2026-11-04T06:11:52.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T07:11:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117862371859497363"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Rococo90933671…",
+              "end": 67,
+              "expanded_url": "https://twitter.com/Rococo90933671/status/2117801509647953926",
+              "start": 44,
+              "url": "https://t.co/NMA1Eg4kCx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117862371859497363",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117801509647953926",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "传播淫秽物品和非法贩运精神药品一样都是入刑的，所以淫秽物品是精二，孩子们我说的对吗(x https://t.co/NMA1Eg4kCx"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117801405113327616",
+            "3_2117801458376769537"
+          ]
+        },
+        "author_id": "1303335410609790976",
+        "conversation_id": "2117801509647953926",
+        "created_at": "2026-11-04T02:10:01.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T03:10:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117801509647953926"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5cnsJhxblB",
+              "end": 48,
+              "expanded_url": "https://x.com/Rococo90933671/status/2117801509647953926/photo/1",
+              "media_key": "3_2117801405113327616",
+              "start": 25,
+              "url": "https://t.co/5cnsJhxblB"
+            },
+            {
+              "display_url": "pic.x.com/5cnsJhxblB",
+              "end": 48,
+              "expanded_url": "https://x.com/Rococo90933671/status/2117801509647953926/photo/1",
+              "media_key": "3_2117801458376769537",
+              "start": 25,
+              "url": "https://t.co/5cnsJhxblB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117801509647953926",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117801405113327616"
+          },
+          {
+            "media_key": "3_2117801458376769537"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 2229,
+          "like_count": 27,
+          "quote_count": 2,
+          "reply_count": 4,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "哦6，现在穿着红衫的志愿者都直接给我发这种东西了 https://t.co/5cnsJhxblB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2117862371859497363",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2023,
+          "following_count": 2112,
+          "like_count": 16647,
+          "listed_count": 2,
+          "media_count": 211,
+          "tweet_count": 2238
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-09-08T14:12:46.000Z",
+        "description": "24岁，但不是学生，因为本科已退学。十七年war3玩家、语言爱好者，梦想是成为polyglot。椎名林檎を愛する。互fo可以私信来要，别藏着掖着，想和大家交朋友哦。不会屏蔽任何人，因为没有这种习惯。Langues: 🇬🇧🇯🇵🇫🇷。大狐帝国为十多年前的初中时代作为历史爱好者的自创设定",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/rococo90933671",
+                "end": 23,
+                "expanded_url": "https://ngl.link/rococo90933671",
+                "start": 0,
+                "url": "https://t.co/FNHXVrsXJh"
+              }
+            ]
+          }
+        },
+        "id": "1303335410609790976",
+        "is_identity_verified": false,
+        "location": "IP属地：大狐京师文华殿",
+        "most_recent_tweet_id": "2117861472789508402",
+        "name": "大狐帝国史官邹智萱（笔名段歌文）",
+        "pinned_tweet_id": "2084662210375344389",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1303335410609790976/1756193334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1960243028746280960/c3BZrJmy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16219,
+          "following_count": 3322,
+          "like_count": 56998,
+          "listed_count": 49,
+          "media_count": 6281,
+          "tweet_count": 29852
+        },
+        "url": "https://t.co/FNHXVrsXJh",
+        "username": "Rococo90933671",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

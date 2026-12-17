@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2114192038862467162",
+    "created_at": "2026-10-25T05:12:41.000Z",
+    "display_text_range": [
+      16,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T06:12:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114223601809584335"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2020844206953308160",
+          "start": 0,
+          "username": "Kirareireiaird"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114223601809584335",
+    "in_reply_to_user_id": "2020844206953308160",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114192038862467162",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Kirareireiaird 蹲蹲"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 513,
+        "media_key": "3_2114192032902385664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVcec9QbkAAY3sq.jpg",
+        "width": 931
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2114192038862467162",
+        "created_at": "2026-10-25T05:12:41.000Z",
+        "display_text_range": [
+          16,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T06:12:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114223601809584335"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2020844206953308160",
+              "start": 0,
+              "username": "Kirareireiaird"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114223601809584335",
+        "in_reply_to_user_id": "2020844206953308160",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114192038862467162",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Kirareireiaird 蹲蹲"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114192032902385664"
+          ]
+        },
+        "author_id": "2020844206953308160",
+        "conversation_id": "2114192038862467162",
+        "created_at": "2026-10-25T03:07:16.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T04:07:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114192038862467162"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/D0nEoWbO3v",
+              "end": 82,
+              "expanded_url": "https://x.com/Kirareireiaird/status/2114192038862467162/photo/1",
+              "media_key": "3_2114192032902385664",
+              "start": 59,
+              "url": "https://t.co/D0nEoWbO3v"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114192038862467162",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114192032902385664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 635,
+          "like_count": 23,
+          "quote_count": 1,
+          "reply_count": 37,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "握草！！！让我们请出最年轻白金得主张函瑞！！！\nx蜜们来抽奖！抽2个10.18！！！评论就行￼，晚上10：18开奖～ https://t.co/D0nEoWbO3v"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2114223601809584335",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1940,
+          "following_count": 2022,
+          "like_count": 16067,
+          "listed_count": 3,
+          "media_count": 208,
+          "tweet_count": 2114
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-09T12:56:59.000Z",
+        "description": "我一个人的冒险",
+        "id": "2020844206953308160",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114214348797481100",
+        "name": "Kirareirei",
+        "pinned_tweet_id": "2091536835378020392",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020844206953308160/1792634624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113088834456170496/L9NvwTZC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 446,
+          "following_count": 157,
+          "like_count": 6855,
+          "listed_count": 0,
+          "media_count": 336,
+          "tweet_count": 2346
+        },
+        "url": "",
+        "username": "Kirareireiaird",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

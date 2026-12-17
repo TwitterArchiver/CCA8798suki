@@ -1,0 +1,328 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2110333406940958911",
+    "created_at": "2026-10-15T11:31:39.000Z",
+    "display_text_range": [
+      14,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T12:31:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110695093544108089"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2083766710549831680",
+          "start": 0,
+          "username": "umi_desu_imu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110695093544108089",
+    "in_reply_to_user_id": "2083766710549831680",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110333406940958911",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@umi_desu_imu 你好( ^_^)／"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2110333393129156609",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUlpCj8bsAE5135.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2110333400536305664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUlpC_ib0AA0X9M.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2110333406940958911",
+        "created_at": "2026-10-15T11:31:39.000Z",
+        "display_text_range": [
+          14,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T12:31:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110695093544108089"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2083766710549831680",
+              "start": 0,
+              "username": "umi_desu_imu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110695093544108089",
+        "in_reply_to_user_id": "2083766710549831680",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110333406940958911",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@umi_desu_imu 你好( ^_^)／"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110333393129156609",
+            "3_2110333400536305664"
+          ]
+        },
+        "author_id": "2083766710549831680",
+        "conversation_id": "2110333406940958911",
+        "created_at": "2026-10-14T11:34:26.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T12:34:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110333406940958911"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 31,
+              "start": 28,
+              "tag": "交友"
+            },
+            {
+              "end": 35,
+              "start": 32,
+              "tag": "扩列"
+            },
+            {
+              "end": 40,
+              "start": 36,
+              "tag": "找朋友"
+            },
+            {
+              "end": 46,
+              "start": 41,
+              "tag": "中国朋友"
+            },
+            {
+              "end": 51,
+              "start": 47,
+              "tag": "同龄人"
+            },
+            {
+              "end": 57,
+              "start": 52,
+              "tag": "日中友好"
+            },
+            {
+              "end": 62,
+              "start": 58,
+              "tag": "日本人"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/WxGO1oeekj",
+              "end": 86,
+              "expanded_url": "https://x.com/umi_desu_imu/status/2110333406940958911/photo/1",
+              "media_key": "3_2110333393129156609",
+              "start": 63,
+              "url": "https://t.co/WxGO1oeekj"
+            },
+            {
+              "display_url": "pic.x.com/WxGO1oeekj",
+              "end": 86,
+              "expanded_url": "https://x.com/umi_desu_imu/status/2110333406940958911/photo/1",
+              "media_key": "3_2110333400536305664",
+              "start": 63,
+              "url": "https://t.co/WxGO1oeekj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110333406940958911",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110333393129156609"
+          },
+          {
+            "media_key": "3_2110333400536305664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 12640,
+          "like_count": 149,
+          "quote_count": 0,
+          "reply_count": 96,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "想交一些中国的同龄朋友🥺︎\n有想和我交朋友的人吗～？\n\n#交友 #扩列 #找朋友 #中国朋友 #同龄人 #日中友好 #日本人 https://t.co/WxGO1oeekj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2110695093544108089",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1879,
+          "following_count": 1912,
+          "like_count": 15405,
+          "listed_count": 4,
+          "media_count": 198,
+          "tweet_count": 1902
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-02T04:08:38.000Z",
+        "description": "LDK ♂🚹男の娘 自発苦手      \nDM返信気分    広島 🇯🇵",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "mixch.tv/u/18973725",
+                "end": 23,
+                "expanded_url": "https://mixch.tv/u/18973725",
+                "start": 0,
+                "url": "https://t.co/yuDT2qpMxv"
+              }
+            ]
+          }
+        },
+        "id": "2083766710549831680",
+        "is_identity_verified": false,
+        "location": "さんびゃくごじゅういち‎ゆありり‎🍡",
+        "most_recent_tweet_id": "2110426903182295123",
+        "name": "みｻ~ﾝෆ⃛💗",
+        "pinned_tweet_id": "2105567408748638465",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107031546628845569/SPSVgwy-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 951,
+          "following_count": 217,
+          "like_count": 4865,
+          "listed_count": 1,
+          "media_count": 72,
+          "tweet_count": 717
+        },
+        "url": "https://t.co/yuDT2qpMxv",
+        "username": "umi_desu_imu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

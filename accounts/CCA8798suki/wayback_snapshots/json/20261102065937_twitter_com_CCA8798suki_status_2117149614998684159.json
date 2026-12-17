@@ -1,0 +1,303 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2116974593479188760",
+    "created_at": "2026-11-02T06:59:37.000Z",
+    "display_text_range": [
+      23,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T07:59:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117149614998684159"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1822213745176932352",
+          "start": 0,
+          "username": "hmbi217663"
+        },
+        {
+          "end": 22,
+          "id": "2018986573090717696",
+          "start": 12,
+          "username": "a_and_zhe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117149614998684159",
+    "in_reply_to_user_id": "1822213745176932352",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116974593479188760",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hmbi217663 @a_and_zhe 这都能被晶"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2116974593479188760",
+        "created_at": "2026-11-02T06:59:37.000Z",
+        "display_text_range": [
+          23,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T07:59:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117149614998684159"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1822213745176932352",
+              "start": 0,
+              "username": "hmbi217663"
+            },
+            {
+              "end": 22,
+              "id": "2018986573090717696",
+              "start": 12,
+              "username": "a_and_zhe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117149614998684159",
+        "in_reply_to_user_id": "1822213745176932352",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116974593479188760",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hmbi217663 @a_and_zhe 这都能被晶"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1822213745176932352",
+        "conversation_id": "2116974593479188760",
+        "created_at": "2026-11-01T19:24:09.000Z",
+        "display_text_range": [
+          0,
+          153
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T20:24:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116974593479188760"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 53,
+              "id": "2018986573090717696",
+              "start": 43,
+              "username": "a_and_zhe"
+            },
+            {
+              "end": 98,
+              "id": "2018986573090717696",
+              "start": 88,
+              "username": "a_and_zhe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116974593479188760",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 2091,
+          "like_count": 26,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "致歉：\n抱歉因为本人的疏忽在麦克林购买试剂的时候，剪贴板选择qq号的时候选择错误导致了@a_and_zhe被晶哥问话...我会在今天早上跟人工客服说清楚状况并承担责任\n很抱歉让@a_and_zhe遭受了晶哥的问话已经牵扯到了身边人\n今晚查清楚问题之后本来想打电话的结果人工客服不在，而且购买物品也早已退款。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2117149614998684159",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1998,
+          "following_count": 2081,
+          "like_count": 16443,
+          "listed_count": 3,
+          "media_count": 211,
+          "tweet_count": 2190
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-10T10:09:55.000Z",
+        "description": "出厂日期0708\n175/不告诉你~\n友跨🍥喵，焦躁抑郁患者，抽象入一个吧~\n喜欢听歌，骑山地车，打羽毛球，偶尔玩玩蝴蝶刀...打瓦打粥之类的吧...（什么都玩哦）\n欢迎同类互fo喵~~\n有喜欢的人啦，不喜欢的私信我不会回复，请自重喵~亲爱的：@ye_and_yae\n帖子内容大概就是色图和神秘图片~",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 133,
+                "start": 122,
+                "username": "ye_and_yae"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/ssjw20161010",
+                "end": 23,
+                "expanded_url": "https://t.me/ssjw20161010",
+                "start": 0,
+                "url": "https://t.co/LaP8IKXL3d"
+              }
+            ]
+          }
+        },
+        "id": "1822213745176932352",
+        "is_identity_verified": false,
+        "location": "Paris, France",
+        "most_recent_tweet_id": "2117147281124380796",
+        "name": "樟羽木白_zybc🍥",
+        "pinned_tweet_id": "2098851790779527672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1822213745176932352/1792595584",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093775656475582464/RRUQJBuL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 206,
+          "following_count": 282,
+          "like_count": 6780,
+          "listed_count": 1,
+          "media_count": 162,
+          "tweet_count": 751
+        },
+        "url": "https://t.co/LaP8IKXL3d",
+        "username": "hmbi217663",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-04T09:56:48.000Z",
+        "description": "🏳️‍⚧️",
+        "id": "2018986573090717696",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2116598280763363420",
+        "name": "阿这",
+        "pinned_tweet_id": "2106029144471736623",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037862051725594624/P9TAAf07_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 488,
+          "following_count": 746,
+          "like_count": 11350,
+          "listed_count": 2,
+          "media_count": 19,
+          "tweet_count": 96
+        },
+        "url": "",
+        "username": "a_and_zhe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

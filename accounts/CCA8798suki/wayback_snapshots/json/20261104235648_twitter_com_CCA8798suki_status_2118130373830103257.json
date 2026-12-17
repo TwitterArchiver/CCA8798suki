@@ -1,0 +1,296 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2118130373830103257",
+    "created_at": "2026-11-04T23:56:48.000Z",
+    "display_text_range": [
+      0,
+      2
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T00:56:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118130373830103257"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/alexX79749/sta…",
+          "end": 26,
+          "expanded_url": "https://twitter.com/alexX79749/status/2117827194223550807",
+          "start": 3,
+          "url": "https://t.co/J89cMNEbKz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118130373830103257",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117827194223550807",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "转了 https://t.co/J89cMNEbKz"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2117827184228454400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWQImnOaUAALQkA.jpg",
+        "width": 947
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2117827184215900160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWQImnLawAAW9NB.jpg",
+        "width": 947
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2117827184220106753",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWQImnMa8AEJ3BN.jpg",
+        "width": 947
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2118130373830103257",
+        "created_at": "2026-11-04T23:56:48.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T00:56:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118130373830103257"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/alexX79749/sta…",
+              "end": 26,
+              "expanded_url": "https://twitter.com/alexX79749/status/2117827194223550807",
+              "start": 3,
+              "url": "https://t.co/J89cMNEbKz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118130373830103257",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117827194223550807",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "转了 https://t.co/J89cMNEbKz"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117827184228454400",
+            "3_2117827184215900160",
+            "3_2117827184220106753"
+          ]
+        },
+        "author_id": "1885134120340381697",
+        "conversation_id": "2117827194223550807",
+        "created_at": "2026-11-04T03:52:05.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T04:52:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117827194223550807"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ojyRRTBssY",
+              "end": 86,
+              "expanded_url": "https://x.com/alexX79749/status/2117827194223550807/photo/1",
+              "media_key": "3_2117827184228454400",
+              "start": 63,
+              "url": "https://t.co/ojyRRTBssY"
+            },
+            {
+              "display_url": "pic.x.com/ojyRRTBssY",
+              "end": 86,
+              "expanded_url": "https://x.com/alexX79749/status/2117827194223550807/photo/1",
+              "media_key": "3_2117827184215900160",
+              "start": 63,
+              "url": "https://t.co/ojyRRTBssY"
+            },
+            {
+              "display_url": "pic.x.com/ojyRRTBssY",
+              "end": 86,
+              "expanded_url": "https://x.com/alexX79749/status/2117827194223550807/photo/1",
+              "media_key": "3_2117827184220106753",
+              "start": 63,
+              "url": "https://t.co/ojyRRTBssY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117827194223550807",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117827184228454400"
+          },
+          {
+            "media_key": "3_2117827184215900160"
+          },
+          {
+            "media_key": "3_2117827184220106753"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 3800,
+          "like_count": 64,
+          "quote_count": 2,
+          "reply_count": 4,
+          "retweet_count": 23
+        },
+        "reply_settings": "everyone",
+        "text": "注意⚠️注意⚠️此人之前叫担麦人，现在换了个名字又开始招摇撞骗，曾经我从他那里买完东西直接被删好友，千万不要买他的东西！！！ https://t.co/ojyRRTBssY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2118130373830103257",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2037,
+          "following_count": 2152,
+          "like_count": 16872,
+          "listed_count": 2,
+          "media_count": 212,
+          "tweet_count": 2267
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-31T01:12:59.000Z",
+        "description": "od蛆一只～喜欢打三角洲～互fo看到就回哦",
+        "id": "1885134120340381697",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117827194223550807",
+        "name": "alex X",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1885134120340381697/1779942784",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059855388376436736/Tf_C_Ooa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 79,
+          "following_count": 175,
+          "like_count": 188,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 369
+        },
+        "url": "",
+        "username": "alexX79749",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

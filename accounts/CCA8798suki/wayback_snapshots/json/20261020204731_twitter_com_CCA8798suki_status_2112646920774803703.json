@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2112629287551422678",
+    "created_at": "2026-10-20T20:47:31.000Z",
+    "display_text_range": [
+      11,
+      152
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T21:47:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112646920774803703"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1832834649493762048",
+          "start": 0,
+          "username": "1n_fhtagn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112646920774803703",
+    "in_reply_to_user_id": "1832834649493762048",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "我从没有点名道姓去审判我干预过的这一号人，我是想避免更多人变成这样的人，这是一种劝告，而不是对已经发生的事情的主人公的审判，我希望你能好好思考，不能因为我的文章不符合你的世界就剥夺我作为SC干预者的权利，雌盐药不分家是普遍现象，因此我们才要更加透过现象看本质，去解决问题而不是点出问题然后什么都不干，仿佛连一句劝告都不发圈内人就能自动好起来似的"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112629287551422678",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@1n_fhtagn 我从没有点名道姓去审判我干预过的这一号人，我是想避免更多人变成这样的人，这是一种劝告，而不是对已经发生的事情的主人公的审判，我希望你能好好思考，不能因为我的文章不符合你的世界就剥夺我作为SC干预者的权利，雌盐药不分家是普遍现象，因此我们才要更加透过现象看本质，去解决问题而不是点出问"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2112629287551422678",
+        "created_at": "2026-10-20T20:47:31.000Z",
+        "display_text_range": [
+          11,
+          152
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T21:47:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112646920774803703"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1832834649493762048",
+              "start": 0,
+              "username": "1n_fhtagn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112646920774803703",
+        "in_reply_to_user_id": "1832834649493762048",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "我从没有点名道姓去审判我干预过的这一号人，我是想避免更多人变成这样的人，这是一种劝告，而不是对已经发生的事情的主人公的审判，我希望你能好好思考，不能因为我的文章不符合你的世界就剥夺我作为SC干预者的权利，雌盐药不分家是普遍现象，因此我们才要更加透过现象看本质，去解决问题而不是点出问题然后什么都不干，仿佛连一句劝告都不发圈内人就能自动好起来似的"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112629287551422678",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@1n_fhtagn 我从没有点名道姓去审判我干预过的这一号人，我是想避免更多人变成这样的人，这是一种劝告，而不是对已经发生的事情的主人公的审判，我希望你能好好思考，不能因为我的文章不符合你的世界就剥夺我作为SC干预者的权利，雌盐药不分家是普遍现象，因此我们才要更加透过现象看本质，去解决问题而不是点出问"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1832834649493762048",
+        "conversation_id": "2112629287551422678",
+        "created_at": "2026-10-20T19:37:27.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T20:37:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112629287551422678"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/CCA8798suki/st…",
+              "end": 147,
+              "expanded_url": "https://twitter.com/CCA8798suki/status/2111906261000499365",
+              "start": 124,
+              "url": "https://t.co/FcT4NsTTdL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112629287551422678",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 23,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111906261000499365",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我希望你能放弃幻想，不要以为朴素而美好的接线员什么人都会接，救护者什么人都会救，你这种可能有点傲慢的人什么人都会去自杀干预🥰\n哦对了，根据我自己的经验，好像你圈早就雌盐药不分家了吧🥺“我不负责关心你只负责给你拉回来活着被审判”？能先过个图灵测试不 https://t.co/FcT4NsTTdL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2112646920774803703",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1923,
+          "following_count": 1993,
+          "like_count": 15867,
+          "listed_count": 3,
+          "media_count": 202,
+          "tweet_count": 2021
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-08T17:34:06.000Z",
+        "description": "",
+        "id": "1832834649493762048",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112646467219280117",
+        "name": "雪山葵",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1832834649493762048/1725977591",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105351206205796352/pSMDn8Va_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3837,
+          "following_count": 1235,
+          "like_count": 29726,
+          "listed_count": 9,
+          "media_count": 4786,
+          "tweet_count": 21553
+        },
+        "url": "",
+        "username": "1n_fhtagn",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119426681815621632",
+        "3_2119426726434680832"
+      ]
+    },
+    "author_id": "2048693394226974720",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2119426757057200589",
+    "created_at": "2026-11-08T13:48:10.000Z",
+    "display_text_range": [
+      0,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T14:48:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119426757057200589"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/gX92eJfwlV",
+          "end": 59,
+          "expanded_url": "https://x.com/CCA8798suki/status/2119426757057200589/photo/1",
+          "media_key": "3_2119426681815621632",
+          "start": 36,
+          "url": "https://t.co/gX92eJfwlV"
+        },
+        {
+          "display_url": "pic.x.com/gX92eJfwlV",
+          "end": 59,
+          "expanded_url": "https://x.com/CCA8798suki/status/2119426757057200589/photo/1",
+          "media_key": "3_2119426726434680832",
+          "start": 36,
+          "url": "https://t.co/gX92eJfwlV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119426757057200589",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2119426681815621632"
+      },
+      {
+        "media_key": "3_2119426726434680832"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "从这里到这里，我用了6天\n恭祝今日8+等级首鸟加 + 8+等级初见鸟加 https://t.co/gX92eJfwlV"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3000,
+        "media_key": "3_2119426681815621632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWm3VoEa4AARrdU.jpg",
+        "width": 4000
+      },
+      {
+        "height": 4000,
+        "media_key": "3_2119426726434680832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWm3YOSbsAAfvS4.jpg",
+        "width": 3000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119426681815621632",
+            "3_2119426726434680832"
+          ]
+        },
+        "author_id": "2048693394226974720",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2119426757057200589",
+        "created_at": "2026-11-08T13:48:10.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T14:48:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119426757057200589"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gX92eJfwlV",
+              "end": 59,
+              "expanded_url": "https://x.com/CCA8798suki/status/2119426757057200589/photo/1",
+              "media_key": "3_2119426681815621632",
+              "start": 36,
+              "url": "https://t.co/gX92eJfwlV"
+            },
+            {
+              "display_url": "pic.x.com/gX92eJfwlV",
+              "end": 59,
+              "expanded_url": "https://x.com/CCA8798suki/status/2119426757057200589/photo/1",
+              "media_key": "3_2119426726434680832",
+              "start": 36,
+              "url": "https://t.co/gX92eJfwlV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119426757057200589",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119426681815621632"
+          },
+          {
+            "media_key": "3_2119426726434680832"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "从这里到这里，我用了6天\n恭祝今日8+等级首鸟加 + 8+等级初见鸟加 https://t.co/gX92eJfwlV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2119426757057200589",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2061,
+          "following_count": 2170,
+          "like_count": 16913,
+          "listed_count": 2,
+          "media_count": 215,
+          "tweet_count": 2286
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

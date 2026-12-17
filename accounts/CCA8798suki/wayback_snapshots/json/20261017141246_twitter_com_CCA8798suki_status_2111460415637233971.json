@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2111332249027358963",
+    "created_at": "2026-10-17T14:12:46.000Z",
+    "display_text_range": [
+      17,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T15:12:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111460415637233971"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2078658599153442816",
+          "start": 0,
+          "username": "XiyangMinzhiXiy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111460415637233971",
+    "in_reply_to_user_id": "2078658599153442816",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111332249027358963",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@XiyangMinzhiXiy 恭喜ヾ ^_^♪"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2340,
+        "media_key": "3_2111332236792582144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUz1e6jaUAAQjlJ.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2111332249027358963",
+        "created_at": "2026-10-17T14:12:46.000Z",
+        "display_text_range": [
+          17,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T15:12:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111460415637233971"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2078658599153442816",
+              "start": 0,
+              "username": "XiyangMinzhiXiy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111460415637233971",
+        "in_reply_to_user_id": "2078658599153442816",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111332249027358963",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@XiyangMinzhiXiy 恭喜ヾ ^_^♪"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111332236792582144"
+          ]
+        },
+        "author_id": "2078658599153442816",
+        "conversation_id": "2111332249027358963",
+        "created_at": "2026-10-17T05:43:29.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T06:43:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111332249027358963"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/8L4LbNkOap",
+              "end": 38,
+              "expanded_url": "https://x.com/XiyangMinzhiXiy/status/2111332249027358963/photo/1",
+              "media_key": "3_2111332236792582144",
+              "start": 15,
+              "url": "https://t.co/8L4LbNkOap"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111332249027358963",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111332236792582144"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 786,
+          "like_count": 42,
+          "quote_count": 0,
+          "reply_count": 15,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "......恭喜500fO吧 https://t.co/8L4LbNkOap"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2111460415637233971",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1894,
+          "following_count": 1954,
+          "like_count": 15650,
+          "listed_count": 4,
+          "media_count": 199,
+          "tweet_count": 1934
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-19T01:52:01.000Z",
+        "description": "生产日期2011/11/22~初三一枚~友跨  1/3个家长党！已出柜，未含糖，大学再做决定喵！~比较玻璃心...很敏感...请不要过度批评...可以随时与我聊天！这是我的哥哥@Mak1287267这是我的弟弟@Mark67358226这是我的Q号2902149409，平时可以互相交流哦",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 99,
+                "start": 88,
+                "username": "Mak1287267"
+              },
+              {
+                "end": 118,
+                "start": 105,
+                "username": "Mark67358226"
+              }
+            ]
+          }
+        },
+        "id": "2078658599153442816",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111455197704978757",
+        "name": "一月酱January sauce~♡",
+        "pinned_tweet_id": "2105796021355954645",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2078658599153442816/1786406071",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098432678441967616/PdqziP33_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 504,
+          "following_count": 603,
+          "like_count": 5186,
+          "listed_count": 4,
+          "media_count": 108,
+          "tweet_count": 1867
+        },
+        "url": "",
+        "username": "XiyangMinzhiXiy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

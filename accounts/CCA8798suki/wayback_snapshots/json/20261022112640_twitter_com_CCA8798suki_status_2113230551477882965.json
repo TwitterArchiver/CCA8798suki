@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2048693394226974720",
+    "conversation_id": "2112905838616801434",
+    "created_at": "2026-10-22T11:26:40.000Z",
+    "display_text_range": [
+      13,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T12:26:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113230551477882965"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2055605427250118656",
+          "start": 0,
+          "username": "yinzo114514"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113230551477882965",
+    "in_reply_to_user_id": "2055605427250118656",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112905838616801434",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yinzo114514 祝你生日快乐!(^O^)y"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048693394226974720",
+        "conversation_id": "2112905838616801434",
+        "created_at": "2026-10-22T11:26:40.000Z",
+        "display_text_range": [
+          13,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T12:26:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113230551477882965"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2055605427250118656",
+              "start": 0,
+              "username": "yinzo114514"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113230551477882965",
+        "in_reply_to_user_id": "2055605427250118656",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112905838616801434",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yinzo114514 祝你生日快乐!(^O^)y"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2055605427250118656",
+        "conversation_id": "2112905838616801434",
+        "created_at": "2026-10-21T13:56:22.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T14:56:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112905838616801434"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112905838616801434",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 669,
+          "like_count": 37,
+          "quote_count": 0,
+          "reply_count": 27,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "祝我自己生日快乐！！！！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-27T09:19:12.000Z",
+        "description": "MTF/X🍥 | 小证正规含糖 | 年龄党+半家长党 出柜26.05.05 出厂:壹贰.零壹.零叁 | 168cm/49kg | 佛山 |  偏内向 玻璃心 双相中焦 GD OD(Once/Month) | 交通 科学 医学 杂圈迷 | Cpp Coder | 寻回前世互fo | 恨MSK\n前世@CCA8798",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 148,
+                "username": "CCA8798"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.cca8798.com/about/",
+                "end": 23,
+                "expanded_url": "https://blog.cca8798.com/about/",
+                "start": 0,
+                "url": "https://t.co/iYW96Tj9ST"
+              }
+            ]
+          }
+        },
+        "id": "2048693394226974720",
+        "is_identity_verified": false,
+        "location": "安东星蜗牛第一票常交易矿业太空旅行无限公司",
+        "most_recent_tweet_id": "2113230551477882965",
+        "name": "不会起名の捌拐玖捌🍥(二代目)",
+        "pinned_tweet_id": "2103210721236676860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048693394226974720/1777281811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059761684500336640/bvv_7t16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1940,
+          "following_count": 2010,
+          "like_count": 15979,
+          "listed_count": 3,
+          "media_count": 206,
+          "tweet_count": 2067
+        },
+        "url": "https://t.co/iYW96Tj9ST",
+        "username": "CCA8798suki",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-16T11:06:31.000Z",
+        "description": "你好哦，我是yinzo，mtf预备役，互fo（可能会忽略，长时间未fo私聊我）。各位都很幸苦啦，抱抱各位，可以找我聊天（？（虽然我不擅长）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linry.xyz",
+                "end": 23,
+                "expanded_url": "http://linry.xyz",
+                "start": 0,
+                "url": "https://t.co/oclpXNsts0"
+              }
+            ]
+          }
+        },
+        "id": "2055605427250118656",
+        "is_identity_verified": false,
+        "location": "罗德岛",
+        "most_recent_tweet_id": "2113230269444661336",
+        "name": "yinzo",
+        "pinned_tweet_id": "2096138279909552429",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2055605427250118656/1784872661",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108535787554058240/h2Sfi5hJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 79,
+          "following_count": 151,
+          "like_count": 103,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 285
+        },
+        "url": "https://t.co/oclpXNsts0",
+        "username": "yinzo114514",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
